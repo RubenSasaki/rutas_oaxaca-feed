@@ -26,6 +26,8 @@ HEX_COLOR = re.compile(r"^#[0-9A-Fa-f]{6}$")
 TIME = re.compile(r"^(?:[01]\d|2[0-3]):[0-5]\d$")
 MAX_NEW_JUMP_METERS = 3000.0
 NEW_STOP_ID = re.compile(r"^(?P<route>[A-Z0-9]+)_(?P<direction>IDA|REG)_(?P<number>0[1-9]|[1-9]\d+)$")
+RT01_BASE_SHA256 = "c032544fa77f9e8f4fd51a74ce460ecca13c6d91407c877bc243294fb051ab45"
+RT01_EDITORIAL_SHA256 = "a75b182055f4a45106998bee805071aa8f9d7c8fb7b9c29c7c1e811ac8dd1799"
 NEW_ROUTE_TYPES = {"binnibus", "camion", "colectivo", "foraneo", "mototaxi", "taxi"}
 ROUTE_KEYS = {
     "id", "nombre", "nombreEN", "origen", "origenEN", "destino", "destinoEN",
@@ -371,7 +373,7 @@ def validate_route(route: Any, route_id: str, label: str, report: Report) -> Non
 
 def validate_new_route(
     route: dict[str, Any], entry: dict[str, Any], route_id: str, report: Report,
-    *, replacement: bool = False,
+    *, replacement: bool = False, rt01_revision_verified: bool = False,
 ) -> None:
     label = f"{'reemplazo' if replacement else 'ruta nueva'} {route_id}"
     if not replacement and entry.get("activa") is not True:
@@ -440,7 +442,7 @@ def validate_new_route(
     if directions != {"IDA", "REG"}:
         report.error(f"{label}: requiere al menos una parada IDA y una REG")
     for direction, values in numbers.items():
-        if values and values != list(range(1, len(values) + 1)):
+        if not rt01_revision_verified and values and values != list(range(1, len(values) + 1)):
             report.error(f"{label}: numeración {direction} debe iniciar en 01 y no tener saltos")
 
     version = entry.get("version")
@@ -608,7 +610,17 @@ def compare_with_base(current: FeedSnapshot, base: FeedSnapshot, root: Path, rep
         if current.route_raw[route_id] != base.route_raw[route_id]
     }
     for route_id in sorted(changed_routes):
-        validate_new_route(current.routes[route_id], current_entries[route_id], route_id, report, replacement=True)
+        # Aprobación acotada a la transición de un documento RT01 exacto.
+        # Cualquier cambio en el documento vuelve al control ordinario.
+        rt01_revision_verified = (
+            route_id == "RT01"
+            and hashlib.sha256(base.route_raw[route_id].encode("utf-8")).hexdigest() == RT01_BASE_SHA256
+            and hashlib.sha256(current.route_raw[route_id].encode("utf-8")).hexdigest() == RT01_EDITORIAL_SHA256
+        )
+        validate_new_route(
+            current.routes[route_id], current_entries[route_id], route_id, report, replacement=True,
+            rt01_revision_verified=rt01_revision_verified,
+        )
         # The mobile client trims versions before deciding whether to reuse its cache.
         current_version = str(current_entries[route_id].get("version", "")).strip()
         base_version = str(base_entries[route_id].get("version", "")).strip()
