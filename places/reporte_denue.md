@@ -1,0 +1,1322 @@
+# Lugares del DENUE para el buscador
+
+- Editoriales que se conservan: 66
+- Nuevos: 1289 institucion 665, mercado 37, pueblo 98, zonaUrbana 489
+- Paradas usadas para el cruce: 2653 (máximo 1500 m a pie)
+- Tamaño: 793,301 bytes
+
+## Descartes
+- colonia con pocos negocios: 392
+- colonia dispersa: 3
+- institución sin nombre: 5
+- lejos de toda parada: 270
+- oficina, no destino: 8
+
+## Ya estaban en el catálogo editorial (16)
+- Instituto Tecnológico de Oaxaca (ya está en el catálogo editorial)
+- 20 de Noviembre (ya está en el catálogo editorial)
+- Benito Juárez (ya está en el catálogo editorial)
+- Central de Abastos (ya está en el catálogo editorial)
+- Central de Abastos de Oaxaca (ya está en el catálogo editorial)
+- IV Centenario (ya está en el catálogo editorial)
+- Mercado de Abastos (ya está en el catálogo editorial)
+- Sánchez Pascuas (ya está en el catálogo editorial)
+- Barrio de Jalatlaco (ya está en el catálogo editorial)
+- Barrio de Xochimilco (ya está en el catálogo editorial)
+- Central de Abasto (ya está en el catálogo editorial)
+- Centro Comercial Plaza Oaxaca (ya está en el catálogo editorial)
+- Guelaguetza (ya está en el catálogo editorial)
+- Instituto Tecnológico de Oaxaca (ya está en el catálogo editorial)
+- Jalatlaco (ya está en el catálogo editorial)
+- La Soledad (ya está en el catálogo editorial)
+
+## Nuevos (nombre · categoría · parada más cercana)
+- Academia de Integración Juridica de Oaxaca · institucion · Universidad. Parada más cercana: ALMENDROS (RA06), 330 m.
+- Asociacion de Egresados Universidad Autonoma de Guadalajara · institucion · Universidad. Parada más cercana: CONSTITUCIÓN (RA12), 222 m.
+- Atención Médica de los Servicios de Salud de Oaxaca Secretaria de Salud Estatal · institucion · Clínica. Parada más cercana: MIGUEL CABRERA (RC09), 88 m.
+- Ateneo Universitario en Humanidades y Ciencias de la Salud · institucion · Universidad. Parada más cercana: RIVERAS DEL RIO CHIQUITO (RC12), 39 m.
+- Bachillerato Especializado en Contaduría y Administración Beca · institucion · Bachillerato. Parada más cercana: ANDADOR TURISTICO (RC14), 192 m.
+- Benemerita Universidad de Oaxaca · institucion · Universidad. Parada más cercana: MANUEL FERNÁNDEZ FIALLO (RA12), 114 m.
+- Benemerita Universidad de Oaxaca Facultad de Medicina y Cirugia · institucion · Universidad. Parada más cercana: HEROICA ESCUELA NAVAL MILITAR (RC03), 83 m.
+- Benemerita Universidad de Oaxaca Facultad de Psicología y Enfermería · institucion · Universidad. Parada más cercana: CRUCERO DE 5 SEÑORES (RT05), 22 m.
+- Bicore · institucion · Escuela. Parada más cercana: SABINOS (RC01), 232 m.
+- Bodega Programa de Conafe · institucion · Primaria. Parada más cercana: CRUCERO DEL AEROPUERTO (RC10), 115 m.
+- Casa de Salud · 21 de Marzo · institucion · Centro de salud. Parada más cercana: JUÁREZ (RC07), 106 m.
+- Casa de Salud Agencia de Esquipulas · institucion · Hospital. Parada más cercana: ESQUIPULAS (RC07), 624 m.
+- Casa de Salud Aguayo · institucion · Centro de salud. Parada más cercana: BASE SATÉLITE (RA08), 792 m.
+- Casa de Salud de la Colonia Anahuac · institucion · Centro de salud. Parada más cercana: 30 DE ABRIL (RA08), 116 m.
+- Casa de Salud de la Colonia Benito Juárez · institucion · Centro de salud. Parada más cercana: ZAPOTECA (RC07), 351 m.
+- Casa de Salud de la Colonia la Soledad · institucion · Centro de salud. Parada más cercana: LA SOLEDAD (RC13), 228 m.
+- Casa de Salud de la Colonia Segunda Ampliacion de Santa Cruz Xoxocotlán · institucion · Clínica. Parada más cercana: BASE MONTE BELLO (RC07), 624 m.
+- Casa de Salud de Lomas de Santa Cruz · institucion · Clínica. Parada más cercana: MESETA (RA08), 378 m.
+- Casa de Salud el Mirador · institucion · Centro de salud. Parada más cercana: 30 DE ABRIL (RA08), 119 m.
+- Casa de Salud Hacienda Blanca · institucion · Centro de salud. Parada más cercana: CRUCERO DE HACIENDA BLANCA (RC04), 233 m.
+- Casa de Salud la Unión · institucion · Clínica. Parada más cercana: REVOLUCIÓN (RC07), 246 m.
+- Casa de Salud Monte Bello · institucion · Centro de salud. Parada más cercana: MEZQUITE (RC07), 169 m.
+- Casa de Salud Municipal · institucion · Centro de salud. Parada más cercana: MAYA (RC07), 136 m.
+- Casa de Salud Municipal 3 de Mayo · institucion · Clínica. Parada más cercana: SANTA ELENA (RA08), 335 m.
+- CBTIS 123 · institucion · Bachillerato. Parada más cercana: CBTIS 123 (RA04), 82 m.
+- CECYTE Plantel 01 · institucion · Bachillerato. Parada más cercana: DE AZUCENA (RA03), 30 m.
+- CECYTE Plantel 40 · institucion · Bachillerato. Parada más cercana: ARROYO (RA02), 760 m.
+- CEDART Centro de Educación Artística Miguel Cabrera Secretaria de Cultura Inbal · institucion · Bachillerato. Parada más cercana: DR. PARDO (RC15), 35 m.
+- Centro Academico Para el Desarrollo Estudiantil · institucion · Escuela. Parada más cercana: PROL. CALZ. DE LA REPÚBLICA (RC12), 315 m.
+- Centro Cultural de Oaxaca Colegio Erich Pohlenz · institucion · Secundaria. Parada más cercana: CAMINO DE LA CRUZ (RC12), 139 m.
+- Centro de Asesoria Social en Preparatoria Abierta Lic José Vasconcelos · institucion · Bachillerato. Parada más cercana: PORFIRIO DÍAZ (RC14), 122 m.
+- Centro de Autoacceso de la Universidad Autonoma Benito Juárez de Oaxaca · institucion · Universidad. Parada más cercana: IGNACIO ZARAGOZA (RC15), 68 m.
+- Centro de Bachillerato Cebeta · institucion · Bachillerato. Parada más cercana: Emiliano Zapata (RA19), 837 m.
+- Centro de Bachillerato Tecnológico Agropecuario Número 203 · institucion · Bachillerato. Parada más cercana: Carretera a San Lorenzo (RA18), 1334 m.
+- Centro de Bachillerato Tecnológico Industrial y de Servicios No 265 Jan Jacinto Amilpas · institucion · Bachillerato. Parada más cercana: LEONA VICARIO (RC06), 317 m.
+- Centro de Bachillerato Tecnológico Industrial y de Servicios Núm 26 · institucion · Bachillerato. Parada más cercana: CBTIS 26 (RC03), 109 m.
+- Centro de Bachillerato Tecnológico Industrial y de Servicios Número 25920DCT0021H · institucion · Bachillerato. Parada más cercana: MOCTEZUMA (RA08), 189 m.
+- Centro de Educación Abierta Número 13 Etla Sistema Abierto Colegio de Bachilleres del Estado de Oaxaca · institucion · Bachillerato. Parada más cercana: Villa de Etla (RA19), 595 m.
+- Centro de Educación Básica Para Adultos · institucion · Escuela. Parada más cercana: Parque del Amor (RA18), 56 m.
+- Centro de Educación Básica Para Adultos F108 General Lázaro Cárdenas 20DBA0012M · institucion · Escuela. Parada más cercana: Santiaguito Etla (RA19), 895 m.
+- Centro de Educación Básica Para Adultos Primaria Secundaria Ceba Cedex · institucion · Escuela. Parada más cercana: Venustiano Carranza (RA18), 193 m.
+- Centro de Educación Básica Para Adultos y Educación Extra Escolar Escuela Francisco I Madero · institucion · Escuela. Parada más cercana: MERCADO 20 DE NOVIEMBRE (RA08), 18 m.
+- Centro de Educación Continua Abierta y a Distancia · institucion · Universidad. Parada más cercana: ADO (RA12), 154 m.
+- Centro de Educación Regino Andrade Morales · institucion · Escuela. Parada más cercana: VIOLETAS (RA06), 167 m.
+- Centro de Educación y Capacitación Forestal No 2 General Lázaro Cárdenas del Rio · institucion · Bachillerato. Parada más cercana: ENCINO (RA02), 418 m.
+- Centro de Educación y Cultura de Oaxaca · institucion · Escuela. Parada más cercana: FRESNOS (RC15), 323 m.
+- Centro de Estudio de Bachillerato 5/8 Benito Pablo Juárez García · institucion · Bachillerato. Parada más cercana: VICENTE GUERRERO (RA04), 333 m.
+- Centro de Estudio Superiores Kadosh · institucion · Universidad. Parada más cercana: Rancho Escondido (RT01), 117 m.
+- Centro de Estudios de Bachillerato 6/12 Ricardo Flores Magón · institucion · Bachillerato. Parada más cercana: Periférico (RA19), 897 m.
+- Centro de Estudios e Investigaciones Para el Desarrollo Humano Profesional · institucion · Universidad. Parada más cercana: PATRIA Y REVOLUCIÓN (RA12), 121 m.
+- Centro de Estudios Especializados y Capacitación Intensiva Ceeci · institucion · Escuela técnica. Parada más cercana: EL COLUMPIO (RT02), 40 m.
+- Centro de Estudios Tecnologicos Industriales y de Servicios · institucion · Bachillerato. Parada más cercana: Santiago Suchilquitongo (RA19), 173 m.
+- Centro de Estudios Universum · institucion · Universidad. Parada más cercana: benito Juárez (RA18), 764 m.
+- Centro de Estudios y Consultaria Educativa los Ángeles · institucion · Universidad. Parada más cercana: EMILIANO ZAPATA (RC09), 360 m.
+- Centro de Evaluacion e Innovacion Educativa · institucion · Universidad. Parada más cercana: FACULTAD DE ENFERMERIA (RT05), 43 m.
+- Centro de Investigaciones Juridicas · institucion · Universidad. Parada más cercana: ANDADOR TURISTICO (GE31), 33 m.
+- Centro de Salud 03 Núcleos Básicos San Bartolo Coyotepec · institucion · Centro de salud. Parada más cercana: MERCADO DE ARTESANIAS DE BARRO NEGRO (RC15), 199 m.
+- Centro de Salud 2 Núcleos Básicos de San Agustín Yatareni · institucion · Clínica. Parada más cercana: LIBERTAD (RA03), 785 m.
+- Centro de Salud 7 Núcleos Básicos San Antonio de la Cal · institucion · Clínica. Parada más cercana: SAN ANTONIO DE LA CAL (GE41), 171 m.
+- Centro de Salud Colonia América · institucion · Clínica. Parada más cercana: PERÚ (RT02), 82 m.
+- Centro de Salud Con Servicios Ampliados · institucion · Clínica. Parada más cercana: Telixtlahuaca (RA19), 391 m.
+- Centro de Salud Con Servicios Ampliados de San Jacinto Amilpas · institucion · Hospital. Parada más cercana: PRIV. DE RIO ATOYAC (RC06), 147 m.
+- Centro de Salud Con Servicios Ampliados de Tlalixtac de Cabrera · institucion · Hospital. Parada más cercana: CAMINO DEL RANCHO (RC12), 34 m.
+- Centro de Salud de 2 Núcleos Básicos San Agustín de las Juntas · institucion · Clínica. Parada más cercana: PORFIRIO DIAZ (RC10), 209 m.
+- Centro de Salud de 2 Núcleos Básicos San Felipe del Agua · institucion · Centro de salud. Parada más cercana: LOS MOLINOS (RC03), 151 m.
+- Centro de Salud de Dos Núcleos Básicos · institucion · Clínica. Parada más cercana: ALLENDE (RC15), 292 m.
+- Centro de Salud de la Villa de Etla · institucion · Centro de salud. Parada más cercana: Periférico (RA19), 546 m.
+- Centro de Salud de Pueblo Nuevo · institucion · Clínica. Parada más cercana: TLAXIACO (RC05), 191 m.
+- Centro de Salud de San Juan Chapultepec · institucion · Clínica. Parada más cercana: Venustiano Carranza (RA18), 359 m.
+- Centro de Salud de San Pablo Huitzo · institucion · Clínica. Parada más cercana: El Mezquite (RA19), 225 m.
+- Centro de Salud de Santa María Coyotepec · institucion · Clínica. Parada más cercana: 16 DE SEPTIEMBRE (RC15), 201 m.
+- Centro de Salud de Seis Núcleos Básicos · institucion · Clínica. Parada más cercana: CENTRO DE SALUD URBANO N°2 (RA07), 26 m.
+- Centro de Salud de Trinidad de Viguera · institucion · Clínica. Parada más cercana: HIDALGO (RC02), 28 m.
+- Centro de Salud de Un Nucleo Básico de la Colonia la Paz · institucion · Clínica. Parada más cercana: LOS LAURELES (RA05), 498 m.
+- Centro de Salud del Fraccionamiento el Rosario · institucion · Clínica. Parada más cercana: TEHUANTEPEC (RC09), 339 m.
+- Centro de Salud Ejido Guadalupe Victoria · institucion · Clínica. Parada más cercana: LINO GARCÍA (RA02), 28 m.
+- Centro de Salud la Joya · institucion · Clínica. Parada más cercana: DE LIMA (RA11), 298 m.
+- Centro de Salud Rural en Un Nucleo Básico Nazareno Xoxo · institucion · Clínica. Parada más cercana: MORELOS (RC13), 518 m.
+- Centro de Salud San Martín Mexicapam · institucion · Centro de salud. Parada más cercana: MIXCÓATL (RA02), 104 m.
+- Centro de Salud Santa Cruz Xoxocotlán · institucion · Clínica. Parada más cercana: HORNOS (RA08), 223 m.
+- Centro de Salud Santa María Atzompa · institucion · Clínica. Parada más cercana: BASE SANTA MARIA ATZOMPA (RA02), 414 m.
+- Centro de Salud Santiago Suchilquitongo · institucion · Clínica. Parada más cercana: Santiago Suchilquitongo (RA19), 1441 m.
+- Centro de Salud Urbano -1 Nucleo Básico · institucion · Clínica. Parada más cercana: Magdalena Apasco (RA19), 469 m.
+- Centro de Salud Urbano 4 Nbss Santa Cruz Amilpas · institucion · Clínica. Parada más cercana: PALACIO MUNICIPAL DE SANTA CRUZ (RA04), 110 m.
+- Centro de Salud Urbano Colonia Volcanes · institucion · Clínica. Parada más cercana: COFRE DE PEROTE (RC01), 24 m.
+- Centro de Salud Urbano de San Sebastián Tutla · institucion · Clínica. Parada más cercana: DE MORELOS (RC12), 303 m.
+- Centro de Salud Urbano Número 1 Doctor Manuel Martínez Soto · institucion · Clínica. Parada más cercana: DÍAZ ORDÁZ (RT05), 16 m.
+- Centro de Salud Urbano Número 1 Unidad de Atención Comunitaria · institucion · Clínica. Parada más cercana: DÍAZ ORDÁZ (RT05), 59 m.
+- Centro de Vinculacion y Desarrollo Regional Cvder Unidad Oaxaca · institucion · Universidad. Parada más cercana: benito Juárez (RA18), 729 m.
+- Centro Diagnostico Radiologico · institucion · Hospital. Parada más cercana: Villa de Etla (RA19), 518 m.
+- Centro Educativo Anderson Gastronomia · institucion · Universidad. Parada más cercana: LA PEPSI (RT05), 24 m.
+- Centro Educativo Cimac · institucion · Escuela. Parada más cercana: Santo Domingo Barrio Bajo (RA19), 322 m.
+- Centro Educativo Creciendo en Sabiduria Estatura y Gracia · institucion · Escuela. Parada más cercana: RÍO GRIJALVA (RA06), 107 m.
+- Centro Educativo Cultural Alfredo Bernardo Nobel · institucion · Escuela. Parada más cercana: MARIANO AZUELA (RC14), 73 m.
+- Centro Educativo Pueblo Nuevo · institucion · Primaria. Parada más cercana: CRUCERO PUEBLO NUEVO (RT05), 104 m.
+- Centro Escolar Armando Carrasco Zulaica · institucion · Escuela. Parada más cercana: PARADA 8 (RC01), 85 m.
+- Centro Estudiantil Oaxaqueño · institucion · Escuela. Parada más cercana: ECLIPSE 70 (RT05), 113 m.
+- Centro Médico Quirurgico Donají · institucion · Hospital. Parada más cercana: LAURELES (RA13), 42 m.
+- Centro Recreativo del IMSS · institucion · Centro de salud. Parada más cercana: CAMINO DE LA CRUZ (RC12), 651 m.
+- Centro Regional de Educación Normal de Oaxaca · institucion · Universidad. Parada más cercana: FLORENCIA (RC03), 139 m.
+- Centro Sa de CV de Desarrollo Humano y Psicoterapia Gestalt · institucion · Universidad. Parada más cercana: HEROICO COLEGIO MILITAR (RC01), 80 m.
+- Centro Universitario Casandoo · institucion · Universidad. Parada más cercana: MIAHUATLÁN (RA02), 16 m.
+- Centro Universitario Nuevo Sol · institucion · Universidad. Parada más cercana: AV. BELISARIO DOMINGUEZ (RA08), 227 m.
+- CETIS 103 Extension Cinco Señores · institucion · Bachillerato. Parada más cercana: PARQUE LOS CONOS (RC09), 49 m.
+- Cleu · institucion · Universidad. Parada más cercana: BUGAMBILIAS (RT05), 229 m.
+- Clínica 2002 Ginecologo · institucion · Hospital. Parada más cercana: HOSPITAL ISSSTE (RC13), 70 m.
+- Clínica Chum · institucion · Hospital. Parada más cercana: DR. PARDO (RC15), 15 m.
+- Clínica de la Mujer Uneme-dedicam · institucion · Clínica. Parada más cercana: MERCADO ZONAL (RC10), 79 m.
+- Clínica de Salud · institucion · Centro de salud. Parada más cercana: Santiaguito Etla (RA19), 483 m.
+- Clínica del Seguro Social IMSS 57 · institucion · Centro de salud. Parada más cercana: Asunción Etla (RA19), 413 m.
+- Clínica Hospital Betesda · institucion · Hospital. Parada más cercana: MANUEL RUIZ (RA04), 133 m.
+- Clínica Hospital Carmen · institucion · Hospital. Parada más cercana: MURGUÍA (RC03), 105 m.
+- Clínica Hospital Centro Médico del Sureste · institucion · Hospital. Parada más cercana: SABINOS (RA06), 124 m.
+- Clínica Hospital del Pueblo Anna Seethaler · institucion · Hospital. Parada más cercana: MONTE ALBÁN (RA11), 210 m.
+- Clínica Hospital del Sol · institucion · Hospital. Parada más cercana: PERIFÉRICO (RT05), 3 m.
+- Clínica Hospital Juquilita · institucion · Hospital. Parada más cercana: AV FERROCARRIL GUILLERMO PRIETO (RA08), 40 m.
+- Clínica Hospital Rojas · institucion · Hospital. Parada más cercana: PROL. CALZ. DE LA REPÚBLICA (RC12), 331 m.
+- Clínica Hospital San Juanito Administración · institucion · Hospital. Parada más cercana: Escobilla (RA18), 43 m.
+- Clínica Hospital Santa María · institucion · Hospital. Parada más cercana: ALFONSO PÉREZ GASGA (RT05), 67 m.
+- Clínica Médica Neu Belle Ginecologa · institucion · Hospital. Parada más cercana: VENUS (RA07), 47 m.
+- Clínica Municipal Santa Elena · institucion · Clínica. Parada más cercana: Los Laureles (RT01), 91 m.
+- Clínica Municipal Santa Lucia del Camino · institucion · Hospital. Parada más cercana: AV. JUÁREZ (RA04), 163 m.
+- Clínica Osmo · institucion · Hospital. Parada más cercana: HUMBOLDT (RA12), 98 m.
+- Clínica Panamericana · institucion · Hospital. Parada más cercana: NIÑOS HÉROES (RA03), 71 m.
+- Cmf Oaxaca Is.s.ste Cmf Oaxaca Isste · institucion · Clínica. Parada más cercana: PRIV. ALIANZA (RA03), 60 m.
+- COBAO Plantel 61 · institucion · Bachillerato. Parada más cercana: BLVRD. DEL NIÑO OAXAQUEÑO (RC15), 185 m.
+- Colegio Antonio de León · institucion · Escuela. Parada más cercana: CBTIS 26 (RA11), 192 m.
+- Colegio Bilingue Vista del Valle · institucion · Escuela. Parada más cercana: benito Juárez (RA18), 619 m.
+- Colegio Carlo Collodi · institucion · Escuela. Parada más cercana: BUGAMBILIA VIOLETA (RC01), 135 m.
+- Colegio Celestin Freinet · institucion · Escuela. Parada más cercana: HORNOS (RA08), 332 m.
+- Colegio de Bachilleres de Oaxaca Plantel 44 · institucion · Bachillerato. Parada más cercana: BASE EL ROSARIO PUNTA VIZCAYA (RC09), 629 m.
+- Colegio de Bachilleres del Estado de Oaxaca · institucion · Bachillerato. Parada más cercana: COBAO 01 (RC02), 19 m.
+- Colegio de Bachilleres del Estado de Oaxaca Cea08 Pueblo Nuevo · institucion · Bachillerato. Parada más cercana: MACROPLAZA OAXACA (RT02), 213 m.
+- Colegio de Bellas Artes de Oaxaca · institucion · Universidad. Parada más cercana: Vicente Suárez (RT01), 82 m.
+- Colegio de Estudios Cientifico y Tecnologicos del Estado de Oaxaca Plantel 5 Etla · institucion · Bachillerato. Parada más cercana: Periférico (RA19), 378 m.
+- Colegio de Estudios Cientificos y Tecnologicos de Oaxaca · institucion · Bachillerato. Parada más cercana: CRUCERO DE ARRAZOLA (RA08), 417 m.
+- Colegio del Valle de Etla · institucion · Escuela. Parada más cercana: Emiliano Zapata (RA19), 310 m.
+- Colegio Dinamarca · institucion · Escuela. Parada más cercana: ORQUIDEAS (RA06), 12 m.
+- Colegio Edison · institucion · Escuela. Parada más cercana: Villa de Etla (RA19), 605 m.
+- Colegio Educativo Antequera · institucion · Escuela. Parada más cercana: HIDALGO (RT02), 74 m.
+- Colegio Fernandez de Lizardi Primaria y Secundaria · institucion · Escuela. Parada más cercana: LAS AMERICAS (RC15), 417 m.
+- Colegio Francisco de Burgoa · institucion · Escuela. Parada más cercana: PERIFÉRICO (RA18), 120 m.
+- Colegio Francisco Ferrer Guardia · institucion · Escuela. Parada más cercana: Francisco Flores (RA19), 495 m.
+- Colegio Fritz Piaget · institucion · Escuela. Parada más cercana: AYUNTAMIENTO DE SAN BARTOLO COYOTEPEC (RC15), 316 m.
+- Colegio Gabriela Mistral · institucion · Escuela. Parada más cercana: CUAUHTÉMOC (RT05), 144 m.
+- Colegio Ipanti de Oaxaca · institucion · Escuela. Parada más cercana: Fresnos (RA18), 40 m.
+- Colegio la Salle Oaxaca · institucion · Escuela. Parada más cercana: RICARDO FLORES MAGÓN (RA02), 196 m.
+- Colegio Libre de Estudios Universitarios de Oaxaca · institucion · Universidad. Parada más cercana: BUGAMBILIAS (RT05), 235 m.
+- Colegio Motolinía de Antequera · institucion · Escuela. Parada más cercana: SABINOS (RA06), 187 m.
+- Colegio Nacional de Educación Profesional Técnica Plantel039 Oaxaca · institucion · Bachillerato. Parada más cercana: QUINTA PRIVADA DE PINOS (RC15), 396 m.
+- Colegio Nacionalista de Estudios Superiores México · institucion · Universidad. Parada más cercana: EDUARDO MATA (RC12), 261 m.
+- Colegio Oaxaqueño de Ingenieros Civiles · institucion · Universidad. Parada más cercana: MARIANO ABASOLO (RC03), 115 m.
+- Colegio Patria México · institucion · Escuela. Parada más cercana: EMILIANO ZAPATA (RC13), 251 m.
+- Colegio Pedro de Cordova · institucion · Escuela. Parada más cercana: ZÁRATE (RA02), 146 m.
+- Colegio Santa Lucia · institucion · Escuela. Parada más cercana: NIÑOS HÉROES (RA03), 127 m.
+- Colegio Soka · institucion · Escuela. Parada más cercana: SABINOS (RC01), 124 m.
+- Colegio Superior Para la Educación Integral Intercultural de Oaxaca · institucion · Bachillerato. Parada más cercana: AV. BELISARIO DOMINGUEZ (RC15), 192 m.
+- Colegio Teizcali Xoxo · institucion · Escuela. Parada más cercana: DONAJÍ (RA08), 28 m.
+- Colegio Unión y Progreso · institucion · Escuela. Parada más cercana: Tulipanes (RA18), 322 m.
+- Colegio Universitario Kairos · institucion · Universidad. Parada más cercana: CRUCERO DE 5 SEÑORES (RT05), 37 m.
+- Colegio Valladolid · institucion · Escuela. Parada más cercana: RIO SALADO (RC15), 321 m.
+- Comunidad Oaxaqueña · institucion · Primaria. Parada más cercana: 9 NORTE (RT05), 206 m.
+- CONALEP Oaxaca Plantel 039 · institucion · Bachillerato. Parada más cercana: QUINTA PRIVADA DE PINOS (RC15), 396 m.
+- Consejo Estatal Para la Prevencion y Control del Sida · institucion · Clínica. Parada más cercana: BLVRD. DEL NIÑO OAXAQUEÑO (RC15), 1020 m.
+- Consultorio de Ginecologia · institucion · Hospital. Parada más cercana: EL LLANO (RC15), 66 m.
+- Consultorio Médico · institucion · Hospital. Parada más cercana: PRIV. DE LOS ALMENDROS (RC03), 141 m.
+- Edificio Central Facultad de Derecho y Ciencias Sociales · institucion · Universidad. Parada más cercana: ANDADOR TURISTICO (GE31), 65 m.
+- Educativo Antequera · institucion · Secundaria. Parada más cercana: ANTEQUERA (RA03), 30 m.
+- Enepo · institucion · Universidad. Parada más cercana: Meta Nutrition (RT01), 25 m.
+- Escuela 13 de Septiembre · institucion · Primaria. Parada más cercana: SECTOR POPULAR (RA12), 208 m.
+- Escuela de Alto Rendimiento Porfirio Hernández Morales · institucion · Escuela. Parada más cercana: XÓCHITL (RC09), 139 m.
+- Escuela de Artes Plasticas y Visuales · institucion · Universidad. Parada más cercana: FACULTAD DE ENFERMERIA (RT05), 43 m.
+- Escuela de Gastronomia · institucion · Universidad. Parada más cercana: FACULTAD DE ENFERMERIA (RT05), 43 m.
+- Escuela de Mecanica Dental y Asistentes Dentales · institucion · Escuela técnica. Parada más cercana: BUSTAMANTE (RC09), 57 m.
+- Escuela de Nivel Superior Kairos · institucion · Universidad. Parada más cercana: Cuauhtémoc (RT01), 75 m.
+- Escuela Heroe de Nacozari · institucion · Primaria. Parada más cercana: JARDIN MADERO (RT05), 27 m.
+- Escuela Ingeniero Víctor Bravo Ahuja Clave 20DPR1986E Vespertino · institucion · Primaria. Parada más cercana: PERÚ (RT02), 464 m.
+- Escuela Normal de Educación Especial Oaxaca · institucion · Universidad. Parada más cercana: CENTRAL NORTE SUR (RA06), 312 m.
+- Escuela Normal Superior Federal de Oaxaca · institucion · Universidad. Parada más cercana: benito Juárez (RA18), 713 m.
+- Escuela Preparatoria 1 · institucion · Bachillerato. Parada más cercana: PREPA 1 (RA08), 29 m.
+- Escuela Preparatoria Dos UABJO · institucion · Bachillerato. Parada más cercana: PRIV. ALIANZA (RA05), 121 m.
+- Escuela Preparatoria General Lázaro Cárdenas del Rio · institucion · Bachillerato. Parada más cercana: KFC PLAZA DEL VALLE (RT05), 490 m.
+- Escuela Preparatoria Lic Eduardo Vasconcelos · institucion · Bachillerato. Parada más cercana: Luis Cabrera (RA18), 129 m.
+- Escuela Preparatoria Número 5 · institucion · Bachillerato. Parada más cercana: PREPA 1 (RA08), 29 m.
+- Escuela Preparatoria Número 6 UABJO · institucion · Bachillerato. Parada más cercana: PREPARATORIA 2 (RA03), 85 m.
+- Escuela Preparatoria Número 7 UABJO · institucion · Bachillerato. Parada más cercana: PREPARATORIA 7 (RA08), 79 m.
+- Escuela Preparatoria Particular Incorporando Instituto Pedagogico Margarita Aguilar Díaz · institucion · Bachillerato. Parada más cercana: AV. BELISARIO DOMINGUEZ (RC03), 125 m.
+- Escuela Primaria 12 de Octubre · Áquiles Serdán · institucion · Primaria. Parada más cercana: 12 DE OCTUBRE (RC12), 211 m.
+- Escuela Primaria 12 de Octubre · Villas Hacienda Blanca · institucion · Primaria. Parada más cercana: Fracc. Esmeralda (RA18), 120 m.
+- Escuela Primaria 16 de Septiembre · institucion · Primaria. Parada más cercana: JUQUILITA (RA05), 696 m.
+- Escuela Primaria 21 de Agosto · institucion · Primaria. Parada más cercana: LOS LAURELES (RC07), 87 m.
+- Escuela Primaria 25 de Agosto · institucion · Primaria. Parada más cercana: FRACC. ESMERALDA (RC04), 351 m.
+- Escuela Primaria 27 de Septiembre · institucion · Primaria. Parada más cercana: JAZMINES (RC06), 149 m.
+- Escuela Primaria 30 de Abril · institucion · Primaria. Parada más cercana: AV. DEL PANTEÓN (RA02), 350 m.
+- Escuela Primaria 6 de Enero · institucion · Primaria. Parada más cercana: LIBERTAD (RA03), 620 m.
+- Escuela Primaria 6 de Octubre Clave 20DPR2680U · institucion · Primaria. Parada más cercana: Rio Santiago (RA18), 165 m.
+- Escuela Primaria Abraham Castellanos · institucion · Primaria. Parada más cercana: MURGUÍA (RC03), 114 m.
+- Escuela Primaria Adolfo López Mateos · Adolfo López Mateos · institucion · Primaria. Parada más cercana: REVOLUCIÓN (RC08), 61 m.
+- Escuela Primaria Adolfo López Mateos · Lomas de la Cuesta · institucion · Primaria. Parada más cercana: LA CUESTA (RC15), 550 m.
+- Escuela Primaria Aquiles Serdan · institucion · Primaria. Parada más cercana: Telixtlahuaca (RA19), 707 m.
+- Escuela Primaria Basilio e Zarate · institucion · Primaria. Parada más cercana: Villa de Etla (RA19), 362 m.
+- Escuela Primaria Basilio Rojas · institucion · Primaria. Parada más cercana: MANUEL FERNANDEZ (RC02), 113 m.
+- Escuela Primaria Belisario Dominguez · institucion · Primaria. Parada más cercana: Telixtlahuaca (RA19), 1366 m.
+- Escuela Primaria Benito Juárez · Segunda Sección del Casco de San Antonio de la Cal · institucion · Primaria. Parada más cercana: SAN ANTONIO DE LA CAL (GE41), 461 m.
+- Escuela Primaria Bilingue Ignacio Zaragoza · institucion · Primaria. Parada más cercana: OYAMEL (RA02), 120 m.
+- Escuela Primaria Bilingue la Luz del Saber · institucion · Primaria. Parada más cercana: PROGRESO (RC15), 591 m.
+- Escuela Primaria Bilingue Nuevos Horizontes · institucion · Primaria. Parada más cercana: PROGRESO (RC15), 655 m.
+- Escuela Primaria Bilingue Rufino Tamayo · institucion · Primaria. Parada más cercana: NIÑOS HÉROES (RA02), 920 m.
+- Escuela Primaria Carlos a Carrillo · institucion · Primaria. Parada más cercana: SABINOS (RC01), 234 m.
+- Escuela Primaria Centro Escolar Morelos · institucion · Primaria. Parada más cercana: NIÑOS HÉROES DE CHAPULTEPEC (RA07), 68 m.
+- Escuela Primaria Cinco de Mayo Turno Matutino · institucion · Primaria. Parada más cercana: ITANDEHUI (RA06), 46 m.
+- Escuela Primaria Cinco de Mayo Vespertino · institucion · Primaria. Parada más cercana: ITANDEHUI (RA06), 45 m.
+- Escuela Primaria Constancia y Progreso · institucion · Primaria. Parada más cercana: MERCADO DE ARTESANIAS DE BARRO NEGRO (RC15), 243 m.
+- Escuela Primaria Cuauhtemoc · Agencia de Policía Esquipulas · institucion · Primaria. Parada más cercana: CRUCERO DE ARRAZOLA (RA08), 589 m.
+- Escuela Primaria Cuauhtemoc · Agencia de Pueblo Nuevo · institucion · Primaria. Parada más cercana: Vicente Guerrero (RA18), 130 m.
+- Escuela Primaria Cultura Campesina · institucion · Primaria. Parada más cercana: FLORES MAGÓN (RA02), 44 m.
+- Escuela Primaria Demetrio M Navarrete Matutino · institucion · Primaria. Parada más cercana: MONTE ALBÁN (RA11), 74 m.
+- Escuela Primaria Educación · institucion · Primaria. Parada más cercana: MONTE DE LOS OLIVOS (RC08), 195 m.
+- Escuela Primaria el Pensador Mexicano Clave 20DPR0283H · institucion · Primaria. Parada más cercana: LIBERTAD (RC02), 81 m.
+- Escuela Primaria Emiliano Zapata · Agencia de Pueblo Nuevo · institucion · Primaria. Parada más cercana: Vicente Guerrero (RA18), 190 m.
+- Escuela Primaria Emiliano Zapata Clave 20DPR1988C · institucion · Primaria. Parada más cercana: SANTA ELENA (RA08), 130 m.
+- Escuela Primaria Emiliano Zapata · Santa Cruz Amilpas · institucion · Primaria. Parada más cercana: VICENTE GUERRERO (RA04), 313 m.
+- Escuela Primaria Enrrique C Rebsamen · institucion · Primaria. Parada más cercana: GUADALUPE VICTORIA (RC01), 98 m.
+- Escuela Primaria Esfuerzo Comunitario · institucion · Primaria. Parada más cercana: TANQUE ELEVADO (RC13), 198 m.
+- Escuela Primaria España · institucion · Primaria. Parada más cercana: PRIV. DE LOS ALMENDROS (RC03), 176 m.
+- Escuela Primaria Estatal Francisco Marquez · institucion · Primaria. Parada más cercana: 7 REGIONES (RA02), 622 m.
+- Escuela Primaria Faustino G Olivera 20DPR0787Z · institucion · Primaria. Parada más cercana: Santiaguito Etla (RA19), 724 m.
+- Escuela Primaria Federal Benito Juárez · Santa María Coyotepec · institucion · Primaria. Parada más cercana: LAS AMERICAS (RC15), 251 m.
+- Escuela Primaria Federal Matutina Guelaguetza No Z143 · institucion · Primaria. Parada más cercana: TERMINAL DE CAMIONES SERTEXA (RA12), 348 m.
+- Escuela Primaria Federal Matutina Sor Juana Ines de la Cruz · institucion · Primaria. Parada más cercana: HOSPITAL PSIQUIATRICO (RC15), 781 m.
+- Escuela Primaria Federal Vespertina Josefa Ortiz de Dominguez · institucion · Primaria. Parada más cercana: JUÁREZ (RA02), 317 m.
+- Escuela Primaria Flavio Pérez Gasga · institucion · Primaria. Parada más cercana: COLÓN (RC03), 101 m.
+- Escuela Primaria Formal Morelos · institucion · Primaria. Parada más cercana: PRINCIPAL (RC15), 486 m.
+- Escuela Primaria Francisco González Bocanegra · institucion · Primaria. Parada más cercana: MIAHUATLÁN (RA02), 430 m.
+- Escuela Primaria Francisco I Madero · institucion · Primaria. Parada más cercana: BUSTAMANTE (RA08), 96 m.
+- Escuela Primaria Frida Khalo · institucion · Primaria. Parada más cercana: BASE MONTE ALBAN (RC07), 370 m.
+- Escuela Primaria General Antonio de León · institucion · Primaria. Parada más cercana: QUETZALCÓATL (RA08), 201 m.
+- Escuela Primaria General Francisco J Mugica Turno Matutino · institucion · Primaria. Parada más cercana: INSURGENTES (RC14), 132 m.
+- Escuela Primaria General Francisco J Mugica Turno Vespertino · institucion · Primaria. Parada más cercana: INSURGENTES (RC14), 132 m.
+- Escuela Primaria General Gregorio N. Chavez · institucion · Primaria. Parada más cercana: JOSÉ MARIA PINO SUAREZ (RC14), 178 m.
+- Escuela Primaria General Lázaro Cárdenas · institucion · Primaria. Parada más cercana: LA SOLEDAD (RC13), 190 m.
+- Escuela Primaria General Vicente Guerrero · institucion · Primaria. Parada más cercana: CASA DE LA CULTURA OAXAQUEÑA (RC03), 19 m.
+- Escuela Primaria Gregorio N Chavez · institucion · Primaria. Parada más cercana: GOLFO DE MÉXICO (RC11), 140 m.
+- Escuela Primaria Gregorio Torres Quintero · institucion · Primaria. Parada más cercana: GUADALUPE VICTORIA (RC01), 71 m.
+- Escuela Primaria Gregorio Torres Quintero Matutino · institucion · Primaria. Parada más cercana: GUADALUPE VICTORIA (RC01), 71 m.
+- Escuela Primaria Guadalupe Hinojosa de Murat · institucion · Primaria. Parada más cercana: OSCAR IBARRA (RA02), 150 m.
+- Escuela Primaria Hermanos Flores Magón · Los Ángeles · institucion · Primaria. Parada más cercana: BASE LIBRAMIENTO (RC05), 399 m.
+- Escuela Primaria Ignacio Allende · institucion · Primaria. Parada más cercana: PARQUE FRANCISCO I. MADERO (RC05), 46 m.
+- Escuela Primaria Ignacio Manuel Altamirano · institucion · Primaria. Parada más cercana: SAN ANTONIO DE LA CAL (GE41), 619 m.
+- Escuela Primaria Ignacio Manuel Altamirano 20DPR2644P · institucion · Primaria. Parada más cercana: SAN ANTONIO DE LA CAL (GE41), 463 m.
+- Escuela Primaria Ignacio Zaragoza · Agencia de Policía Nazareno Xoxo · institucion · Primaria. Parada más cercana: MORELOS (RC13), 483 m.
+- Escuela Primaria Ignacio Zaragoza · Las Fores Sur · institucion · Primaria. Parada más cercana: MERCADO ZONAL LAS FLORES (RA04), 266 m.
+- Escuela Primaria Ignacio Zaragoza · San Agustín de las Juntas · institucion · Primaria. Parada más cercana: PORFIRIO DIAZ (RC10), 505 m.
+- Escuela Primaria Ignacio Zaragoza · San Pablo Huitzo · institucion · Primaria. Parada más cercana: El Mezquite (RA19), 393 m.
+- Escuela Primaria Independencia de México 20DPR3520N · institucion · Primaria. Parada más cercana: HIDALGO (RC02), 401 m.
+- Escuela Primaria Jacobo Herrera Salazar · institucion · Primaria. Parada más cercana: POLICARPO (RA12), 46 m.
+- Escuela Primaria Jaime Torres Bodet Vespertina · institucion · Primaria. Parada más cercana: GUADALUPE VICTORIA (RC01), 71 m.
+- Escuela Primaria José María Morelos 20DPR3240D · institucion · Primaria. Parada más cercana: 30 DE ABRIL (RA08), 337 m.
+- Escuela Primaria José María Morelos · El Peñasco · institucion · Primaria. Parada más cercana: El Pedregal (RA19), 801 m.
+- Escuela Primaria José María Morelos y Pavon · institucion · Primaria. Parada más cercana: ESC. PRIM. JOSE MARIA MORELOS Y PAVON (RC10), 3 m.
+- Escuela Primaria José Vasconcelos 20DPR3220Q · institucion · Primaria. Parada más cercana: TEHUANTEPEC (RC09), 307 m.
+- Escuela Primaria Josefa Ortiz de Dominguez · Agencia Municipal de Santa María Ixcotel · institucion · Primaria. Parada más cercana: 16 DE SEPTIEMBRE (RT02), 70 m.
+- Escuela Primaria Josefa Ortiz de Dominguez · Independencia · institucion · Primaria. Parada más cercana: JUQUILITA (RA05), 696 m.
+- Escuela Primaria Juan Escutia · institucion · Primaria. Parada más cercana: LAZARO CÁRDENAS (RC08), 114 m.
+- Escuela Primaria Juan Jacobo Rousseau · Las Fores Sur · institucion · Primaria. Parada más cercana: MERCADO ZONAL LAS FLORES (RA04), 270 m.
+- Escuela Primaria Justo Sierra · Barrio Bajo · institucion · Primaria. Parada más cercana: Telixtlahuaca (RA19), 28 m.
+- Escuela Primaria Justo Sierra Mendez · institucion · Primaria. Parada más cercana: CAMINO EL POTRILLO (RA05), 268 m.
+- Escuela Primaria Justo Sierra · San Pablo Etla · institucion · Primaria. Parada más cercana: BASE BENITO JUAREZ (RC04), 522 m.
+- Escuela Primaria Lázaro Cárdenas · institucion · Primaria. Parada más cercana: 10 DE MARZO (RA07), 46 m.
+- Escuela Primaria Leona Vicario 20DPR3280E · institucion · Primaria. Parada más cercana: CRUZ DEL NORTE (RA04), 57 m.
+- Escuela Primaria Leona Vicario · Ivo Montoya · institucion · Primaria. Parada más cercana: BASE MONTOYA (RA11), 55 m.
+- Escuela Primaria Leyes de Reforma · Minería · institucion · Primaria. Parada más cercana: 30 DE ABRIL (RA08), 350 m.
+- Escuela Primaria Leyes de Reforma · San Agustín Yatareni · institucion · Primaria. Parada más cercana: LIBERTAD (RA03), 620 m.
+- Escuela Primaria Licenciado José Vasconcelos · institucion · Primaria. Parada más cercana: ESC. SEC. TEC. 106 (RA07), 788 m.
+- Escuela Primaria Luis Donaldo Colosio · institucion · Primaria. Parada más cercana: BASE PRIMERA ETAPA (RA06), 716 m.
+- Escuela Primaria Manuel Cabrera Carrasquedo · institucion · Primaria. Parada más cercana: SISTEMA DIF OAXACA (RA18), 118 m.
+- Escuela Primaria Manuel Sabino Crespo · institucion · Primaria. Parada más cercana: UNIDAD DEPORTIVA SABINO CRESPO (RA07), 85 m.
+- Escuela Primaria María del Carmen Serdan · institucion · Primaria. Parada más cercana: Hacienda Blanca (RA19), 68 m.
+- Escuela Primaria Matias Romero Turno Vespertino · institucion · Primaria. Parada más cercana: SABINOS (RC01), 235 m.
+- Escuela Primaria Matutina 30 de Abril · institucion · Primaria. Parada más cercana: MESA DE ANÁHUAC (RA05), 46 m.
+- Escuela Primaria Matutina Aquiles Serdan · institucion · Primaria. Parada más cercana: JUÁREZ (RA02), 308 m.
+- Escuela Primaria Matutina Benito Juárez · Agencia de Polícia Rancho Nuevo · institucion · Primaria. Parada más cercana: SAN DIEGO DE LOS HORNOS (RC12), 408 m.
+- Escuela Primaria Matutina Benito Juárez · Centro · institucion · Primaria. Parada más cercana: QUETZALCÓATL (RA08), 201 m.
+- Escuela Primaria Matutina Enrique Pestalozzi · institucion · Primaria. Parada más cercana: BUSTAMANTE (RA08), 96 m.
+- Escuela Primaria Matutina Independencia · institucion · Primaria. Parada más cercana: NUDO MIXTECO (RC09), 76 m.
+- Escuela Primaria Matutina Justo Sierra · institucion · Primaria. Parada más cercana: TANQUE ELEVADO (RA04), 98 m.
+- Escuela Primaria Matutina Leona Vicario · institucion · Primaria. Parada más cercana: La Luz (RA18), 283 m.
+- Escuela Primaria Matutina Niños Heroes · Centro · institucion · Primaria. Parada más cercana: Telixtlahuaca (RA19), 1063 m.
+- Escuela Primaria Matutina Niños Heroes · Lomas de San Juan · institucion · Primaria. Parada más cercana: Morelos (RA18), 434 m.
+- Escuela Primaria Matutina Paul Percy Harris · institucion · Primaria. Parada más cercana: Zonal Santa Rosa (RT01), 293 m.
+- Escuela Primaria Matutina Rafael Ramírez Castañeda · institucion · Primaria. Parada más cercana: REVOLUCION (RC01), 103 m.
+- Escuela Primaria Matutina Vicente Guerrero Clave 20DPR1891R · institucion · Primaria. Parada más cercana: INSURGENTES (RA08), 599 m.
+- Escuela Primaria Melchor Ocampo · institucion · Primaria. Parada más cercana: SECTOR POPULAR (RA12), 56 m.
+- Escuela Primaria Melchor Ocampo Clave 20DPR2594Y · institucion · Primaria. Parada más cercana: SANTA ELENA (RA08), 127 m.
+- Escuela Primaria México Turno Vespertino · institucion · Primaria. Parada más cercana: 16 DE SEPTIEMBRE (RT02), 70 m.
+- Escuela Primaria Miguel Cabrera · institucion · Primaria. Parada más cercana: BASE TLALIXTAC DE CABRERA (RC12), 145 m.
+- Escuela Primaria Miguel Hidalgo · Agencia de Policía Esquipulas · institucion · Primaria. Parada más cercana: CRUCERO DE ARRAZOLA (RA08), 588 m.
+- Escuela Primaria Miguel Hidalgo · Centro · institucion · Primaria. Parada más cercana: PARQUE FRANCISCO I. MADERO (RC05), 46 m.
+- Escuela Primaria Miguel Hidalgo Clave 20DPR1030L · institucion · Primaria. Parada más cercana: HIDALGO (RT02), 135 m.
+- Escuela Primaria Miguel Hidalgo y Costilla · institucion · Primaria. Parada más cercana: BASE JOYA (RC01), 160 m.
+- Escuela Primaria Moises Saenz · institucion · Primaria. Parada más cercana: PLAN DE AYALA (RC09), 51 m.
+- Escuela Primaria Narciso Mendoza · institucion · Primaria. Parada más cercana: JUPITER (RC08), 444 m.
+- Escuela Primaria Niños Heroes de Chapultepec · Díaz Ordaz · institucion · Primaria. Parada más cercana: IMSS (RC15), 43 m.
+- Escuela Primaria Niños Heroes de Chapultepec · Niños Héroes · institucion · Primaria. Parada más cercana: MIAHUATLÁN (RA02), 399 m.
+- Escuela Primaria Nueva Creacion Extension de 20DPR3274U · institucion · Primaria. Parada más cercana: EX GARITA (RA08), 348 m.
+- Escuela Primaria Otilio Montaño · institucion · Primaria. Parada más cercana: PLAN DE AYALA (RC09), 61 m.
+- Escuela Primaria Patria Libre · institucion · Primaria. Parada más cercana: Insurgentes (RA18), 207 m.
+- Escuela Primaria Patria y Libertad · institucion · Primaria. Parada más cercana: Santiago Suchilquitongo (RA19), 732 m.
+- Escuela Primaria Patria y Libertad Vespertina · institucion · Primaria. Parada más cercana: MIER Y TERÁN (RT05), 305 m.
+- Escuela Primaria Piedad Banuet · institucion · Primaria. Parada más cercana: SAN ANTONIO DE LA CAL (GE41), 174 m.
+- Escuela Primaria Presidente Aleman · institucion · Primaria. Parada más cercana: NUÑO DEL MERCADO (RA08), 88 m.
+- Escuela Primaria Presidente Juárez · institucion · Primaria. Parada más cercana: ESQUIPULAS (RA08), 324 m.
+- Escuela Primaria Prof Policarpo T Sánchez · institucion · Primaria. Parada más cercana: ESC. SEC. TEC. 106 (RA07), 54 m.
+- Escuela Primaria Profesor Moises Saenz · institucion · Primaria. Parada más cercana: EL CALVARIO (RC12), 1107 m.
+- Escuela Primaria Raúl Bolaños Cacho · institucion · Primaria. Parada más cercana: Santa Elena (RT01), 368 m.
+- Escuela Primaria Revolución Mexicana · institucion · Primaria. Parada más cercana: CENTRAL NORTE SUR (RA06), 157 m.
+- Escuela Primaria Ricardo Flores Magón · El Manantial · institucion · Primaria. Parada más cercana: LAGO VALSEQUILLO (RC05), 308 m.
+- Escuela Primaria Ricardo Flores Magón · Forestal · institucion · Primaria. Parada más cercana: ABETO (RA02), 203 m.
+- Escuela Primaria Ricardo Flores Magón · Vicente Guerrero · institucion · Primaria. Parada más cercana: ALLENDE (RC15), 314 m.
+- Escuela Primaria Rosario Castellanos 20DPR3331V · institucion · Primaria. Parada más cercana: TEJUPAN (RC09), 16 m.
+- Escuela Primaria Rufino Tamayo Clave 20DPR2413Y · institucion · Primaria. Parada más cercana: IMSS (RC15), 41 m.
+- Escuela Primaria Rural Aquiles Serdan IEEPO · institucion · Primaria. Parada más cercana: INDEPENDENCIA (RT02), 397 m.
+- Escuela Primaria Rural Basilio Rojas Clave 20DPR0560U · institucion · Primaria. Parada más cercana: PUENTE PEATONAL SAN JACINTO AMILPAS (RC06), 235 m.
+- Escuela Primaria Rural Cuauhtemoc · institucion · Primaria. Parada más cercana: PIMO (RA19), 496 m.
+- Escuela Primaria Rural Federal Cuauhtemoc · institucion · Primaria. Parada más cercana: BASE REYES MANTECÓN (RC15), 273 m.
+- Escuela Primaria Rural Federal Presidente Juárez · institucion · Primaria. Parada más cercana: BASE SATÉLITE (RA08), 724 m.
+- Escuela Primaria Simbolos Patrios · institucion · Primaria. Parada más cercana: CALLE TRES (RC09), 609 m.
+- Escuela Primaria Simón Bolivar · institucion · Primaria. Parada más cercana: AV. FERROCARRIL GUILLERMO PRIETO (RA08), 246 m.
+- Escuela Primaria Sor Juana Ines de la Cruz · institucion · Primaria. Parada más cercana: Francisco Flores (RA19), 431 m.
+- Escuela Primaria Tierra y Libertad · Agencia de Pueblo Nuevo · institucion · Primaria. Parada más cercana: LÁZARO CÁRDENAS (RC05), 62 m.
+- Escuela Primaria Tierra y Libertad · Agencia Municipal de Donají · institucion · Primaria. Parada más cercana: ÁLVARO OBREGÓN (RC01), 147 m.
+- Escuela Primaria Unión y Progreso · institucion · Primaria. Parada más cercana: Ex Hacienda Santa Rosa (RT01), 78 m.
+- Escuela Primaria Urbana 15 de Septiembre · institucion · Primaria. Parada más cercana: SAUCES (RC01), 171 m.
+- Escuela Primaria Urbana Federal 20 de Noviembre · institucion · Primaria. Parada más cercana: BASE SAN LUIS BELTRAN (RA13), 68 m.
+- Escuela Primaria Urbana Federal 21 de Agosto · institucion · Primaria. Parada más cercana: PRIV. ALIANZA (RA03), 34 m.
+- Escuela Primaria Urbana Federal 27 de Septiembre · institucion · Primaria. Parada más cercana: EDUARDO MATA (RC12), 154 m.
+- Escuela Primaria Urbana Federal Antequera · institucion · Primaria. Parada más cercana: BASE MONTOYA (RA11), 236 m.
+- Escuela Primaria Urbana Federal Articulo 123 · institucion · Primaria. Parada más cercana: MÓDULO AZUL (RA05), 262 m.
+- Escuela Primaria Urbana Federal Cuauhtemoc · institucion · Primaria. Parada más cercana: Villa de Etla (RA19), 522 m.
+- Escuela Primaria Urbana Federal Hnos Flores Magón Turno Matutino · institucion · Primaria. Parada más cercana: Parque del Amor (RA18), 56 m.
+- Escuela Primaria Urbana Federal Jesús González Ortega · institucion · Primaria. Parada más cercana: MAGNOLIA (RC03), 58 m.
+- Escuela Primaria Urbana Federal Matutina Andrés Portillo · institucion · Primaria. Parada más cercana: MARTIRIANO ARANDA (RC14), 138 m.
+- Escuela Primaria Urbana Federal Matutina Independencia · institucion · Primaria. Parada más cercana: ZEMPOALTEPETL (RC09), 102 m.
+- Escuela Primaria Urbana Federal Matutina Libertadores de América · institucion · Primaria. Parada más cercana: Los Laureles (RT01), 358 m.
+- Escuela Primaria Urbana Federal Matutina Luis Donaldo Colosio Murrieta · institucion · Primaria. Parada más cercana: EUCALIPTOS (RC15), 562 m.
+- Escuela Primaria Urbana Federal Matutina Profesor Vicente González Díaz · institucion · Primaria. Parada más cercana: MIER Y TERÁN (RT05), 305 m.
+- Escuela Primaria Urbana Federal Narciso Mendoza · institucion · Primaria. Parada más cercana: Cuauhtémoc (RA18), 141 m.
+- Escuela Primaria Urbana Federal Porfirio Díaz · institucion · Primaria. Parada más cercana: XICOTÉNCATL (RC09), 165 m.
+- Escuela Primaria Urbana Federal Vespertina Benito Juárez Clave 20DPR2355Y · institucion · Primaria. Parada más cercana: Los Laureles (RT01), 354 m.
+- Escuela Primaria Urbana General Lázaro Cárdenas · institucion · Primaria. Parada más cercana: BASE ISSSTE (RC13), 237 m.
+- Escuela Primaria Urbana Matutina Adolfo López Mateos · institucion · Primaria. Parada más cercana: MONUMENTO ALA MADRE (RC02), 129 m.
+- Escuela Primaria Urbana Matutina Benito Juárez Clave 20DPR1792R · institucion · Primaria. Parada más cercana: ABRAHAM CASTELLANOS (RT05), 88 m.
+- Escuela Primaria Urbana Matutina Cuauhtemoc · institucion · Primaria. Parada más cercana: 13 DE SEPTIEMBRE (RT05), 115 m.
+- Escuela Primaria Urbana Matutina Francisco Zarco · institucion · Primaria. Parada más cercana: RIO DE LA LOZA (RC01), 169 m.
+- Escuela Primaria Urbana Matutina Mendez · institucion · Primaria. Parada más cercana: MIGUEL CABRERA (RC12), 230 m.
+- Escuela Primaria Urbana Monte Alban Clave 20DPR3241C · institucion · Primaria. Parada más cercana: SANTA ELENA (RA08), 493 m.
+- Escuela Primaria Urbana Profesora Beatriz Avila García · institucion · Primaria. Parada más cercana: FLORENCIA (RC03), 25 m.
+- Escuela Primaria Urbana Vespertina Cristobal Colón · institucion · Primaria. Parada más cercana: PANTEON DEL EX MARQUESADO (RA04), 61 m.
+- Escuela Primaria Urbana Vespertina Obrero Mundial · institucion · Primaria. Parada más cercana: MÓDULO AZUL (RA05), 254 m.
+- Escuela Primaria Valerio Trujano · institucion · Primaria. Parada más cercana: PALACIO MUNICIPAL DE ANIMAS TRUJANO (RC10), 366 m.
+- Escuela Primaria Vespertina Cuauhtemoc · institucion · Primaria. Parada más cercana: CBTIS 123 (RA04), 17 m.
+- Escuela Primaria Vespertina Ejercito Mexicano · institucion · Primaria. Parada más cercana: REVOLUCION (RC01), 103 m.
+- Escuela Primaria Vespertina Emiliano Zapata · institucion · Primaria. Parada más cercana: CENTRAL NORTE SUR (RA06), 157 m.
+- Escuela Primaria Vespertina Francisco Javier Mina · institucion · Primaria. Parada más cercana: Parque del Amor (RA18), 56 m.
+- Escuela Primaria Vespertina Gabriela Mistral · institucion · Primaria. Parada más cercana: MESA DE ANÁHUAC (RA05), 46 m.
+- Escuela Primaria Vespertina José Vasconcelos · institucion · Primaria. Parada más cercana: PORFIRIO DIAZ (RC10), 508 m.
+- Escuela Primaria Vespertina Juan Escutia · institucion · Primaria. Parada más cercana: La Luz (RA18), 283 m.
+- Escuela Primaria Vespertina Margarita Maza de Juárez · Villa de Etla · institucion · Primaria. Parada más cercana: Villa de Etla (RA19), 362 m.
+- Escuela Primaria Vespertina Mariano Matamoros · institucion · Primaria. Parada más cercana: CASA DE LA CULTURA OAXAQUEÑA (RC03), 23 m.
+- Escuela Primaria Vespertina Melchor Ocampo · institucion · Primaria. Parada más cercana: SISTEMA DIF OAXACA (RA18), 117 m.
+- Escuela Primaria Vespertina Nezahualcoyotl · institucion · Primaria. Parada más cercana: MONUMENTO ALA MADRE (RC02), 122 m.
+- Escuela Primaria Vespertina Niño Artillero · institucion · Primaria. Parada más cercana: GUADALUPE VICTORIA (RC01), 98 m.
+- Escuela Primaria Vespertina Ricardo Flores Magón Clave 20DPR2145T · institucion · Primaria. Parada más cercana: INSURGENTES (RA08), 601 m.
+- Escuela Primaria Vespertina Venustiano Carranza · institucion · Primaria. Parada más cercana: NUÑO DEL MERCADO (RA08), 102 m.
+- Escuela Primaria Vespertina Victoriano González · institucion · Primaria. Parada más cercana: FLORENCIA (RC03), 25 m.
+- Escuela Primaria Vicente Guerrero Cct 20DPR4250R · institucion · Primaria. Parada más cercana: TEHUANTEPEC (RC09), 306 m.
+- Escuela Primaria Vicente Guerrero · Jacarandas · institucion · Primaria. Parada más cercana: QUETZALCÓATL (RA02), 312 m.
+- Escuela Primaria Vicente Guerrero · Vicente Guerrero · institucion · Primaria. Parada más cercana: ALLENDE (RC15), 316 m.
+- Escuela Primaria Víctor Bravo Ahuja 20DPR2211B Matutino · institucion · Primaria. Parada más cercana: PERÚ (RT02), 461 m.
+- Escuela Primaria Víctor Bravo Ahuja 20DPR2990Y · institucion · Primaria. Parada más cercana: ESC. SEC. TEC. 106 (RA07), 783 m.
+- Escuela Secundaria Federal Heberto Castillo · institucion · Secundaria. Parada más cercana: PRINCIPAL (RC15), 1008 m.
+- Escuela Secundaria Federal José Vasconcelos · institucion · Secundaria. Parada más cercana: CBTIS26 (RC03), 70 m.
+- Escuela Secundaria Federal No 72- 71 27 de Septiembre 20DES0083C · institucion · Secundaria. Parada más cercana: Santiaguito Etla (RA19), 190 m.
+- Escuela Secundaria Federal Número 3 Ricardo Flores Magón · institucion · Secundaria. Parada más cercana: MIGUEL CABRERA (RC12), 701 m.
+- Escuela Secundaria Federal Reforma Agraria Cct 20DES0137Q · institucion · Secundaria. Parada más cercana: EMILIANO ZAPATA (RC15), 98 m.
+- Escuela Secundaria General 144 Rodolfo Morales · institucion · Secundaria. Parada más cercana: AJUSCO (RC03), 206 m.
+- Escuela Secundaria General 21 de Noviembre · institucion · Secundaria. Parada más cercana: DONAJÍ (RC07), 729 m.
+- Escuela Secundaria General Andrés Henestroza Clave 20DES0237P · institucion · Secundaria. Parada más cercana: Rio Santiago (RA18), 282 m.
+- Escuela Secundaria General Gregorio Torres Quintero Clave 20DES0089X · institucion · Secundaria. Parada más cercana: CENTRO DE SALUD URBANO N°2 (RA07), 186 m.
+- Escuela Secundaria General Guadalupe Hinojosa de Murat · institucion · Secundaria. Parada más cercana: 12 DE OCTUBRE (RC12), 391 m.
+- Escuela Secundaria General Heroes de Chapultepec Clave 20DES0205X · institucion · Secundaria. Parada más cercana: SANTA ANITA (RA08), 123 m.
+- Escuela Secundaria General José María Bradomin · institucion · Secundaria. Parada más cercana: MERCADO ZONAL LAS FLORES (RA04), 512 m.
+- Escuela Secundaria General José Vasconcelos · institucion · Secundaria. Parada más cercana: BASE HOSPITAL GENERAL DE LA MUJER Y EL NIÑO OAXAQUEÑO (RC15), 674 m.
+- Escuela Secundaria General Lic Genaro V Vasquez · institucion · Secundaria. Parada más cercana: SAMARIA (RA08), 588 m.
+- Escuela Secundaria General Moises Saens Garza · institucion · Secundaria. Parada más cercana: EL LLANO (RA12), 67 m.
+- Escuela Secundaria General No 127 Macedonio Alcala Prieto · institucion · Secundaria. Parada más cercana: LOS ÁRBOLES (RC14), 59 m.
+- Escuela Secundaria General Nuevo México · institucion · Secundaria. Parada más cercana: Guerrero (RA18), 24 m.
+- Escuela Secundaria General Rafael Ramírez · institucion · Secundaria. Parada más cercana: TERCERA PRIVADA NORTE (RC15), 265 m.
+- Escuela Secundaria General Rufino Tamayo · Riberas del Atoyac · institucion · Secundaria. Parada más cercana: Rancho Escondido (RT01), 598 m.
+- Escuela Secundaria General Rufino Tamayo · Santa Cruz Amilpas · institucion · Secundaria. Parada más cercana: CRUZ DEL NORTE (RA04), 82 m.
+- Escuela Secundaria Técnica 114 · institucion · Secundaria técnica. Parada más cercana: Santiago Suchilquitongo (RA19), 502 m.
+- Escuela Secundaria Técnica 116 · institucion · Secundaria técnica. Parada más cercana: 2° PRIV. DE IGANCIO ZARAGOZA (RC12), 220 m.
+- Escuela Secundaria Técnica 121 · institucion · Secundaria técnica. Parada más cercana: BLVRD. DEL NIÑO OAXAQUEÑO (RC15), 76 m.
+- Escuela Secundaria Técnica 170 20DST0185S · institucion · Secundaria técnica. Parada más cercana: TEHUANTEPEC (RC09), 86 m.
+- Escuela Secundaria Técnica 190 Clave 20DST0207N · institucion · Secundaria técnica. Parada más cercana: MACEDONIO ALCALÁ (RC12), 122 m.
+- Escuela Secundaria Técnica #215 Clave 20DST0232M · institucion · Secundaria técnica. Parada más cercana: LEONA VICARIO (RC06), 21 m.
+- Escuela Secundaria Técnica 216 Clave 20DST0233L · institucion · Secundaria técnica. Parada más cercana: SANTA ELENA (RA08), 359 m.
+- Escuela Secundaria Técnica 252 · institucion · Secundaria técnica. Parada más cercana: LAS AMERICAS (RC15), 374 m.
+- Escuela Secundaria Técnica 253 · institucion · Secundaria técnica. Parada más cercana: FRACC. ESMERALDA (RC04), 281 m.
+- Escuela Secundaria Técnica 6 · institucion · Secundaria técnica. Parada más cercana: ESC. SEC. TEC. N° 6 (RA03), 59 m.
+- Escuela Secundaria Técnica 80 · institucion · Secundaria técnica. Parada más cercana: NUEVO MÉXICO (RC05), 284 m.
+- Escuela Secundaria Técnica 85 · institucion · Secundaria técnica. Parada más cercana: BASE MÓDULO AZUL (RA11), 292 m.
+- Escuela Secundaria Técnica Internado Reyes Mantecon 14 · institucion · Secundaria técnica. Parada más cercana: BASE REYES MANTECÓN (RC15), 111 m.
+- Escuela Secundaria Técnica Margarita Aguilar Díaz · institucion · Secundaria. Parada más cercana: AV. BELISARIO DOMINGUEZ (RC03), 127 m.
+- Escuela Secundaria Técnica N 1 · institucion · Secundaria técnica. Parada más cercana: PRIV. ALIANZA (RA03), 46 m.
+- Escuela Secundaria Técnica No 252 · institucion · Secundaria técnica. Parada más cercana: Escuela Técnica N. 252 (RT02), 29 m.
+- Escuela Secundaria Técnica No 64 · institucion · Secundaria técnica. Parada más cercana: GLORIETA NIÑOS HEROES (RT05), 92 m.
+- Escuela Secundaria Técnica Núm 278 Cve 20DSTO295Y · institucion · Secundaria técnica. Parada más cercana: LIBERTAD (RA03), 620 m.
+- Escuela Secundaria Técnica Número 084 Turno Vespertino · institucion · Secundaria técnica. Parada más cercana: Villa de Etla (RA19), 379 m.
+- Escuela Secundaria Técnica Número 10 · institucion · Secundaria técnica. Parada más cercana: Lázaro Cardenas (RA18), 198 m.
+- Escuela Secundaria Técnica Número 100 · institucion · Secundaria técnica. Parada más cercana: SAN ANTONIO DE LA CAL (GE41), 526 m.
+- Escuela Secundaria Técnica Número 106 · institucion · Secundaria técnica. Parada más cercana: ESC. SEC. TEC. 106 (RA07), 28 m.
+- Escuela Secundaria Técnica Número 108 · institucion · Secundaria técnica. Parada más cercana: POLICARPO (RA12), 108 m.
+- Escuela Secundaria Técnica Número 118 · institucion · Secundaria técnica. Parada más cercana: REVOLUCIÓN (RC01), 138 m.
+- Escuela Secundaria Técnica Número 139 · institucion · Secundaria técnica. Parada más cercana: ESC. SEC. TÉC. N° 139 (RC09), 10 m.
+- Escuela Secundaria Técnica Número 169 · institucion · Secundaria técnica. Parada más cercana: BASE BENITO JUAREZ (RC04), 413 m.
+- Escuela Secundaria Técnica Número 177 · institucion · Secundaria técnica. Parada más cercana: MIGUEL MÉNDEZ (RA11), 347 m.
+- Escuela Secundaria Técnica Número 186 · institucion · Secundaria técnica. Parada más cercana: NIÑOS HÉROES (RA02), 396 m.
+- Escuela Secundaria Técnica Número 192 · institucion · Secundaria técnica. Parada más cercana: SAN FERNANDO (RC01), 47 m.
+- Escuela Secundaria Técnica Número 248 · institucion · Secundaria técnica. Parada más cercana: ESC. SEC. TEC. 248 (RC09), 33 m.
+- Escuela Secundaria Técnica Número 259 Extension Colonia Guelaguetza · institucion · Secundaria técnica. Parada más cercana: POCHUTLA (RA02), 394 m.
+- Escuela Secundaria Técnica Número 76 Rufino Tamayo · institucion · Secundaria técnica. Parada más cercana: Ojo de Agua (RA19), 484 m.
+- Escuela Secundaria Técnica Número 84 Turno Matutino · institucion · Secundaria técnica. Parada más cercana: Villa de Etla (RA19), 377 m.
+- Escuela Secundaria Vicente Guerrero 105 Matutino · institucion · Secundaria. Parada más cercana: Manuel Gómez Morin (RA18), 125 m.
+- Escuela Secundaria Vicente Guerrero 105 Vespertino · institucion · Secundaria. Parada más cercana: Manuel Gómez Morin (RA18), 125 m.
+- Escuela Solar Infantil Oaxaqueño · institucion · Escuela. Parada más cercana: MORELOS (RA04), 76 m.
+- Escuela Sor Juana Ines de la Cruz · institucion · Primaria. Parada más cercana: ZAPOTECA (RC07), 78 m.
+- Escuela Telesecundaria 20DTV128O · institucion · Secundaria. Parada más cercana: SABINO CRESPO (RC13), 97 m.
+- Escuela Telesecundaria · Agencia de Policía Nazareno Xoxo · institucion · Secundaria. Parada más cercana: PUENTE DE NAZARENO XOXO (RC13), 57 m.
+- Escuela Telesecundaria · Agencia de Pueblo Nuevo · institucion · Secundaria. Parada más cercana: VICENTE GUERRERO (RT05), 263 m.
+- Escuela Telesecundaria de la Colonia Mineria Xoxocotlán · institucion · Secundaria. Parada más cercana: BASE SATÉLITE (RA08), 367 m.
+- Escuela Telesecundaria Heroes Nacionales Clave 20DTV0392N · institucion · Secundaria. Parada más cercana: SIDERITA (RA07), 511 m.
+- Escuela Telesecundaria · Ivo Montoya · institucion · Secundaria. Parada más cercana: MARGARITA MAZA (RA11), 119 m.
+- Escuela Telesecundaria Juana Granados Vera · institucion · Secundaria. Parada más cercana: PLAZA OAXACA (RA05), 349 m.
+- Escuela Telesecundaria · Lomas de la Cuesta · institucion · Secundaria. Parada más cercana: LA CUESTA (RC15), 587 m.
+- Escuela Telesecundaria Nueva Creacion · institucion · Secundaria. Parada más cercana: MEZQUITE (RC07), 289 m.
+- Escuela Telesecundaria Número 224 · institucion · Secundaria. Parada más cercana: PIMO (RA19), 454 m.
+- Escuela Telesecundaria · San Juan Bautista la Raya · institucion · Secundaria. Parada más cercana: AV. FRANCISCO I. MADERO (RC11), 254 m.
+- Escuela Telesecundaria Trinidad de Viguera 20DTV0424P · institucion · Secundaria. Parada más cercana: HIDALGO (RC02), 83 m.
+- Escuela Telesecundario Sin Nombre · institucion · Secundaria. Parada más cercana: El Pedregal (RA19), 1318 m.
+- Escuela Urbana Federal Cesar a Ruiz · institucion · Primaria. Parada más cercana: Cuauhtémoc (RA18), 143 m.
+- Escuela Valentin Gómez Farias 20DPR1577A · institucion · Primaria. Parada más cercana: Santo Domingo Barrio Bajo (RA19), 1058 m.
+- Escuela Vespertina José Vasconcelos · institucion · Primaria. Parada más cercana: POLICARPO (RA12), 47 m.
+- Escuelas de Educación Primaria del Sector Público Sin Nombre · institucion · Primaria. Parada más cercana: EL BAJÍO (RC13), 1223 m.
+- Escuelas Primaria Rural Cuauhtemoc · institucion · Primaria. Parada más cercana: LÁZARO CÁRDENAS (RA02), 110 m.
+- Estacionamiento Imagenologia Siglo XXI · institucion · Hospital. Parada más cercana: AV. FUERZA AEREA MEXICANA (RA02), 116 m.
+- Facultad de Arquitectura 5 de Mayo · institucion · Universidad. Parada más cercana: MANUEL FERNÁNDEZ FIALLO (RA12), 95 m.
+- Facultad de Arquitectura 5 de Mayo Postgrado · institucion · Universidad. Parada más cercana: ANDADOR TURISTICO (GE31), 88 m.
+- Facultad de Arquitectura Diseño y Urbanismo · institucion · Universidad. Parada más cercana: FACULTAD DE ENFERMERIA (RT05), 43 m.
+- Facultad de Bellas Artes · institucion · Universidad. Parada más cercana: DIAZ ORDÁZ (RC02), 101 m.
+- Facultad de Ciencias · institucion · Universidad. Parada más cercana: FACULTAD DE ENFERMERIA (RT05), 43 m.
+- Facultad de Contaduría y Administración · institucion · Universidad. Parada más cercana: FACULTAD DE ENFERMERIA (RT05), 43 m.
+- Facultad de Cultura Física y Deporte · institucion · Universidad. Parada más cercana: GYM UNIVERSITARIO (RC03), 288 m.
+- Facultad de Derecho y Ciencias Sociales · institucion · Universidad. Parada más cercana: FACULTAD DE ENFERMERIA (RT05), 43 m.
+- Facultad de Economía · institucion · Universidad. Parada más cercana: FACULTAD DE ENFERMERIA (RT05), 43 m.
+- Facultad de Enfermería · institucion · Universidad. Parada más cercana: FACULTAD DE ENFERMERIA (RT05), 43 m.
+- Facultad de Idiomas · institucion · Universidad. Parada más cercana: FACULTAD DE ENFERMERIA (RT05), 43 m.
+- Facultad de Idiomas Sede Burgoa · institucion · Universidad. Parada más cercana: IGNACIO ZARAGOZA (RC15), 100 m.
+- Facultad de Medicina Veterinaria y Zootecnia · institucion · Universidad. Parada más cercana: FACULTAD DE ENFERMERIA (RT05), 43 m.
+- Facultad de Medicina y Cirugia · institucion · Universidad. Parada más cercana: HOSPITAL CIVIL (RA11), 48 m.
+- Facultad de Odontología · institucion · Universidad. Parada más cercana: FACULTAD DE ENFERMERIA (RT05), 43 m.
+- Facultad de Sistemas Biologicas e Innovacion Tecnológica · institucion · Universidad. Parada más cercana: FACULTAD DE ENFERMERIA (RT05), 43 m.
+- Farmcias Bienestar · institucion · Centro de salud. Parada más cercana: 10 DE MARZO (RA07), 121 m.
+- Focopo Escuela de Capacitación Obrera · institucion · Escuela. Parada más cercana: LIBRAMIENTO (RC04), 44 m.
+- Francisco I Madero · institucion · Primaria. Parada más cercana: JARDIN MADERO (RT05), 27 m.
+- Fucam · institucion · Hospital. Parada más cercana: BASE CRIT (RA05), 491 m.
+- Fundacion Educativa Angelopolis 5 de Mayo · institucion · Escuela. Parada más cercana: Presidente General Eulalio Gutierrez (RA18), 20 m.
+- Fundacion Marie Stopes México · institucion · Hospital. Parada más cercana: AV. FUERZA AEREA MEXICANA (RA02), 13 m.
+- Gineser Oaxaca Clínica Ginecologica · institucion · Hospital. Parada más cercana: MERAZ (RC01), 15 m.
+- Grupo Educativo de México · institucion · Universidad. Parada más cercana: MANUEL RUIZ (RA03), 143 m.
+- Grupo Isima Oaxaca · institucion · Universidad. Parada más cercana: IMSS (GE11), 124 m.
+- Hospital Bianni San José · institucion · Hospital. Parada más cercana: MIGUEL CABRERA (RA08), 49 m.
+- Hospital Cardiologico del Sureste · institucion · Hospital. Parada más cercana: AV. FUERZA AEREA MEXICANA (RA08), 135 m.
+- Hospital Clínica Médica Quirurgica San Juanito · institucion · Hospital. Parada más cercana: Escobilla (RA18), 43 m.
+- Hospital Clínica Santa Anita · institucion · Hospital. Parada más cercana: Santa Anita (RT01), 11 m.
+- Hospital de la Niñez Oaxaqueña · institucion · Hospital. Parada más cercana: BLVRD. DEL NIÑO OAXAQUEÑO (RC15), 358 m.
+- Hospital del Seguro Social · institucion · Hospital. Parada más cercana: IMSS (RC15), 40 m.
+- Hospital Fundacion Padre Angel Vasconcelos · institucion · Hospital. Parada más cercana: MORELOS (RC02), 74 m.
+- Hospital General de la Mujer y el Niño Oaxaqueño · institucion · Hospital. Parada más cercana: HOSPITAL PSIQUIATRICO (RC15), 78 m.
+- Hospital General Dr Aurelio Valdivieso · institucion · Hospital. Parada más cercana: FUENTE DE LAS 8 REGIONES (RA02), 89 m.
+- Hospital Médico Quirurgico Doctor José Diego Mota · institucion · Hospital. Parada más cercana: AMATISTA (RC09), 279 m.
+- Hospital Miltar de Zona de Ixcotel Oaxaca · institucion · Hospital. Parada más cercana: 28° ZONA MILITAR (RA03), 214 m.
+- Hospital Molina · institucion · Hospital. Parada más cercana: ALLENDE (RA08), 148 m.
+- Hospital Oaxaca · institucion · Hospital. Parada más cercana: DR. PARDO (RC15), 82 m.
+- Hospital Psiquiatrico Cruz del Sur · institucion · Hospital. Parada más cercana: HOSPITAL PSIQUIATRICO (RC15), 13 m.
+- Hospital Reforma · institucion · Hospital. Parada más cercana: HUMBOLDT (RA12), 116 m.
+- Hospital Regional de Alta Especialidad de Oaxaca · institucion · Hospital. Parada más cercana: BLVRD. DEL NIÑO OAXAQUEÑO (RC15), 535 m.
+- Hospital Regional Presidente Benito Juárez · institucion · Hospital. Parada más cercana: HOSPITAL ISSSTE (RC13), 71 m.
+- Hospital San Lucas · institucion · Hospital. Parada más cercana: AV. BELISARIO DOMINGUEZ (RA11), 104 m.
+- Hospital San Martín Caballero · institucion · Hospital. Parada más cercana: SIERRA JUÁREZ (RA06), 76 m.
+- Icid Preparatoria · institucion · Bachillerato. Parada más cercana: Villa de Etla (RA19), 415 m.
+- Ieea · institucion · Escuela. Parada más cercana: EL LLANO (RC03), 137 m.
+- Ieea Instituto Estatal de Educación Para Adultos · institucion · Escuela. Parada más cercana: SAN ANTONIO DE LA CAL (GE41), 890 m.
+- Impulsora al Desarrollo Educativo Bolaños Pérez · institucion · Escuela. Parada más cercana: PANTEÓN DEL EX MARQUESADO (RC02), 89 m.
+- Insituto de Estudios Superiores en Desarrollo Humano · institucion · Universidad. Parada más cercana: PUERTO MARQUEZ (RC15), 341 m.
+- Instituto Americano · institucion · Escuela. Parada más cercana: MIGUEL CABRERA (RA08), 108 m.
+- Instituto Bernal Díaz del Castillo · institucion · Universidad. Parada más cercana: AV. FUERZA AEREA MEXICANA (RA08), 260 m.
+- Instituto Blaise Pascale · institucion · Escuela. Parada más cercana: IMSS (GE11), 159 m.
+- Instituto Carlos Gracida · Centro · institucion · Escuela. Parada más cercana: FERROCARRIL NORTE (RA12), 149 m.
+- Instituto Carlos Gracida · Exhacienda Candiani · institucion · Escuela. Parada más cercana: FRESNITO (RA05), 20 m.
+- Instituto de Capacitación e Innovacion Digital · institucion · Universidad. Parada más cercana: GUADALUPE VICTORIA (RC09), 33 m.
+- Instituto de Capacitación Tecnológica Apis · institucion · Bachillerato. Parada más cercana: PLAZA V (RT05), 337 m.
+- Instituto de Ciencias de la Educación · institucion · Universidad. Parada más cercana: FACULTAD DE ENFERMERIA (RT05), 43 m.
+- Instituto de Ciencias Juridicas de Oaxaca · institucion · Universidad. Parada más cercana: REFORMA (RC14), 90 m.
+- Instituto de Estudios Superiores en Artes Escenicas de Oaxaca · institucion · Universidad. Parada más cercana: LA RAYA (RA04), 4 m.
+- Instituto de Estudios Universitarios Plantel Oaxaca · institucion · Universidad. Parada más cercana: FUENTE DE LAS 8 REGIONES (RA02), 120 m.
+- Instituto de Formación Avanzada de Antequera · institucion · Escuela. Parada más cercana: MÁRTIRES DE CHICAGO (RA13), 25 m.
+- Instituto de Innovacion y Tecnologías Educativas · institucion · Universidad. Parada más cercana: MARCOS PEREZ (RC13), 99 m.
+- Instituto de Investagaciones Sociologicas de la UABJO · institucion · Universidad. Parada más cercana: MURGUIA (RA08), 20 m.
+- Instituto de Investigaciones en Humanidades · institucion · Universidad. Parada más cercana: MANUEL FERNÁNDEZ FIALLO (RA12), 74 m.
+- Instituto de Investigaciones Historicas Unidad Oaxaca · institucion · Universidad. Parada más cercana: CONSTITUCIÓN (RA12), 108 m.
+- Instituto de Investigaciones Sociologicas · institucion · Universidad. Parada más cercana: FACULTAD DE ENFERMERIA (RT05), 43 m.
+- Instituto de Matematicas de la UNAM · institucion · Universidad. Parada más cercana: ZÁRATE (RA02), 288 m.
+- Instituto Espacio Recreativo · institucion · Escuela. Parada más cercana: CBTIS26 (RC03), 306 m.
+- Instituto Estatal de Educación Para Adultos · Agencia de Policía Montoya · institucion · Escuela. Parada más cercana: FLORES MAGÓN (RA02), 12 m.
+- Instituto Estatal de Educación Para Adultos · Barrio de la Santa Cruz · institucion · Escuela. Parada más cercana: INSURGENTES (RA08), 174 m.
+- Instituto Estatal de Educación Para Adultos · Centro · institucion · Escuela. Parada más cercana: Telixtlahuaca (RA19), 989 m.
+- Instituto Estatal de Educación Para Adultos · San Agustín de las Juntas · institucion · Escuela. Parada más cercana: PORFIRIO DIAZ (RC10), 209 m.
+- Instituto Estatal de Educación Para Adultos · Villa de Etla · institucion · Escuela. Parada más cercana: Villa de Etla (RA19), 610 m.
+- Instituto Flandes del Olimpo · institucion · Escuela. Parada más cercana: BELISARIO DOMINGUEZ (RA06), 163 m.
+- Instituto Guelaguetza · institucion · Escuela. Parada más cercana: NIÑOS HÉROES (RA02), 165 m.
+- Instituto Hinckley · institucion · Escuela. Parada más cercana: Vicente Suárez (RT01), 82 m.
+- Instituto Irving Eden · institucion · Escuela. Parada más cercana: Villa de Etla (RA19), 684 m.
+- Instituto Johann Goethe · institucion · Escuela. Parada más cercana: Fresnos (RA18), 131 m.
+- Instituto Komensky de Oaxaca · institucion · Escuela. Parada más cercana: PIMO (RA19), 607 m.
+- Instituto Libre de Comercio y Administración · institucion · Escuela. Parada más cercana: SANTOS DEGOLLADO (RC03), 16 m.
+- Instituto Liceo Pierre de Coubertin · institucion · Escuela. Parada más cercana: LAURELES (RA02), 47 m.
+- Instituto Livingstone · institucion · Escuela. Parada más cercana: AJUSCO (RC03), 167 m.
+- Instituto Luis Sarmiento · institucion · Escuela. Parada más cercana: 7 DE ENERO (RA06), 207 m.
+- Instituto Margarita Aguilar Díaz · institucion · Escuela. Parada más cercana: AV. BELISARIO DOMINGUEZ (RC03), 129 m.
+- Instituto Mexicano de Ciencias Medicas Imedi Campus Oaxaca · institucion · Universidad. Parada más cercana: MIGUEL HIDALGO (RC03), 103 m.
+- Instituto México Britanico · institucion · Escuela. Parada más cercana: AV. MEXICO 68 (RC15), 149 m.
+- Instituto Minerva · institucion · Escuela. Parada más cercana: XÓCHITL (RC09), 98 m.
+- Instituto Moctezuma · institucion · Escuela. Parada más cercana: CUAUHTÉMOC (RA07), 157 m.
+- Instituto Multidisciplinario de Especializacion · institucion · Universidad. Parada más cercana: FAISÁN (RA05), 113 m.
+- Instituto Oaxaqueño de Desarrollo Integral · institucion · Universidad. Parada más cercana: CALLE TRES (RC09), 300 m.
+- Instituto Patricia de Napoles · institucion · Escuela. Parada más cercana: HIGOS (RC02), 92 m.
+- Instituto Pedadi · institucion · Escuela. Parada más cercana: PLAZA V (RT05), 426 m.
+- Instituto Pedagogico Computarizado 2001 · institucion · Bachillerato. Parada más cercana: 7 Regiones (RA18), 14 m.
+- Instituto Pedagogico de Educación Integral Mauro Alcala Javier · institucion · Escuela. Parada más cercana: XÓCHITL (RC09), 17 m.
+- Instituto Pedagogico de Educación Integral Mauro Alcala Javier Secundaria · institucion · Secundaria. Parada más cercana: 5 DE FEBRERO (GE22), 202 m.
+- Instituto Pedagogico Oaxaca Sección Secundaria · institucion · Secundaria. Parada más cercana: 8 NORTE (RA12), 83 m.
+- Instituto Preescolar y Primaria Medmi · institucion · Escuela. Parada más cercana: 28° ZONA MILITAR (RA04), 342 m.
+- Instituto Preuniversitario Motolinia de León Oaxaca · institucion · Universidad. Parada más cercana: ANDADOR TURISTICO (RC14), 50 m.
+- Instituto Renacimiento del Valle · institucion · Escuela. Parada más cercana: MARCOS PÉREZ (RA08), 193 m.
+- Instituto San Felipe Primaria · institucion · Escuela. Parada más cercana: CALZADA SAN FELIPE DEL AGUA (RC03), 304 m.
+- Instituto San Felipe Sección Preparatoria · institucion · Bachillerato. Parada más cercana: RAFAEL OSUNA (RC03), 166 m.
+- Instituto San Felipe Secundaria · institucion · Escuela. Parada más cercana: CALZADA SAN FELIPE DEL AGUA (RC03), 235 m.
+- Instituto San Pablo Preezcolar Primaria Secundaria y Bachillerato · institucion · Escuela. Parada más cercana: ÁLAMOS (RC06), 110 m.
+- Instituto Tecnológico de Construccion · institucion · Universidad. Parada más cercana: AV. DELAS ETNIAS (RC15), 238 m.
+- Instituto Tecnológico de la Construccion Campus Oaxaca · institucion · Universidad. Parada más cercana: RAFAEL OSUNA (RC03), 250 m.
+- Instituto Tecnológico y de Estudios Superiores de Monterrey Campus Oaxaca · institucion · Universidad. Parada más cercana: HEROICA ESCUELA NAVAL MILITAR (RA02), 216 m.
+- Instituto Universitario Antequera de Oaxaca · institucion · Universidad. Parada más cercana: XOCHIMILCO (RC05), 105 m.
+- Instituto Universitario de Oaxaca · institucion · Universidad. Parada más cercana: ANDRÉS PORTILLO (RA12), 268 m.
+- Instituto Universitario Uniima · institucion · Universidad. Parada más cercana: HEROICA ESCUELA MILITAR (RC15), 82 m.
+- Instituto Univita · institucion · Universidad. Parada más cercana: MARIANO ABASOLO (RC03), 160 m.
+- Instituto Veritam · institucion · Secundaria. Parada más cercana: PRIV. DE LOS ALMENDROS (RA11), 219 m.
+- Internado de Educación Primaria No 13 General de Division Ignacio Mejia · institucion · Primaria. Parada más cercana: Villa de Etla (RA19), 982 m.
+- International Culinary College Escuela de Alimentos Bebidas y Reposteria · institucion · Universidad. Parada más cercana: ALMENDROS (RC01), 73 m.
+- Lic Guadalupe F Martínez · institucion · Primaria. Parada más cercana: Ex Marquesado - Niños Héroes 412 (RT01), 249 m.
+- Liceo Federico Froebel · institucion · Escuela. Parada más cercana: VOLCÁN DE FUEGO (RA13), 129 m.
+- Liceo Universitario de Oaxaca · institucion · Universidad. Parada más cercana: ALMENDROS (RA06), 72 m.
+- Marcos Pérez Primaria Clave 20DPR1935Y · institucion · Primaria. Parada más cercana: CENTRO DE SALUD URBANO N°2 (RA07), 73 m.
+- Maternal Baby Estimulacion Temprana · institucion · Hospital. Parada más cercana: EL ROSARIO (RC03), 50 m.
+- Médica 2002 · institucion · Hospital. Parada más cercana: HEROICA ESCUELA NAVAL MILITAR (RA02), 61 m.
+- México Libre · institucion · Primaria. Parada más cercana: Teposcolula (RA18), 185 m.
+- Modulo Educativo Centro de Bachillerato Tecnológico Agropecuario 78 · institucion · Bachillerato. Parada más cercana: ALLENDE (RC15), 396 m.
+- Modulo Educativo Centro de Bachilleres Tecnológico Agropecuario · institucion · Bachillerato. Parada más cercana: ALLENDE (RC15), 582 m.
+- Montessori de Oaxaca Mfig · institucion · Escuela. Parada más cercana: EMILIANO ZAPATA (RC03), 42 m.
+- Multiversidad Mundo Sin Fronteras · institucion · Universidad. Parada más cercana: MANUEL RUIZ (RA04), 96 m.
+- Nyels To Bidaon Centro de Autismo · institucion · Centro de salud. Parada más cercana: CAMPO DE BÉISBOL VINICIO CASTILLA (RA13), 45 m.
+- Oficinas de Educación Para Adultos Escuela Cebas Cedex · institucion · Escuela. Parada más cercana: 16 DE SEPTIEMBRE (RT02), 129 m.
+- Oficinas de la Subdireccion de Contabilidad de Finanzas de la UABJO · institucion · Universidad. Parada más cercana: CONSTITUCIÓN (RC15), 27 m.
+- Oficinas Unidad Academica de Gastronomia UTVCO · institucion · Universidad. Parada más cercana: QUETZALCÓATL (RA08), 114 m.
+- Patrocinio Mejia Zaragoza · institucion · Primaria. Parada más cercana: BASE COL. JARDIN (RA13), 295 m.
+- Plaza Cominitaria Ricardo Flores Magón Instituto Estatal de Educación Para Adultos · institucion · Escuela. Parada más cercana: PARLAMENTO (RA12), 158 m.
+- Plaza Comunitaria Alfredo Harp Helu · institucion · Escuela. Parada más cercana: AV. JUÁREZ (RA04), 117 m.
+- Plaza Comunitaria de San Pablo Huitzo I-20-032-02 · institucion · Escuela. Parada más cercana: San Pablo Huitzo (RA19), 938 m.
+- Plaza Comunitaria Ieea 1 20 004 07 de Santa Cruz Xoxocotlán · institucion · Escuela. Parada más cercana: PROGRESO (RA08), 274 m.
+- Plaza Comunitaria Niños Heroes · institucion · Escuela. Parada más cercana: BASE SANTA MARIA ATZOMPA (RA02), 245 m.
+- Plaza Comunitaria Santa Rosa Ieea · institucion · Escuela. Parada más cercana: EX HACIENDA SANTA ROSA (RT05), 135 m.
+- Plaza Comunitaria Tlalixtac de Cabrera · institucion · Escuela. Parada más cercana: BASE TLALIXTAC DE CABRERA (RC12), 30 m.
+- Plaza Comunitaria Trinidad de Viguera · institucion · Escuela. Parada más cercana: LIBERTAD (RC02), 13 m.
+- Preparatoria Abierta del Valle · institucion · Bachillerato. Parada más cercana: INSURGENTES (RA08), 18 m.
+- Preparatoria General Lázaro Cárdenas del Rio · institucion · Bachillerato. Parada más cercana: CAMINO REAL (RA13), 401 m.
+- Preparatoria Número 2 UABJO · institucion · Bachillerato. Parada más cercana: PREPARATORIA 2 (RA03), 16 m.
+- Preparatoria UNIVAS · institucion · Bachillerato. Parada más cercana: ESCALERAS AL FORTIN (RA04), 26 m.
+- Preparatoria y Secundaria Abierta Rufino Tamayo · institucion · Escuela. Parada más cercana: XICOTÉNCATL (RA03), 14 m.
+- Preparatoria y Secundaria Johannes Kepler · institucion · Escuela. Parada más cercana: CIRCUITO SANTA ROSA (RC09), 101 m.
+- Prescolar y Primaria Popo Vuh · institucion · Escuela. Parada más cercana: EMILIANO ZAPATA (RC15), 53 m.
+- Primaria Juan Escutia · institucion · Primaria. Parada más cercana: DONAJÍ (RA08), 136 m.
+- Primaria Maestro Rafael Ramírez Vespertino · institucion · Primaria. Parada más cercana: MONTE ALBÁN (RA11), 69 m.
+- Procedimientos Esteticos Faciales y Corporales · institucion · Hospital. Parada más cercana: AJUSCO (RC03), 55 m.
+- Sala de Curaciones de San Pablo Huitzo · institucion · Hospital. Parada más cercana: San Pablo Huitzo (RA19), 942 m.
+- San Diego State University Oaxaca Center For Mesoamerican Studies · institucion · Universidad. Parada más cercana: FAUSTINO G. OLIVERA (RA07), 135 m.
+- Sanatorio la Soledad · institucion · Hospital. Parada más cercana: LAS CASAS (RT05), 77 m.
+- School For Internacional Training · institucion · Escuela. Parada más cercana: EDUARDO MATA (RT05), 206 m.
+- Secundaria Educación Con Respeto Instituto Kanvy · institucion · Secundaria. Parada más cercana: Cuauhtémoc (RT01), 99 m.
+- Secundaria General Emiliano Zapata · institucion · Secundaria. Parada más cercana: ARROYO (RA02), 299 m.
+- Secundaria José María Murguia Galardi y Preparatoria Ateneo de la Juventud · institucion · Escuela. Parada más cercana: INSURGENTES (RC14), 137 m.
+- Secundaria Técnica 252 Extencion Ex Garita 20DST0269Z · institucion · Secundaria técnica. Parada más cercana: EX GARITA (RA08), 348 m.
+- Secundaria UNIVAS · institucion · Secundaria. Parada más cercana: MARIANO ABASOLO (RA12), 51 m.
+- Servicio Centro de Salud de 2 Núcleos Básicos de San Francisco Tutla · institucion · Centro de salud. Parada más cercana: INDEPENDENCIA (RT02), 413 m.
+- Servicios de Salud de Oaxaca Centro Estatal de Oncologia y Radio Terapia · institucion · Hospital. Parada más cercana: CENTRO DE SALUD URBANO N°2 (RA07), 54 m.
+- Sistema Educativo Universitario Azteca · institucion · Universidad. Parada más cercana: CORREGIDORA (RC15), 244 m.
+- Solar Juvenil Oaxaqueño · institucion · Escuela. Parada más cercana: SOLAR JUVENIL OAXAQUEÑO (RC10), 7 m.
+- Tecnológico Nacional de México Instituto Tecnológico del Valle de Oaxaca · institucion · Universidad. Parada más cercana: MONTE ALBAN (RC07), 571 m.
+- Telebachillerato Comunitario · institucion · Bachillerato. Parada más cercana: EDUARDO MATA (RC12), 176 m.
+- Telesecundaria 225 San Luis Beltran · institucion · Secundaria. Parada más cercana: REFORMA (RA13), 63 m.
+- Telesecundaria · Agencia de Pueblo Nuevo · institucion · Secundaria. Parada más cercana: CRUCERO PUEBLO NUEVO (RT05), 104 m.
+- Telesecundaria · Heladio Ramírez López · institucion · Secundaria. Parada más cercana: BASE HELADIO (RC08), 18 m.
+- Telesecundaria Licenciado Benito Juárez · institucion · Secundaria. Parada más cercana: BUENAVISTA (RA02), 163 m.
+- Telesecundaria Número 234 · institucion · Secundaria. Parada más cercana: PERÚ (RT02), 125 m.
+- Telesecundaria San Jacinto Amiplas 20DTV0296K · institucion · Secundaria. Parada más cercana: LEONA VICARIO (RC06), 63 m.
+- Ugmex Rectoria · institucion · Universidad. Parada más cercana: JAIME TORRES BODET (RT05), 158 m.
+- Unidad de Diagnostico Especializado en Mama · institucion · Hospital. Parada más cercana: MARIANO ABASOLO (RC03), 144 m.
+- Unidad de Educación Media Superior Tecnológica Agropecuaria y Ciencias del Mar · institucion · Bachillerato. Parada más cercana: Morelos (RA18), 221 m.
+- Unidad de Eventos IEEPO · institucion · Escuela. Parada más cercana: NICOLAS BRAVO (RC01), 288 m.
+- Unidad de Extension Universitaria UNAM Oaxaca · institucion · Universidad. Parada más cercana: AV. DE LA INDEPENDENCIA (RA08), 52 m.
+- Unidad de Medicina Familiar Número 17 Magdalena Apasco · institucion · Clínica. Parada más cercana: APASCO (RA19), 181 m.
+- Unidad de Medicina Familiar Número 38 · institucion · Clínica. Parada más cercana: Museo del Ferrocarril (RT01), 86 m.
+- Unidad de Medicina Familiar Número 56 de San Pablohuitzo · institucion · Clínica. Parada más cercana: El Mezquite (RA19), 160 m.
+- Unidad de Medicina Familiar Número 65 · institucion · Clínica. Parada más cercana: 1° DE MAYO (RA12), 134 m.
+- Unidad de Medicina Familiar Número Uno · institucion · Clínica. Parada más cercana: IMSS (RT02), 200 m.
+- Unidad de Medicina Familiar San Francisco Telixtlahuaca · institucion · Centro de salud. Parada más cercana: Telixtlahuaca (RA19), 989 m.
+- Unidad de Salud Farmacias Bienestar · institucion · Centro de salud. Parada más cercana: CRUCERO DE ARRAZOLA (RA08), 473 m.
+- Unidad Médica Municipal de la Colonia Mineria · institucion · Centro de salud. Parada más cercana: BASE SATÉLITE (RA08), 580 m.
+- Unidad Médica Rural 096 · institucion · Centro de salud. Parada más cercana: DEL CANAL (RC02), 545 m.
+- Unidad Médica Rural 110 · institucion · Hospital. Parada más cercana: Santiaguito Etla (RA19), 704 m.
+- Unidad Médica Rural 209 Ánimas Trujano · institucion · Hospital. Parada más cercana: TERCERA PRIVADA NORTE (RC15), 231 m.
+- Universdad Ceseeo Campus Oaxaca de Juárez · institucion · Universidad. Parada más cercana: HEROICO COLEGIO MILITAR (RA05), 127 m.
+- Universidad Alfa y Omega Campus Oaxaca · institucion · Universidad. Parada más cercana: Villa de Etla (RA19), 200 m.
+- Universidad Anahuac Oaxaca · institucion · Universidad. Parada más cercana: ANAHUAC (RC13), 57 m.
+- Universidad Autonoma Benito Juárez de Oaxaca · institucion · Universidad. Parada más cercana: RECTORIA C_U (RT05), 28 m.
+- Universidad Autonoma Comunal de Oaxaca · institucion · Universidad. Parada más cercana: Hidalgo (RA18), 274 m.
+- Universidad Ceseeo · institucion · Universidad. Parada más cercana: PRIV. DE LOS ALMENDROS (RC03), 168 m.
+- Universidad Cnci · institucion · Universidad. Parada más cercana: AV. BELISARIO DOMINGUEZ (RC15), 130 m.
+- Universidad Cristiana Teologica de México · institucion · Universidad. Parada más cercana: ISSSTE (RA03), 148 m.
+- Universidad de la Tierra en Oaxaca · institucion · Universidad. Parada más cercana: ESCUADRON 201 (RA12), 406 m.
+- Universidad del Mar Campus Campus Oaxaca · institucion · Universidad. Parada más cercana: ZÁRATE (RA12), 104 m.
+- Universidad José Vasconcelos de Oaxaca · institucion · Universidad. Parada más cercana: ESCALERAS AL FORTIN (RA04), 12 m.
+- Universidad la Salle · institucion · Universidad. Parada más cercana: LA SALLE (RA05), 102 m.
+- Universidad Latinoamericana del Estado de Oaxaca · institucion · Universidad. Parada más cercana: RIO DE LA LOZA (RC01), 65 m.
+- Universidad Mesoamericana Siglo XXI · institucion · Universidad. Parada más cercana: CONSTITUCIÓN (RA08), 98 m.
+- Universidad Mundo Maya · institucion · Universidad. Parada más cercana: SAN DIEGO DE LOS HORNOS (RA04), 25 m.
+- Universidad Nacional Autonoma de México Sede Oaxaca · institucion · Universidad. Parada más cercana: ALAMEDA DE LEÓN (RA12), 52 m.
+- Universidad Oaxaqueña · institucion · Universidad. Parada más cercana: POPOCATÉPETL (RA13), 322 m.
+- Universidad Pedagoguica Nacional Unidad 201 UPN · institucion · Universidad. Parada más cercana: Chedraui Xoxocotlán (RT01), 524 m.
+- Universidad Politecnica de Nochixtlan Abraham Castellanos · institucion · Universidad. Parada más cercana: HEROICA ESCUELA NAVAL MILITAR (RA05), 92 m.
+- Universidad Reu · institucion · Universidad. Parada más cercana: VICENTE GUERRERO (RA12), 56 m.
+- Universidad Santander · institucion · Universidad. Parada más cercana: PLAZA OAXACA (RC03), 77 m.
+- Universidad Sinergia Social y Cultural Campus Oaxaca · institucion · Universidad. Parada más cercana: MARIANO ABASOLO (RC03), 214 m.
+- URSE · Miguel Alemán Valdés · institucion · Universidad. Parada más cercana: Luis Cabrera (RA18), 122 m.
+- URSE · San Sebastián Tutla · institucion · Universidad. Parada más cercana: CALLE TRES (RC09), 146 m.
+- Vesalius Centro Médico Quirurgico · institucion · Hospital. Parada más cercana: GONZÁLEZ ORTEGA (RC03), 79 m.
+- 1ER Mercado de Artesanias de Barro Negro · mercado · Mercado. Parada más cercana: AYUNTAMIENTO DE SAN BARTOLO COYOTEPEC (RC15), 138 m.
+- 21 de Marzo · mercado · Mercado. Parada más cercana: CRUZ DEL NORTE (RA04), 28 m.
+- Hermanos Flores Magón · mercado · Mercado. Parada más cercana: XOCHITL (RC15), 100 m.
+- Juan Escutia · mercado · Mercado. Parada más cercana: ANTONIO DE LEÓN (RA02), 335 m.
+- La Noria · mercado · Mercado. Parada más cercana: GONZÁLEZ ORTEGA (RA06), 77 m.
+- Lázaro Cárdenas del Rio · mercado · Mercado. Parada más cercana: DE MERCADERES (RA07), 68 m.
+- Lic Luis Donaldo Colosio Murrieta Mercado Zonal · mercado · Mercado. Parada más cercana: TLAXIACO (RC09), 27 m.
+- Mercadito 10 de Mayo · mercado · Mercado. Parada más cercana: BASE BENITO JUAREZ (RC04), 426 m.
+- Mercadito Montoya · mercado · Mercado. Parada más cercana: MERCADO MONTOYA (RA11), 28 m.
+- Mercado 5 Señores · mercado · Mercado. Parada más cercana: PARQUE LOS CONOS (RC09), 82 m.
+- Mercado de Artesanias · mercado · Mercado. Parada más cercana: J.P GARCÍA (RT05), 95 m.
+- Mercado de Artesanias Barro Negro San Bartolo Coyotepec · mercado · Mercado. Parada más cercana: MERCADO DE ARTESANIAS DE BARRO NEGRO (RC15), 127 m.
+- Mercado de la Aurora · mercado · Mercado. Parada más cercana: FRACCIONAMIENTO POZAS ARCAS (RA07), 63 m.
+- Mercado de la Cascada · mercado · Mercado. Parada más cercana: RIO NILO (RA07), 200 m.
+- Mercado de la Colonia Cuauhtemoc · mercado · Mercado. Parada más cercana: REVOLUCIÓN (RC08), 171 m.
+- Mercado de las Flores · mercado · Mercado. Parada más cercana: MERCADO ZONAL LAS FLORES (RA04), 12 m.
+- Mercado de Madera Enrique Martínez · mercado · Mercado. Parada más cercana: Parque del Amor (RA18), 122 m.
+- Mercado Dolores · mercado · Mercado. Parada más cercana: PARADA 47 (RC01), 93 m.
+- Mercado Hidalgo · mercado · Mercado. Parada más cercana: AV. BELISARIO DOMINGUEZ (RC15), 206 m.
+- Mercado Lulaa · mercado · Mercado. Parada más cercana: DE MERCADERES (RA07), 91 m.
+- Mercado Municipal Tlalixtac de Cabrera · mercado · Mercado. Parada más cercana: BASE TLALIXTAC DE CABRERA (RC12), 27 m.
+- Mercado Organico Pochote Xochimilco · mercado · Mercado. Parada más cercana: JOAQUÍN AMARO (RA07), 116 m.
+- Mercado Porfirio Díaz de la Villa de Etla · mercado · Mercado. Parada más cercana: Villa de Etla (RA19), 644 m.
+- Mercado Público de la Merced · mercado · Mercado. Parada más cercana: INSURGENTES (RC14), 132 m.
+- Mercado Ricardo Flores Magón · mercado · Mercado. Parada más cercana: MERCADO FLORES MAGÓN (RA06), 16 m.
+- Mercado San José Volcanes · mercado · Mercado. Parada más cercana: MESA DE ANÁHUAC (RA05), 212 m.
+- Mercado Turistico Municipal la Asuncion · mercado · Mercado. Parada más cercana: BASE SANTA MARIA ATZOMPA (RA02), 75 m.
+- Mercado Zonal Candiani · mercado · Mercado. Parada más cercana: CORPUS CRISTI (RA05), 301 m.
+- Mercado Zonal de Santa Rosa · mercado · Mercado. Parada más cercana: MERCADO ZONAL (RC10), 31 m.
+- Paz Migueles · mercado · Mercado. Parada más cercana: CAMPO DE BÉISBOL VINICIO CASTILLA (RA13), 95 m.
+- Plaza Tepepam · mercado · Mercado. Parada más cercana: CENTRAL DE ABASTOS (RA12), 65 m.
+- Renovacion · mercado · Mercado. Parada más cercana: TEHUANTEPEC (RC09), 339 m.
+- Venustiano Carranza · mercado · Mercado. Parada más cercana: SISTEMA DIF OAXACA (RA18), 146 m.
+- Zona Comercial Central de Abastos · mercado · Mercado. Parada más cercana: DE MERCADERES (RA02), 144 m.
+- Zona Comercial Central de Bastos · mercado · Mercado. Parada más cercana: CENTRAL DE ABASTOS (RA06), 29 m.
+- Zona de Tianguis · mercado · Mercado. Parada más cercana: PROLONGACION DE VICTORIA (RT05), 260 m.
+- Zona de Tianguis Central de Abastos · mercado · Mercado. Parada más cercana: PROLONGACION DE VICTORIA (RT05), 266 m.
+- 2 Sección San Pablo Etla · pueblo · Localidad. Parada más cercana: UNIVERSIDAD (RC04), 1143 m.
+- 2DA Sección San Pablo Etla · pueblo · Localidad. Parada más cercana: BASE BENITO JUAREZ (RC04), 1028 m.
+- 3ERA Sección de San Pablo Etla · pueblo · Localidad. Parada más cercana: DEL CANAL (RC02), 789 m.
+- 3ERA Sección San Pablo Etla · pueblo · Localidad. Parada más cercana: DEL CANAL (RC02), 621 m.
+- Aguayo · pueblo · Agencia. Parada más cercana: 30 DE ABRIL (RA08), 396 m.
+- Ánimas Trujano · pueblo · Localidad. Parada más cercana: PALACIO MUNICIPAL DE ANIMAS TRUJANO (RC10), 83 m.
+- Ánimas Trujano · pueblo · Localidad. Parada más cercana: CENTRO DE VERIFICACION VEHICULAR (RC15), 76 m.
+- Arroyo Seco San Agustín de las Juntas · pueblo · Paraje. Parada más cercana: DEL PANTEÓN (RC15), 430 m.
+- Barrio de la Noria · pueblo · Localidad. Parada más cercana: XICOTÉNCATL (RC09), 199 m.
+- Candiani · pueblo · Agencia. Parada más cercana: La Luz (RA18), 358 m.
+- Cerrito Dos San Agustín de las Juntas · pueblo · Paraje. Parada más cercana: DEL PANTEÓN (RC15), 515 m.
+- Cinco Señores · pueblo · Agencia. Parada más cercana: PARQUE LOS CONOS (RC09), 118 m.
+- Dolores · pueblo · Agencia. Parada más cercana: PARADA 47 (RC01), 149 m.
+- Donají · pueblo · Agencia. Parada más cercana: ÁLVARO OBREGÓN (RC01), 80 m.
+- El Cerrito Uno San Agustín de las Juntas · pueblo · Paraje. Parada más cercana: ARROYO SECO (RC15), 593 m.
+- Esquipulas · pueblo · Agencia. Parada más cercana: ESQUIPULAS (RC07), 257 m.
+- Exgarita · pueblo · Agencia. Parada más cercana: Rancho Escondido (RT01), 81 m.
+- Guadalupe Victoria Sección Oeste Sector 1 · pueblo · Agencia. Parada más cercana: JUPITER (RC08), 127 m.
+- Guadalupe Victoria Sección Oeste Sector 2 · pueblo · Agencia. Parada más cercana: SAN MARCOS (RA07), 522 m.
+- Guadalupe Victoria Sector 1 · pueblo · Agencia. Parada más cercana: LINO GARCÍA (RA02), 114 m.
+- Guadalupe Victoria Sector 2 · pueblo · Agencia. Parada más cercana: GUADALUPE VICTORIA (RA02), 42 m.
+- Guadalupe Victoria Sector 3 · pueblo · Agencia. Parada más cercana: 2DA EMILIADO ZAPATA (RA02), 146 m.
+- Guadalupe Victoria Sector 4 · pueblo · Agencia. Parada más cercana: 2DA EMILIADO ZAPATA (RA02), 346 m.
+- Guadalupe Victoria Sector 5 · pueblo · Agencia. Parada más cercana: RICARDO FLORES MAGÓN (RA02), 137 m.
+- Guadalupe Victoria Sector 6 · pueblo · Agencia. Parada más cercana: PLAN DE AYALA (RA02), 151 m.
+- Guelaveo · pueblo · Paraje. Parada más cercana: CAMINO REAL (RA13), 1481 m.
+- Hacienda Blanca · pueblo · Localidad. Parada más cercana: Hacienda Blanca (RA19), 218 m.
+- La Experimental · pueblo · Agencia. Parada más cercana: SAN ANTONIO DE LA CAL (GE41), 270 m.
+- Lomas del Santo San Agustín de las Juntas · pueblo · Paraje. Parada más cercana: CRUCERO DEL AEROPUERTO (RC10), 425 m.
+- Los Cerritos San Agustín de las Juntas · pueblo · Paraje. Parada más cercana: ARROYO SECO (RC15), 559 m.
+- Magdalena Apasco · pueblo · Localidad. Parada más cercana: Magdalena Apasco (RA19), 237 m.
+- Montoya · pueblo · Agencia. Parada más cercana: AGENCIA MONTOYA (RA02), 13 m.
+- Nativitas Etla · pueblo · Localidad. Parada más cercana: Asunción Etla (RA19), 1065 m.
+- Nazareno Xoxo · pueblo · Agencia. Parada más cercana: MONTE ALBAN (RC07), 450 m.
+- Nebrito · pueblo · Paraje. Parada más cercana: Telixtlahuaca (RA19), 1035 m.
+- Oaxaca de Juárez · pueblo · Localidad. Parada más cercana: REGISTRO CIVIL (RC15), 121 m.
+- Primera Sección de Magdalena Apasco · pueblo · Localidad. Parada más cercana: PIMO (RA19), 471 m.
+- Primera Sección del Casco de San Antonio de la Cal · pueblo · Localidad. Parada más cercana: SAN ANTONIO DE LA CAL (GE41), 956 m.
+- Primera Sección los Filtros · pueblo · Localidad. Parada más cercana: MERCADO MUNICIPAL LUIS DONALDO COLOSIO (RC09), 813 m.
+- Primera Sección Magdalena Apasco · pueblo · Localidad. Parada más cercana: PIMO (RA19), 383 m.
+- Primera Sección Santa María Atzompa · pueblo · Pueblo. Parada más cercana: ARROYO (RA02), 263 m.
+- Pueblo · pueblo · Pueblo. Parada más cercana: 5 DE MAYO (RC15), 140 m.
+- Pueblo Nuevo · pueblo · Agencia. Parada más cercana: PLUTARCO ELÍAS CALLES (RT05), 39 m.
+- Rancho Nuevo · pueblo · Agencia. Parada más cercana: JUÁREZ (RC12), 395 m.
+- Reyes Etla · pueblo · Pueblo. Parada más cercana: Asunción Etla (RA19), 1427 m.
+- Rio los Sabinos · pueblo · Paraje. Parada más cercana: PIMO (RA19), 1182 m.
+- Sa Agustín de las Juntas · pueblo · Paraje. Parada más cercana: LIBERTAD (RC15), 434 m.
+- San Agustín de las Juntas · pueblo · Localidad. Parada más cercana: PORFIRIO DIAZ (RC10), 126 m.
+- San Bartolo Coyote · pueblo · Localidad. Parada más cercana: AYUNTAMIENTO DE SAN BARTOLO COYOTEPEC (RC15), 541 m.
+- San Bartolo Coyotepec · pueblo · Localidad. Parada más cercana: AYUNTAMIENTO DE SAN BARTOLO COYOTEPEC (RC15), 137 m.
+- San Bartolo Cyotepec · pueblo · Pueblo. Parada más cercana: BLVRD. DEL NIÑO OAXAQUEÑO (RC15), 351 m.
+- San Felipe del Agua · pueblo · Agencia. Parada más cercana: ITURBIDE (RC03), 23 m.
+- San Francisco Tutla · pueblo · Pueblo. Parada más cercana: INDEPENDENCIA (RT02), 436 m.
+- San Juan Bautist la Raya · pueblo · Localidad. Parada más cercana: GOLFO DE MÉXICO (RC11), 85 m.
+- San Juan Bautista la Raya · pueblo · Localidad. Parada más cercana: 5 DE MAYO (RC11), 164 m.
+- San Juan Chapultepec · pueblo · Agencia. Parada más cercana: Venustiano Carranza (RA18), 219 m.
+- San Lorenzo Ccaotepec · pueblo · Localidad. Parada más cercana: SAN LORENZO (RC04), 1496 m.
+- San Luis Beltrán · pueblo · Agencia. Parada más cercana: REFORMA (RA13), 67 m.
+- San Martín Mexicapan de Cárdenas · pueblo · Agencia. Parada más cercana: Av. Mexicapan (RA18), 134 m.
+- San Pablo · pueblo · Localidad. Parada más cercana: BASE BENITO JUAREZ (RC04), 426 m.
+- San Pablo Etla · pueblo · Localidad. Parada más cercana: BASE BENITO JUAREZ (RC04), 538 m.
+- San Pablo Huitzo · pueblo · Localidad. Parada más cercana: Francisco Flores (RA19), 417 m.
+- San Sebastián Etla · pueblo · Localidad. Parada más cercana: Guadalupe Etla (RA19), 75 m.
+- San Sebastián Tutla · pueblo · Pueblo. Parada más cercana: TERCARA PRIVADA DE GUERRERO (RC14), 211 m.
+- San Sebastián Tutla · pueblo · Pueblo. Parada más cercana: ARROYO SECO (RA03), 170 m.
+- San Sebastián Tutlav CV · pueblo · Pueblo. Parada más cercana: CONSTITUCIÓN (RC12), 249 m.
+- Santa Cruz Amilpas · pueblo · Pueblo. Parada más cercana: PALACIO MUNICIPAL DE SANTA CRUZ (RA04), 122 m.
+- Santa María Atzompa · pueblo · Pueblo. Parada más cercana: ZARAGOZA (RA02), 49 m.
+- Santa María Coyetepec · pueblo · Pueblo. Parada más cercana: CORREGIDORA (RC15), 191 m.
+- Santa María Coyotepec · pueblo · Pueblo. Parada más cercana: CORREGIDORA (RC15), 24 m.
+- Santa María Dl Tule · pueblo · Pueblo. Parada más cercana: CAMINO NACIONAL (RC12), 1386 m.
+- Santa María Ixcotel · pueblo · Agencia. Parada más cercana: 16 DE SEPTIEMBRE (RT02), 197 m.
+- Santa María Ixcotel · pueblo · Agencia. Parada más cercana: RIO GRIJALVA (RC02), 77 m.
+- Santa Rosa Panzacola · pueblo · Agencia. Parada más cercana: Ex Hacienda Santa Rosa (RT01), 115 m.
+- Santiago · pueblo · Localidad. Parada más cercana: Santiaguito Etla (RA19), 87 m.
+- Santiago Etla · pueblo · Localidad. Parada más cercana: Santiaguito Etla (RA19), 231 m.
+- Santiago Etla Oax · pueblo · Localidad. Parada más cercana: Santiaguito Etla (RA19), 334 m.
+- Santiago Suchilquitongo · pueblo · Localidad. Parada más cercana: El Pedregal (RA19), 834 m.
+- Santiago Sulchiquitongo · pueblo · Pueblo. Parada más cercana: Santiago Suchilquitongo (RA19), 141 m.
+- Santiaguito Etla · pueblo · Localidad. Parada más cercana: Santiaguito Etla (RA19), 506 m.
+- Santo Domingo Bajo · pueblo · Localidad. Parada más cercana: Santo Domingo Barrio Bajo (RA19), 270 m.
+- Santo Domingo Bajo Etla · pueblo · Localidad. Parada más cercana: Santo Domingo Barrio Bajo (RA19), 152 m.
+- Santo Domingo Barrio Alto · pueblo · Localidad. Parada más cercana: Agustin de Iturbide (RA19), 99 m.
+- Santo Domingo Barrio Alto Etla · pueblo · Localidad. Parada más cercana: Agustin de Iturbide (RA19), 45 m.
+- Santo Domingo Barrio Bajo · pueblo · Localidad. Parada más cercana: Centenario (RA19), 560 m.
+- Santo Domingo Barrio Bajo Etla · pueblo · Localidad. Parada más cercana: Agustin de Iturbide (RA19), 732 m.
+- Segunda Sección de Magdalena Apasco · pueblo · Localidad. Parada más cercana: Magdalena Apasco (RA19), 644 m.
+- Segunda Sección el Llano · pueblo · Localidad. Parada más cercana: RIO SALADO (RC15), 431 m.
+- Segunda Sección Santa María Atzompa · pueblo · Pueblo. Parada más cercana: JUÁREZ (RA02), 162 m.
+- Tabla del Monte San Agustín de las Juntas · pueblo · Paraje. Parada más cercana: JERUSALEN (RC15), 45 m.
+- Tercera Sección Magdalena Apasco · pueblo · Localidad. Parada más cercana: PIMO (RA19), 852 m.
+- Tlalixtac de Cabera · pueblo · Pueblo. Parada más cercana: LIBRAMIENTO 5 SEÑORES (RT02), 252 m.
+- Tlalixtac de Cabrera · pueblo · Pueblo. Parada más cercana: GREGORIO N. CHÁVEZ (RC12), 157 m.
+- Tlalixtac de Cabrera · pueblo · Pueblo. Parada más cercana: LIBERTAD (RC06), 68 m.
+- Vicente Guerro · pueblo · Localidad. Parada más cercana: INSURGENTES ORIENTE (RC15), 1241 m.
+- Viguera · pueblo · Agencia. Parada más cercana: Libramiento Atoyac (RA18), 134 m.
+- Viguera Zona Oriente · pueblo · Agencia. Parada más cercana: EMILIANO ZAPATA (RC02), 34 m.
+- Zoogocho · pueblo · Paraje. Parada más cercana: BASE PRIMERA ETAPA (RA06), 1265 m.
+- 10 de Abril · zonaUrbana · Colonia. Parada más cercana: MONTE OREB (RC08), 38 m.
+- 21 de Marzo · zonaUrbana · Colonia. Parada más cercana: JUÁREZ (RC07), 51 m.
+- 25 de Enero · zonaUrbana · Colonia. Parada más cercana: JUÁREZ (RC12), 568 m.
+- 2DA Sección · zonaUrbana · Sección. Parada más cercana: El Mezquite (RA19), 37 m.
+- 3 de Marzo · zonaUrbana · Colonia. Parada más cercana: BASE PRIMERA ETAPA (RA06), 1020 m.
+- 3 de Marzo San Andrés Huayápam · zonaUrbana · Colonia. Parada más cercana: BASE PRIMERA ETAPA (RA06), 999 m.
+- 3 de Mayo · zonaUrbana · Colonia. Parada más cercana: SANTA ELENA (RA08), 336 m.
+- 3 de Octubre · zonaUrbana · Colonia. Parada más cercana: 16 DE SEPTIEMBRE (RC07), 263 m.
+- 5 Señores · zonaUrbana · Colonia. Parada más cercana: PROLONGACIÓN DE LA NORIA (RC09), 128 m.
+- 7 Regiones · zonaUrbana · Colonia. Parada más cercana: BASE COLONIA JARDÍN (RA05), 339 m.
+- 7 Regiones Ampliación · zonaUrbana · Colonia. Parada más cercana: TERMINAL DE CAMIONES SERTEXA (RA12), 383 m.
+- 9 de Mayo · zonaUrbana · Colonia. Parada más cercana: TLAXIACO (RC05), 178 m.
+- Adolfo López Mateos · zonaUrbana · Colonia. Parada más cercana: REVOLUCIÓN (RC08), 44 m.
+- Adolfo López Mateos Parte Alta · zonaUrbana · Colonia. Parada más cercana: LOMA DE ENCINAL (RA07), 56 m.
+- Adolfo López Mateos Zona Noreste · zonaUrbana · Colonia. Parada más cercana: SAN MARCOS (RA07), 106 m.
+- Agustín Melgar · zonaUrbana · Colonia. Parada más cercana: CAMINO EL POTRILLO (RA05), 72 m.
+- Álamos · zonaUrbana · Colonia. Parada más cercana: LAURELES (RC09), 59 m.
+- Alcatraz · zonaUrbana · Fraccionamiento. Parada más cercana: CAMINO ANTIGUO A SAN BARTOLO (RA05), 725 m.
+- Alianza · zonaUrbana · Colonia. Parada más cercana: BASE MONTE BELLO (RC07), 1100 m.
+- América Norte · zonaUrbana · Colonia. Parada más cercana: EL COLUMPIO (RT02), 212 m.
+- América Norte- Pertenece al Municipio 067 Oaxaca de Juárez · zonaUrbana · Colonia. Parada más cercana: EL COLUMPIO (RT02), 161 m.
+- América Sur · zonaUrbana · Colonia. Parada más cercana: PERÚ (RT02), 220 m.
+- Ampliación 7 Regiones Parte Norte · zonaUrbana · Colonia. Parada más cercana: CAMINO REAL (RA13), 402 m.
+- Ampliación el Bosque Sur · zonaUrbana · Colonia. Parada más cercana: PROL. DE CALICANTO (RC14), 55 m.
+- Ampliacion Emiliano Zapata · zonaUrbana · Colonia. Parada más cercana: BASE LA CUEVITA (RA10), 456 m.
+- Ampliación Exhacienda Candiani · zonaUrbana · Colonia. Parada más cercana: MICHELIN (RC15), 65 m.
+- Ampliacion Guardado · zonaUrbana · Colonia. Parada más cercana: RANCHO VIEJO (RC15), 480 m.
+- Ampliación Independencia · zonaUrbana · Colonia. Parada más cercana: JUQUILITA (RA05), 440 m.
+- Ampliación Jardín · zonaUrbana · Colonia. Parada más cercana: HORTENSIAS (RA13), 115 m.
+- Ampliación Lomas Panorámicas · zonaUrbana · Colonia. Parada más cercana: BASE MANZANA L (RC10), 291 m.
+- Ampliación Progreso · zonaUrbana · Colonia. Parada más cercana: OSCAR IBARRA (RA02), 221 m.
+- Ampliación San Juan · zonaUrbana · Colonia. Parada más cercana: AV. MEXICAPAN (RA06), 342 m.
+- Ampliacion Santa Lucia · zonaUrbana · Colonia. Parada más cercana: VENECIA (RC09), 155 m.
+- Anáhuac · zonaUrbana · Colonia. Parada más cercana: 30 DE ABRIL (RA08), 114 m.
+- Andrés Henestrosa · zonaUrbana · Unidad Habitacional. Parada más cercana: Caporales (RA19), 374 m.
+- Antiguo Aeropuerto · zonaUrbana · Colonia. Parada más cercana: 1° DE MAYO (RA06), 86 m.
+- Áquiles Serdán · zonaUrbana · Colonia. Parada más cercana: 12 DE OCTUBRE (RC12), 281 m.
+- Arbolada Brenamiel · zonaUrbana · Residencial. Parada más cercana: BRENAMIEL (RC02), 33 m.
+- Arboleda · zonaUrbana · Colonia. Parada más cercana: NUÑO DEL MERCADO (RT05), 84 m.
+- Arboleda · zonaUrbana · Fraccionamiento. Parada más cercana: ARBOLEDAS XOXO (RA05), 156 m.
+- Arboledas Zaachila · zonaUrbana · Colonia. Parada más cercana: Moctezuma (RT01), 108 m.
+- Área Educativa de Nivel Medio y Superior · zonaUrbana · Colonia. Parada más cercana: CBTIS 26 (RA11), 34 m.
+- Artículo 123 Oriente · zonaUrbana · Colonia. Parada más cercana: MIGUEL HIDALGO (RA03), 56 m.
+- Artículo 123 Poniente · zonaUrbana · Colonia. Parada más cercana: YUBEZ MARÍA SABINA (RA06), 88 m.
+- Atayuco · zonaUrbana · Barrio. Parada más cercana: Santiago Suchilquitongo (RA19), 413 m.
+- Aurora · zonaUrbana · Colonia. Parada más cercana: JACARANDAS (RA07), 135 m.
+- Ayukc Jaak Kyajpn · zonaUrbana · Colonia. Parada más cercana: PROGRESO (RA05), 204 m.
+- Azteca · zonaUrbana · Colonia. Parada más cercana: Xochimilco (RA18), 400 m.
+- Azucenas · zonaUrbana · Colonia. Parada más cercana: AUDITORIO GUELAGUETZA (GE11), 88 m.
+- Bajo · zonaUrbana · Barrio. Parada más cercana: Telixtlahuaca (RA19), 619 m.
+- Barrio Bajo · zonaUrbana · Colonia. Parada más cercana: Telixtlahuaca (RA19), 325 m.
+- Barrio de la Santa Cruz · zonaUrbana · Colonia. Parada más cercana: MERCADO DE XOXOCOTLÁN (RA08), 106 m.
+- Barrio Nuevo · zonaUrbana · Barrio. Parada más cercana: Santiago Suchilquitongo (RA19), 1345 m.
+- Benemérito de las Américas · zonaUrbana · Colonia. Parada más cercana: EMRIQUE RÉBSAMEN (RC13), 373 m.
+- Benito Juárez · zonaUrbana · Fraccionamiento. Parada más cercana: BASE BENITO JUÁREZ (RC04), 43 m.
+- Benito Juárez · zonaUrbana · Colonia. Parada más cercana: 5 DE FEBRERO (GE23), 68 m.
+- Benito Juárez · zonaUrbana · Colonia. Parada más cercana: Periférico (RA19), 869 m.
+- Benito Juárez · zonaUrbana · Colonia. Parada más cercana: ZAPOTECA (RC07), 401 m.
+- Brasil · zonaUrbana · Colonia. Parada más cercana: EMILIANO ZAPATA (RC13), 194 m.
+- Buenavista · zonaUrbana · Colonia. Parada más cercana: BASE MANZANA L (RC10), 269 m.
+- Buenos Aires · zonaUrbana · Colonia. Parada más cercana: LIBERTAD (RC15), 337 m.
+- Bugambilia · zonaUrbana · Fraccionamiento. Parada más cercana: BUGAMBILIA VIOLETA (RC01), 234 m.
+- Bugambilias · zonaUrbana · Colonia. Parada más cercana: AMATISTA (RC09), 273 m.
+- Cabecera Municipal San Jacinto Amilpas · zonaUrbana · Colonia. Parada más cercana: PUENTE PEATONAL SAN JACINTO AMILPAS (RC06), 177 m.
+- Cabecera Municipal Santa Lucia del Camino · zonaUrbana · Colonia. Parada más cercana: CBTIS 123 (RA04), 136 m.
+- Calicanto · zonaUrbana · Colonia. Parada más cercana: SAN LUCAS (RC12), 373 m.
+- Calicanto · zonaUrbana · Colonia. Parada más cercana: INSURGENTES (RA08), 212 m.
+- California · zonaUrbana · Colonia. Parada más cercana: Morelos (RA18), 108 m.
+- Camino Antiguo San Bartolo Coyotepec · zonaUrbana · Barrio. Parada más cercana: Chedraui Xoxocotlán (RT01), 228 m.
+- Camino Nacional · zonaUrbana · Colonia. Parada más cercana: ALDAMA (RC12), 176 m.
+- Casa Blanca · zonaUrbana · Colonia. Parada más cercana: JUVENTINO ROSAS (RA06), 147 m.
+- Centro · zonaUrbana · Colonia. Parada más cercana: MIGUEL HIDALGO (RA08), 85 m.
+- Centro · zonaUrbana · Colonia. Parada más cercana: CUBO OAX (RT01), 25 m.
+- Centro · zonaUrbana · Colonia. Parada más cercana: CAMINO NACIONAL (RC14), 71 m.
+- Centro · zonaUrbana · Colonia. Parada más cercana: Telixtlahuaca (RA19), 1151 m.
+- Centro · zonaUrbana · Colonia. Parada más cercana: Villa de Etla (RA19), 183 m.
+- Centro · zonaUrbana · Colonia. Parada más cercana: PALACIO MUNICIPAL DE ANIMAS TRUJANO (RC10), 45 m.
+- Centro · zonaUrbana · Colonia. Parada más cercana: BASE SANTA MARIA ATZOMPA (RA02), 74 m.
+- Cieneguita · zonaUrbana · Colonia. Parada más cercana: RÍO SALADO (RC09), 433 m.
+- Colinas de la Soledad · zonaUrbana · Fraccionamiento. Parada más cercana: SOLEDAD (RA02), 62 m.
+- Colinas de Monte Albán · zonaUrbana · Fraccionamiento. Parada más cercana: REFORMA (RA07), 172 m.
+- Colonia Aleman Valdes · zonaUrbana · Colonia. Parada más cercana: Parque del Amor (RA18), 122 m.
+- Constituyentes · zonaUrbana · Colonia. Parada más cercana: SAN ÁNGEL (RT05), 56 m.
+- Consuelo Ruiz · zonaUrbana · Colonia. Parada más cercana: PRIV. COLÓN (RC03), 123 m.
+- Cosijoeza · zonaUrbana · Colonia. Parada más cercana: YUBEZ MARÍA SABINA (RA06), 370 m.
+- Cuarta Etapa Infonavit Primero de Mayo · zonaUrbana · Unidad Habitacional. Parada más cercana: MÓDULO AZUL (RA05), 334 m.
+- Cuarta Sección Buenos Aires · zonaUrbana · Colonia. Parada más cercana: EUCALIPTOS (RC15), 331 m.
+- Cuarta Sección Paraje la Culebra · zonaUrbana · Colonia. Parada más cercana: SAN ANTONIO DE LA CAL (GE41), 918 m.
+- Cuauhtémoc · zonaUrbana · Colonia. Parada más cercana: LA PEPSI (RT05), 152 m.
+- Cuauhtémoc Cárdenas · zonaUrbana · Colonia. Parada más cercana: Lázaro Cardenas (RA18), 328 m.
+- Cuz · zonaUrbana · Colonia. Parada más cercana: Telixtlahuaca (RA19), 549 m.
+- Damnificados · zonaUrbana · Colonia. Parada más cercana: SANTA ANITA (RA08), 267 m.
+- Décima Etapa Infonavit Primero de Mayo · zonaUrbana · Unidad Habitacional. Parada más cercana: CIRCUITO P (RA13), 248 m.
+- Del Carmen · zonaUrbana · Barrio. Parada más cercana: Yuroo Xoxocotlán (RT01), 465 m.
+- Del Ex Marquesado · zonaUrbana · Colonia. Parada más cercana: Calzada Madero - Niños Héroes 344 (RT01), 115 m.
+- Del ISSSTE · zonaUrbana · Colonia. Parada más cercana: CEDROS (RA07), 121 m.
+- Del Maestro · zonaUrbana · Colonia. Parada más cercana: 19 DE ENERO (RA12), 55 m.
+- Del Peñasco · zonaUrbana · Colonia. Parada más cercana: GUADALUPE VICTORIA (RC01), 23 m.
+- Del Periodista · zonaUrbana · Colonia. Parada más cercana: Insurgentes (RA18), 243 m.
+- Del Rosario · zonaUrbana · Colonia. Parada más cercana: Cuauhtémoc (RA18), 8 m.
+- Del Valle · zonaUrbana · Colonia. Parada más cercana: Bodega Aurrera Xoxo (RT01), 205 m.
+- Díaz Ordaz · zonaUrbana · Colonia. Parada más cercana: IMSS (RT02), 56 m.
+- Dolores Ampliación · zonaUrbana · Colonia. Parada más cercana: NICOLÁS BRAVO (RC01), 404 m.
+- Educación · zonaUrbana · Colonia. Parada más cercana: José Vasconcelos (RA18), 112 m.
+- Ejidal · zonaUrbana · Colonia. Parada más cercana: Rio Santiago (RA18), 84 m.
+- Ejidal · zonaUrbana · Colonia. Parada más cercana: ARTÍCULO 100 (RA02), 104 m.
+- Ejidal · zonaUrbana · Colonia. Parada más cercana: SAN LUCAS (RC12), 606 m.
+- Ejido Santa María · zonaUrbana · Colonia. Parada más cercana: MIAHUATLÁN (RA02), 895 m.
+- El Arenal · zonaUrbana · Colonia. Parada más cercana: CORPUS CHRISTI (RT05), 221 m.
+- El Arroyo · zonaUrbana · Colonia. Parada más cercana: BERNARDO BALBUENA (RA11), 67 m.
+- El Bajío · zonaUrbana · Colonia. Parada más cercana: 12 DE OCTUBRE (RC14), 194 m.
+- El Bosque Norte · zonaUrbana · Colonia. Parada más cercana: 28° ZONA MILITAR (RA04), 293 m.
+- El Bosque Sur · zonaUrbana · Colonia. Parada más cercana: RIVERAS DEL RIO CHIQUITO (RC14), 326 m.
+- El Bosque Sur Sector Paraíso · zonaUrbana · Colonia. Parada más cercana: ALDAMA (RC12), 51 m.
+- El Calvario · zonaUrbana · Colonia. Parada más cercana: PIMO (RA19), 1045 m.
+- El Calvario · zonaUrbana · Barrio. Parada más cercana: EL TEPEYAC (RC13), 1346 m.
+- El Centenario · zonaUrbana · Colonia. Parada más cercana: LOS ANDES (RA07), 255 m.
+- El Chamizal · zonaUrbana · Colonia. Parada más cercana: PROL. DE CALICANTO (RC14), 119 m.
+- El Chopo · zonaUrbana · Colonia. Parada más cercana: HEROICA ESCUELA NAVAL MILITAR (RA11), 173 m.
+- El Coquito · zonaUrbana · Barrio. Parada más cercana: Morelos (RA18), 643 m.
+- El Diamante · zonaUrbana · Colonia. Parada más cercana: DONAJÍ (RC07), 500 m.
+- El Encinal · zonaUrbana · Colonia. Parada más cercana: RIO PAPALOAPAN (RA07), 54 m.
+- El Manantial · zonaUrbana · Fraccionamiento. Parada más cercana: REVOLUCIÓN (RC04), 183 m.
+- El Manantial · zonaUrbana · Colonia. Parada más cercana: LAGO PATZCUARO (RT05), 56 m.
+- El Mirador · zonaUrbana · Colonia. Parada más cercana: 30 DE ABRIL (RA08), 189 m.
+- El Papayo · zonaUrbana · Colonia. Parada más cercana: HEROICA ESCULA NAVAL MILITAR (RC03), 73 m.
+- El Paraguito · zonaUrbana · Colonia. Parada más cercana: EX GARITA (RA08), 634 m.
+- El Paraíso · zonaUrbana · Colonia. Parada más cercana: DE REFORMA (RC10), 58 m.
+- El Pedregal · zonaUrbana · Colonia. Parada más cercana: ZAPOTECA (RC07), 181 m.
+- El Peñasco · zonaUrbana · Barrio. Parada más cercana: El Pedregal (RA19), 709 m.
+- El Pilar · zonaUrbana · Colonia. Parada más cercana: Privada Juquila (RA18), 234 m.
+- El Porvenir · zonaUrbana · Colonia. Parada más cercana: Perla (RA19), 395 m.
+- El Progreso · zonaUrbana · Colonia. Parada más cercana: BASE LA CUEVITA (RA10), 266 m.
+- El Progreso · zonaUrbana · Fraccionamiento. Parada más cercana: BASE BENITO JUAREZ (RC04), 436 m.
+- El Progreso Parte Alta · zonaUrbana · Barrio. Parada más cercana: JOSEFA ORTIZ DE DOMÍNGUEZ (RA10), 83 m.
+- El Progreso Parte Baja · zonaUrbana · Barrio. Parada más cercana: JOSEFA ORTIZ DE DOMÍNGUEZ (RA10), 155 m.
+- El Rosario · zonaUrbana · Barrio. Parada más cercana: MI RANCHITO (RC07), 428 m.
+- El Rosario · zonaUrbana · Fraccionamiento. Parada más cercana: TEHUANTEPEC (RC09), 318 m.
+- El Rosario Parte Alta · zonaUrbana · Barrio. Parada más cercana: JOSEFA ORTIZ DE DOMÍNGUEZ (RA10), 135 m.
+- El Rosario Parte Baja · zonaUrbana · Barrio. Parada más cercana: JOSEFA ORTIZ DE DOMÍNGUEZ (RA10), 158 m.
+- Eliseo Jimenez Ruiz · zonaUrbana · Colonia. Parada más cercana: CIUDAD DEL CARMEN (RC15), 130 m.
+- Elsa · zonaUrbana · Fraccionamiento. Parada más cercana: CUITLAHUAC (RT05), 347 m.
+- Emiliano Zapata · zonaUrbana · Colonia. Parada más cercana: Eligió Ancona (RA18), 191 m.
+- Emiliano Zapata · zonaUrbana · Colonia. Parada más cercana: Meta Nutrition (RT01), 59 m.
+- Emiliano Zapata · zonaUrbana · Colonia. Parada más cercana: OCOÑAÑA (RC15), 518 m.
+- Emiliano Zapata · zonaUrbana · Colonia. Parada más cercana: Niños Héroes (RA18), 152 m.
+- Esmeralda · zonaUrbana · Fraccionamiento. Parada más cercana: FRACC. ESMERALDA (RC04), 200 m.
+- Estado de Oaxaca · zonaUrbana · Colonia. Parada más cercana: 7 REGIONES (RA12), 343 m.
+- Estrella · zonaUrbana · Colonia. Parada más cercana: RIO NILO (RA07), 169 m.
+- Etla · zonaUrbana · Villa. Parada más cercana: Villa de Etla (RA19), 421 m.
+- Eucaliptos · zonaUrbana · Colonia. Parada más cercana: PINOS (RC04), 32 m.
+- Eucalitos · zonaUrbana · Colonia. Parada más cercana: Fracc. Esmeralda (RA18), 41 m.
+- Ex Hacienda Candiani · zonaUrbana · Colonia. Parada más cercana: Emiliano Zapata (RA18), 218 m.
+- Ex Hacienda Candiani · zonaUrbana · Colonia. Parada más cercana: KFC PLAZA DEL VALLE (RC03), 43 m.
+- Ex Hacienda el Rosario · zonaUrbana · Colonia. Parada más cercana: CALLE TRES (RC09), 679 m.
+- Exhacienda Candiani · zonaUrbana · Colonia. Parada más cercana: PLAZA DEL VALLE (RA05), 169 m.
+- Exhacienda Santa Rosa Primera Sección · zonaUrbana · Colonia. Parada más cercana: MERCADO ZONAL (RC10), 31 m.
+- Exhacienda Santa Rosa Segunda Sección · zonaUrbana · Colonia. Parada más cercana: MERAZ (RC01), 34 m.
+- Faldas del Fortín · zonaUrbana · Colonia. Parada más cercana: División Oriente (RT01), 86 m.
+- Felipe Carrillo Puerto · zonaUrbana · Colonia. Parada más cercana: OAXACA (RC12), 129 m.
+- Fernando Gómez Sandoval · zonaUrbana · Colonia. Parada más cercana: COLÓN (RC09), 180 m.
+- Flavio Pérez Gasga · zonaUrbana · Colonia. Parada más cercana: Calzada Madero - Niños Héroes 344 (RT01), 83 m.
+- Forestal · zonaUrbana · Colonia. Parada más cercana: JACARANDAS (RA02), 58 m.
+- Fovissste · zonaUrbana · Unidad Habitacional. Parada más cercana: MÁRTIRES DE CHICAGO (RA13), 152 m.
+- Fraccionamiento el Rosario · zonaUrbana · Conjunto Habitacional. Parada más cercana: TLAXIACO (RC09), 27 m.
+- Francisco I. Madero · zonaUrbana · Colonia. Parada más cercana: REVOLUCIÓN (RC07), 49 m.
+- Francisco Villa · zonaUrbana · Colonia. Parada más cercana: MONTE ALBAN (RC07), 1363 m.
+- Fresnos · zonaUrbana · Colonia. Parada más cercana: 30 DE ABRIL (RA08), 446 m.
+- Granjas de Aguayo · zonaUrbana · Colonia. Parada más cercana: LOS LAURELES (RA05), 797 m.
+- Granjas y Huertos Brenamiel · zonaUrbana · Colonia. Parada más cercana: AVENIDA MÉXICO (RT05), 177 m.
+- Granjas y Huertos de Brenamiel · zonaUrbana · Colonia. Parada más cercana: ÁRTICULO 123 (RC06), 211 m.
+- Guadalupe · zonaUrbana · Colonia. Parada más cercana: MI RANCHITO (RC07), 965 m.
+- Guadalupe · zonaUrbana · Colonia. Parada más cercana: RICARDO FLORES MAGÓN (RA02), 254 m.
+- Guadalupe Victoria · zonaUrbana · Colonia. Parada más cercana: Manuel Ávila Camacho (RA18), 180 m.
+- Guelaguetza · zonaUrbana · Colonia. Parada más cercana: SAMARIA (RA02), 377 m.
+- Guelaguetza Centro · zonaUrbana · Colonia. Parada más cercana: FAUSTINO G. OLIVERA (RA04), 171 m.
+- Guelatao · zonaUrbana · Colonia. Parada más cercana: CENTRO CULTURAL Y DE CONVENCIONES DE OAXACA (GE21), 235 m.
+- Guillermo González Guardado · zonaUrbana · Colonia. Parada más cercana: PRINCIPAL (RC15), 234 m.
+- Habitacional Popular la Noria · zonaUrbana · Barrio. Parada más cercana: XICOTÉNCATL (RT05), 89 m.
+- Hacienda · zonaUrbana · Colonia. Parada más cercana: EL LLANO (RC03), 83 m.
+- Hacienda Blanca · zonaUrbana · Colonia. Parada más cercana: Fracc. Esmeralda (RA18), 267 m.
+- Heladio Ramírez López · zonaUrbana · Colonia. Parada más cercana: MONTE OREB (RC08), 205 m.
+- Hermosa Provincia · zonaUrbana · Colonia. Parada más cercana: INSURGENTES ORIENTE (RC15), 369 m.
+- Hombres Ilustres · zonaUrbana · Colonia. Parada más cercana: EX GARITA (RA08), 474 m.
+- Huertos y Granjas de Brenamiel · zonaUrbana · Colonia. Parada más cercana: LEONA VICARIO (RC06), 262 m.
+- Independencia · zonaUrbana · Colonia. Parada más cercana: JUQUILITA (RA05), 680 m.
+- Independencia · zonaUrbana · Colonia. Parada más cercana: Telixtlahuaca (RA19), 620 m.
+- Independencia · zonaUrbana · Colonia. Parada más cercana: PROLONGACIÓN DE LA AV. INDEPENDENCIA (RC14), 80 m.
+- Infonavit el Rosario · zonaUrbana · Conjunto Habitacional. Parada más cercana: TEJUPAN (RC09), 123 m.
+- Infonavit Primero de Mayo Sexta Etapa · zonaUrbana · Unidad Habitacional. Parada más cercana: ESTEBÁN BACA CALDERÓN (RA05), 231 m.
+- Insurgentes · zonaUrbana · Colonia. Parada más cercana: RANCHO ESCONDIDO (RA08), 433 m.
+- Insurgentes · zonaUrbana · Colonia. Parada más cercana: LA PAZ (RC04), 138 m.
+- ISSSTE · zonaUrbana · Colonia. Parada más cercana: BASE ISSSTE (RC13), 102 m.
+- Itandehui · zonaUrbana · Colonia. Parada más cercana: ALLENDE (RA06), 284 m.
+- Ivo Montoya · zonaUrbana · Fraccionamiento. Parada más cercana: MARGARITA MAZA (RA11), 68 m.
+- Jacarandas · zonaUrbana · Colonia. Parada más cercana: QUETZALCÓATL (RA02), 291 m.
+- Jardín · zonaUrbana · Colonia. Parada más cercana: LAURELES (RA13), 193 m.
+- Jardines · zonaUrbana · Colonia. Parada más cercana: Progreso (RA18), 187 m.
+- Jardines de la Ciénega · zonaUrbana · Colonia. Parada más cercana: DONAJÍ (RC07), 82 m.
+- Jardines de la Primavera · zonaUrbana · Colonia. Parada más cercana: JAZMINES (RC06), 227 m.
+- Jardines de la Sierra · zonaUrbana · Fraccionamiento. Parada más cercana: AV. MEXICAPAN (RA06), 231 m.
+- Jardines de las Lomas · zonaUrbana · Fraccionamiento. Parada más cercana: MARGARITA MAZA (RA11), 192 m.
+- Jardines de Monte Alban · zonaUrbana · Colonia. Parada más cercana: BASE MONTE BELLO (RC07), 871 m.
+- Jardines del Sur · zonaUrbana · Fraccionamiento. Parada más cercana: CAMINO ANTIGUO A SAN BARTOLO (RA05), 735 m.
+- Jardines Santa Cruz Xoxocotlán · zonaUrbana · Fraccionamiento. Parada más cercana: MI RANCHITO (RC07), 248 m.
+- Jazmines · zonaUrbana · Fraccionamiento. Parada más cercana: BASE PRIMERA ETAPA (RA06), 927 m.
+- José López Portillo · zonaUrbana · Colonia. Parada más cercana: PROL. CALZ. DE LA REPÚBLICA (RC12), 99 m.
+- José Vasconcelos · zonaUrbana · Colonia. Parada más cercana: RAYÓN (RC14), 127 m.
+- Juquilita · zonaUrbana · Colonia. Parada más cercana: LOS LAURELES (RA05), 103 m.
+- La Asunción · zonaUrbana · Colonia. Parada más cercana: 7 REGIONES (RA02), 970 m.
+- La Azucena · zonaUrbana · Colonia. Parada más cercana: BASE MONTOYA (RA11), 440 m.
+- La Cascada · zonaUrbana · Colonia. Parada más cercana: RIO NILO (RA07), 197 m.
+- La Chigulera · zonaUrbana · Colonia. Parada más cercana: BASE SAN FELIPE (RC03), 334 m.
+- La Compuerta · zonaUrbana · Colonia. Parada más cercana: Yubez María Sabina (RT01), 53 m.
+- La Cuevita · zonaUrbana · Barrio. Parada más cercana: JOSEFA ORTIZ DE DOMÍNGUEZ (RA10), 354 m.
+- La Dolorosa · zonaUrbana · Colonia. Parada más cercana: MOCTEZUMA (RA08), 276 m.
+- La Esmeralda · zonaUrbana · Fraccionamiento. Parada más cercana: FRACC. ESMERALDA (RC04), 56 m.
+- La Espinera · zonaUrbana · Colonia. Parada más cercana: Paraíso (RA19), 262 m.
+- La Fundición · zonaUrbana · Fraccionamiento. Parada más cercana: SIDERITA (RA07), 171 m.
+- La Guadalupe Segunda Sección · zonaUrbana · Barrio. Parada más cercana: Ojo de Agua (RA19), 630 m.
+- La Hermita · zonaUrbana · Colonia. Parada más cercana: INSURGENTES (RA08), 551 m.
+- La Horqueta · zonaUrbana · Barrio. Parada más cercana: INSURGENTES (RC07), 460 m.
+- La Humedad · zonaUrbana · Colonia. Parada más cercana: Privada Juquila (RA18), 554 m.
+- La Loma · zonaUrbana · Colonia. Parada más cercana: BASE MONTE BELLO (RC07), 496 m.
+- La Luz · zonaUrbana · Colonia. Parada más cercana: AV. BELISARIO DOMINGUEZ (RA11), 137 m.
+- La Oaxaqueña · zonaUrbana · Colonia. Parada más cercana: MAZATECA (RC07), 172 m.
+- La Paz · zonaUrbana · Colonia. Parada más cercana: CAMINO EL POTRILLO (RA05), 393 m.
+- La Paz · zonaUrbana · Colonia. Parada más cercana: QUETZALCÓATL (RA02), 21 m.
+- La Paz San Felipe · zonaUrbana · Colonia. Parada más cercana: JALISCO (RC03), 63 m.
+- La Raya · zonaUrbana · Colonia. Parada más cercana: GOLFO DE MÉXICO (RC11), 95 m.
+- La República · zonaUrbana · Colonia. Parada más cercana: ANTONIO DE LEÓN (RA02), 450 m.
+- La Soledad · zonaUrbana · Colonia. Parada más cercana: LA SOLEDAD (RC13), 68 m.
+- La Trinidad · zonaUrbana · Colonia. Parada más cercana: CAMINO NACIONAL (RC12), 765 m.
+- La Vijarra · zonaUrbana · Colonia. Parada más cercana: 16 DE SEPTIEMBRE (RT02), 496 m.
+- Las Campanas · zonaUrbana · Colonia. Parada más cercana: SIERRA JUÁREZ (RA02), 264 m.
+- Las Culturas · zonaUrbana · Colonia. Parada más cercana: ZAPOTECA (RC07), 53 m.
+- Las Flores · zonaUrbana · Colonia. Parada más cercana: MERCADO ZONAL LAS FLORES (RA04), 394 m.
+- Las Flores Norte · zonaUrbana · Colonia. Parada más cercana: ORQUIDEAS (RA12), 284 m.
+- Las Fores Sur · zonaUrbana · Colonia. Parada más cercana: MERCADO ZONAL LAS FLORES (RA04), 78 m.
+- Las Palmas · zonaUrbana · Fraccionamiento. Parada más cercana: Escobilla (RA18), 65 m.
+- Las Peñas · zonaUrbana · Colonia. Parada más cercana: AV FERROCARRIL GUILLERMO PRIETO (RA08), 289 m.
+- Las Salinas · zonaUrbana · Colonia. Parada más cercana: CAMINO REAL (RA13), 950 m.
+- Lázaro Cárdenas · zonaUrbana · Barrio. Parada más cercana: Santiago Suchilquitongo (RA19), 43 m.
+- Lázaro Cárdenas del Río · zonaUrbana · Colonia. Parada más cercana: FERROCARRIL (RA05), 581 m.
+- Lázaro Cárdenas Primera Sección · zonaUrbana · Colonia. Parada más cercana: ITANDEHUI (RA02), 112 m.
+- Lázaro Cárdenas Segunda Sección · zonaUrbana · Colonia. Parada más cercana: ITANDEHUI (RA06), 114 m.
+- Leonardo Rodríguez Alcaine 1 · zonaUrbana · Barrio. Parada más cercana: SIDERITA (RA07), 442 m.
+- Libertad · zonaUrbana · Colonia. Parada más cercana: CUAUHTÉMOC (RT05), 85 m.
+- Linda Vista · zonaUrbana · Colonia. Parada más cercana: MONUMENTO ALA MADRE (RC02), 162 m.
+- Llano Verde · zonaUrbana · Colonia. Parada más cercana: DEL ROSARIO (RC09), 583 m.
+- Loma Bonita · zonaUrbana · Colonia. Parada más cercana: BASE MANZANA L (RC10), 116 m.
+- Loma del Santo San Agustín de las Juntas · zonaUrbana · Colonia. Parada más cercana: JERUSALEN (RC15), 320 m.
+- Loma Linda · zonaUrbana · Colonia. Parada más cercana: GUADALUPE VICTORIA (RA02), 204 m.
+- Loma Rancho · zonaUrbana · Colonia. Parada más cercana: MÁRTIRES DE TACUBAYA (RC03), 378 m.
+- Lomas de Antequera · zonaUrbana · Colonia. Parada más cercana: Calzada Madero - Niños Héroes 344 (RT01), 122 m.
+- Lomas de Buenos Aires · zonaUrbana · Colonia. Parada más cercana: TANQUE ELEVADO (RC13), 208 m.
+- Lomas de la Cascada · zonaUrbana · Colonia. Parada más cercana: IGNACIO MARISCAL (RC13), 299 m.
+- Lomas de la Cuesta · zonaUrbana · Colonia. Parada más cercana: LA CUESTA (RC15), 273 m.
+- Lomas de los Pinos · zonaUrbana · Colonia. Parada más cercana: NETZAHUALCÓYOTL (RA07), 115 m.
+- Lomas de Microondas · zonaUrbana · Colonia. Parada más cercana: LOS ANDES (RA07), 353 m.
+- Lomas de Monte Albán · zonaUrbana · Colonia. Parada más cercana: DONAJÍ (RC07), 891 m.
+- Lomas de Nazareno · zonaUrbana · Fraccionamiento. Parada más cercana: EL BAJÍO (RC13), 1236 m.
+- Lomas de San Jacinto Sector Dos · zonaUrbana · Colonia. Parada más cercana: AZABACHE (RC09), 138 m.
+- Lomas de San Jacinto Sector Uno · zonaUrbana · Colonia. Parada más cercana: BASE HELADIO (RC08), 2 m.
+- Lomas de San Jacinto Sectores 3 al 8 · zonaUrbana · Colonia. Parada más cercana: 10 DE MARZO (RA07), 159 m.
+- Lomas de San Juan · zonaUrbana · Colonia. Parada más cercana: Valerio Trujano (RA18), 215 m.
+- Lomas de Santa Cruz · zonaUrbana · Colonia. Parada más cercana: ANAHUAC (RA05), 306 m.
+- Lomas de Santa Cruz · zonaUrbana · Ampliación. Parada más cercana: EL PONTÓN (RA10), 402 m.
+- Lomas de Santa Cruz Amilpas · zonaUrbana · Ampliación. Parada más cercana: ARANTZAZÚ (RA10), 479 m.
+- Lomas de Santa Rosa · zonaUrbana · Colonia. Parada más cercana: NUDO MIXTECO (RC09), 73 m.
+- Lomas de Sierra Juárez Primera Sección · zonaUrbana · Fraccionamiento. Parada más cercana: BASE PRIMERA ETAPA (RA06), 744 m.
+- Lomas de Sierra Juárez Segunda Sección · zonaUrbana · Colonia. Parada más cercana: BASE PRIMERA ETAPA (RA06), 753 m.
+- Lomas de Sierra Juárez Segunda Sección San Andrés Huayápam · zonaUrbana · Fraccionamiento. Parada más cercana: BASE PRIMERA ETAPA (RA06), 923 m.
+- Lomas de Xochimilco · zonaUrbana · Colonia. Parada más cercana: 10 DE MARZO (RA07), 181 m.
+- Lomas del Crestón · zonaUrbana · Colonia. Parada más cercana: HOSPITAL ISSSTE (RC13), 79 m.
+- Lomas del Jardín · zonaUrbana · Colonia. Parada más cercana: CAMINO REAL (RA13), 969 m.
+- Lomas Panorámicas · zonaUrbana · Colonia. Parada más cercana: QUERÉTARO (RT05), 100 m.
+- Los Álamos Infonavit · zonaUrbana · Fraccionamiento. Parada más cercana: BASE MONTOYA (RA11), 199 m.
+- Los Álamos Ivo · zonaUrbana · Fraccionamiento. Parada más cercana: BASE MONTOYA (RA11), 192 m.
+- Los Ángeles · zonaUrbana · Colonia. Parada más cercana: NUEVO MÉXICO (RC05), 246 m.
+- Los Cedros · zonaUrbana · Fraccionamiento. Parada más cercana: EX HACIENDA SANTA ROSA (RT05), 269 m.
+- Los Higos · zonaUrbana · Colonia. Parada más cercana: PRIMAVERA (RC07), 99 m.
+- Los Huamuches · zonaUrbana · Colonia. Parada más cercana: MI RANCHITO (RC07), 797 m.
+- Los Laureles · zonaUrbana · Fraccionamiento. Parada más cercana: Hornos (RT01), 33 m.
+- Los Laureles · zonaUrbana · Colonia. Parada más cercana: CRESPO (RC04), 449 m.
+- Los Mangales · zonaUrbana · Colonia. Parada más cercana: HEROICA ESCUELA NAVAL MILITAR (RA11), 44 m.
+- Los Naranjales · zonaUrbana · Colonia. Parada más cercana: BASE SANTA CRUZ (RA04), 427 m.
+- Los Pilares · zonaUrbana · Colonia. Parada más cercana: 21 DE MARZO (RA11), 18 m.
+- Los Pinos · zonaUrbana · Colonia. Parada más cercana: Privada Juquila (RA18), 234 m.
+- Los Pinos · zonaUrbana · Colonia. Parada más cercana: PRIV. DE MARGARITAS (RC02), 42 m.
+- Los Pinos · zonaUrbana · Colonia. Parada más cercana: PLUTARCO ELÍAS CALLES (RC01), 348 m.
+- Los Pirús · zonaUrbana · Barrio. Parada más cercana: ADO (RC11), 73 m.
+- Los Ríos · zonaUrbana · Fraccionamiento. Parada más cercana: REVOLUCIÓN (RC01), 131 m.
+- Los Ríos -pertenece al Municipio 067 Oaxaca de Juárez · zonaUrbana · Fraccionamiento. Parada más cercana: RÍO VERDE (RA06), 103 m.
+- Luis Donaldo Colosio · zonaUrbana · Colonia. Parada más cercana: BASE SAN MARTÍN (RA06), 215 m.
+- Luis Jiménez Figueroa · zonaUrbana · Colonia. Parada más cercana: MARCOS PÉREZ (RC02), 131 m.
+- Manantial · zonaUrbana · Colonia. Parada más cercana: Perla (RA19), 226 m.
+- Manuel Ávila Camacho · zonaUrbana · Colonia. Parada más cercana: VIOLETAS (RC01), 143 m.
+- Manuel Sabino Crespo · zonaUrbana · Colonia. Parada más cercana: PIRINEOS (RA07), 103 m.
+- Manzana 47 y 48 a · zonaUrbana · Colonia. Parada más cercana: RIO DE LA LOZA (RC01), 115 m.
+- Manzana 48 B · zonaUrbana · Colonia. Parada más cercana: LAGO CHAPALA (RT05), 43 m.
+- Margarita Maza Primera Sección · zonaUrbana · Colonia. Parada más cercana: GUILLERMO PRIETO (RA06), 177 m.
+- Margarita Maza Segunda Sección · zonaUrbana · Colonia. Parada más cercana: BASE SAN MARTÍN (RA06), 98 m.
+- Margaritas · zonaUrbana · Colonia. Parada más cercana: FRANCISCO I_ MADERO (RT05), 33 m.
+- Mártires de Río Blanco · zonaUrbana · Colonia. Parada más cercana: CEDROS (RA07), 224 m.
+- Mi Ranchito · zonaUrbana · Colonia. Parada más cercana: MI RANCHITO (RC07), 250 m.
+- Microondas · zonaUrbana · Colonia. Parada más cercana: PIRINEOS (RA07), 148 m.
+- Miguel Alemán Valdés · zonaUrbana · Colonia. Parada más cercana: SISTEMA DIF OAXACA (RA18), 106 m.
+- Miguel Aleman Valdez · zonaUrbana · Colonia. Parada más cercana: Parque del Amor (RT01), 24 m.
+- Miguel Hidalgo · zonaUrbana · Colonia. Parada más cercana: ALLENDE (RA06), 104 m.
+- Miguel Hidalgo · zonaUrbana · Colonia. Parada más cercana: BASE SANTA CRUZ (RA04), 730 m.
+- Minería · zonaUrbana · Colonia. Parada más cercana: BASE SATÉLITE (RA08), 548 m.
+- Moctezuma · zonaUrbana · Colonia. Parada más cercana: BASE COLONIA MOCTEZUMA (RA07), 102 m.
+- Modelo B · zonaUrbana · Colonia. Parada más cercana: 5 DE FEBRERO (GE22), 21 m.
+- Modelo C · zonaUrbana · Colonia. Parada más cercana: 5 DE FEBRERO (GE22), 246 m.
+- Monte Albán · zonaUrbana · Colonia. Parada más cercana: REFORMA (RA07), 648 m.
+- Monte Bello · zonaUrbana · Colonia. Parada más cercana: LOS LAURELES (RC07), 67 m.
+- Morelos · zonaUrbana · Colonia. Parada más cercana: 5 DE FEBRERO (GE22), 131 m.
+- Morelos · zonaUrbana · Colonia. Parada más cercana: Agustin de Iturbide (RA19), 264 m.
+- Morelos · zonaUrbana · Colonia. Parada más cercana: INSURGENTES ORIENTE (RC15), 485 m.
+- Naranjales · zonaUrbana · Colonia. Parada más cercana: BASE SANTA CRUZ (RA04), 546 m.
+- Netzahualcóyotl · zonaUrbana · Colonia. Parada más cercana: MIXCÓATL (RA06), 213 m.
+- Neza Cubi · zonaUrbana · Colonia. Parada más cercana: PENA LARGA (RC08), 65 m.
+- Niños Héroes · zonaUrbana · Colonia. Parada más cercana: 13 DE SEPTIEMBRE (RT05), 38 m.
+- Niños Heroes · zonaUrbana · Colonia. Parada más cercana: 28° ZONA MILITAR (RA03), 135 m.
+- Niños Héroes · zonaUrbana · Colonia. Parada más cercana: MIAHUATLÁN (RA02), 281 m.
+- Noche Buena · zonaUrbana · Colonia. Parada más cercana: HORNOS (RA08), 310 m.
+- Nochebuena · zonaUrbana · Barrio. Parada más cercana: MOCTEZUMA (RA08), 390 m.
+- Novena Etapa Infonavit Primero de Mayo · zonaUrbana · Unidad Habitacional. Parada más cercana: CAMPO DE BÉISBOL VINICIO CASTILLA (RA13), 53 m.
+- Nuestra Señora Trinidad de las Huertas · zonaUrbana · Colonia. Parada más cercana: ECLIPSE 70 (RC09), 111 m.
+- Nueva Santa Lucía · zonaUrbana · Colonia. Parada más cercana: MACROPLAZA OAXACA (RT02), 8 m.
+- Nuevo México · zonaUrbana · Colonia. Parada más cercana: Guerrero (RA18), 157 m.
+- Oaxaca · zonaUrbana · Colonia. Parada más cercana: MIAHUATLÁN (RA02), 75 m.
+- Oaxaca Centro · zonaUrbana · Colonia. Parada más cercana: FLORES MAGON (RC02), 43 m.
+- Obrera · zonaUrbana · Colonia. Parada más cercana: RAYÓN (RA06), 62 m.
+- Octava Etapa Infonavit Primero de Mayo (croc) · zonaUrbana · Unidad Habitacional. Parada más cercana: CIRCUITO P (RA13), 67 m.
+- Odilón Pérez Ramírez · zonaUrbana · Colonia. Parada más cercana: ZAPOTECA (RC07), 299 m.
+- Odisea · zonaUrbana · Colonia. Parada más cercana: OSCAR IBARRA (RA02), 310 m.
+- Ojo de Agua · zonaUrbana · Colonia. Parada más cercana: SAN ANTONIO DE LA CAL (GE41), 881 m.
+- Ojo de Agua · zonaUrbana · Colonia. Parada más cercana: MONTE DE LOS OLIVOS (RC08), 36 m.
+- Olímpica · zonaUrbana · Colonia. Parada más cercana: AV. DELAS ETNIAS (RC15), 130 m.
+- Oriental · zonaUrbana · Colonia. Parada más cercana: LOS LAURELES (RA05), 682 m.
+- Orquídeas · zonaUrbana · Fraccionamiento. Parada más cercana: BUGAMBILIA VIOLETA (RC01), 173 m.
+- Palestina · zonaUrbana · Colonia. Parada más cercana: SAMARIA (RA08), 7 m.
+- Panorámica · zonaUrbana · Colonia. Parada más cercana: SANTA ELENA (RA08), 396 m.
+- Papiros · zonaUrbana · Colonia. Parada más cercana: Privada Juquila (RA18), 193 m.
+- Parque Vinicio Castilla · zonaUrbana · Colonia. Parada más cercana: CAMPO DE BÉISBOL VINICIO CASTILLA (RA13), 95 m.
+- Pasajuego · zonaUrbana · Colonia. Parada más cercana: 13 DE SEPTIEMBRE (RT05), 121 m.
+- Patria Nueva · zonaUrbana · Colonia. Parada más cercana: INDEPENDENCIA (RC01), 127 m.
+- Peñasco · zonaUrbana · Barrio. Parada más cercana: El Pedregal (RA19), 1019 m.
+- Penitenciaría del Estado de Oaxaca Cereso 1 · zonaUrbana · Colonia. Parada más cercana: 28° ZONA MILITAR (RA03), 589 m.
+- Piedra Blanca · zonaUrbana · Colonia. Parada más cercana: Telixtlahuaca (RA19), 931 m.
+- Pintores · zonaUrbana · Colonia. Parada más cercana: SIDERITA (RA07), 360 m.
+- Pintores 1 · zonaUrbana · Colonia. Parada más cercana: Tamaulipas (RA18), 224 m.
+- Pintores 2 · zonaUrbana · Colonia. Parada más cercana: Guerrero (RA18), 151 m.
+- Pirámides · zonaUrbana · Colonia. Parada más cercana: MONTE ALBAN (RC07), 1330 m.
+- Poniente San Martín Mexicapan · zonaUrbana · Colonia. Parada más cercana: GUELAGUETZA (RA07), 132 m.
+- Popular Independencia · zonaUrbana · Colonia. Parada más cercana: PRIV. DE EMILIO ZAPATA (RC12), 49 m.
+- Popular Victoria · zonaUrbana · Colonia. Parada más cercana: CUAUHTÉMOC (RC01), 260 m.
+- Porvenir · zonaUrbana · Colonia. Parada más cercana: Perla (RA19), 377 m.
+- Postal · zonaUrbana · Colonia. Parada más cercana: PAYNANI (GE22), 81 m.
+- Poza del Angel · zonaUrbana · Colonia. Parada más cercana: FRACCIONAMIENTO POZAS ARCAS (RA07), 63 m.
+- Pozas Arcas · zonaUrbana · Colonia. Parada más cercana: FRACCIONAMIENTO POZAS ARCAS (RA07), 198 m.
+- Presa San Felipe · zonaUrbana · Fraccionamiento. Parada más cercana: FLORENCIA (RC03), 140 m.
+- Presidente Juárez · zonaUrbana · Colonia. Parada más cercana: ESC. SEC. TEC. N° 106 (RA07), 42 m.
+- Presidentes de México · zonaUrbana · Colonia. Parada más cercana: BENITO JUÁREZ (RC02), 112 m.
+- Primavera · zonaUrbana · Colonia. Parada más cercana: SIERRA JUÁREZ (RA02), 58 m.
+- Primavera · zonaUrbana · Colonia. Parada más cercana: PROLONGACIÓN DE CALICANTO (RC12), 126 m.
+- Primera Ampliacion · zonaUrbana · Ampliación. Parada más cercana: SAMARIA (RA08), 755 m.
+- Primera Ampliacion de Santa Cruz Amilpas · zonaUrbana · Ampliación. Parada más cercana: BASE SANTA CRUZ (RA04), 848 m.
+- Primera Ampliación Santa Cruz Xoxocotlán · zonaUrbana · Colonia. Parada más cercana: SAMARIA (RA08), 984 m.
+- Primera de Santa Cruz · zonaUrbana · Ampliación. Parada más cercana: TEHUANTEPEC (RC09), 542 m.
+- Primera Etapa Infonavit Primero de Mayo · zonaUrbana · Unidad Habitacional. Parada más cercana: ARMANDO SOTO RUIZ (RA05), 96 m.
+- Progreso · zonaUrbana · Colonia. Parada más cercana: 30 DE ABRIL (RA08), 366 m.
+- Punta Vizcaya · zonaUrbana · Conjunto Habitacional. Parada más cercana: TLAXIACO (RC09), 41 m.
+- Quinta Etapa Infonavit Primero de Mayo · zonaUrbana · Unidad Habitacional. Parada más cercana: 7 DE ENERO (RC01), 211 m.
+- Quinta Sección Eucaliptos · zonaUrbana · Barrio. Parada más cercana: CENTRO DE REHABILITACIÓN DIF (RA18), 313 m.
+- Rancho Aguayo · zonaUrbana · Fraccionamiento. Parada más cercana: EMILIANO ZAPATA (RC13), 414 m.
+- Real San Jacinto · zonaUrbana · Fraccionamiento. Parada más cercana: Teposcolula (RA18), 332 m.
+- Reforestación · zonaUrbana · Colonia. Parada más cercana: ÉBANOS (RC05), 20 m.
+- Reforma · zonaUrbana · Colonia. Parada más cercana: SABINOS (RC01), 217 m.
+- Reforma · zonaUrbana · Colonia. Parada más cercana: EL COLUMPIO (RT02), 455 m.
+- Reforma Agraria · zonaUrbana · Colonia. Parada más cercana: OBREROS Y CAMPESINOS (RA18), 206 m.
+- Reforma Agraria · zonaUrbana · Colonia. Parada más cercana: LA LUZ (RC15), 373 m.
+- Residencial Aguilera · zonaUrbana · Colonia. Parada más cercana: LA PAZ (RA02), 353 m.
+- Residencial Bosque del Valle · zonaUrbana · Colonia. Parada más cercana: PLAZA BELLA (RA02), 191 m.
+- Residencial San Felipe · zonaUrbana · Colonia. Parada más cercana: CBTIS26 (RC03), 88 m.
+- Residencial San Martín · zonaUrbana · Fraccionamiento. Parada más cercana: Juventino Rosas (RA18), 340 m.
+- Revolución · zonaUrbana · Colonia. Parada más cercana: Guerrero (RA18), 171 m.
+- Reyes Mantecon · zonaUrbana · Fraccionamiento. Parada más cercana: BASE HOSPITAL GENERAL DE LA MUJER Y EL NIÑO OAXAQUEÑO (RC15), 468 m.
+- Riberas del Atoyac · zonaUrbana · Colonia. Parada más cercana: Los Laureles (RT01), 442 m.
+- Ricardo Flores Magón · zonaUrbana · Fraccionamiento. Parada más cercana: CENTRAL NORTE SUR (RA12), 40 m.
+- Rincón del Acueducto · zonaUrbana · Colonia. Parada más cercana: HEROICA ESCUELA NAVAL MILITAR (RA11), 225 m.
+- Rinconada San Pablo · zonaUrbana · Fraccionamiento. Parada más cercana: Esmeralda (RA18), 206 m.
+- Rinconadas Villas Xoxo · zonaUrbana · Fraccionamiento. Parada más cercana: HORNOS (RA08), 498 m.
+- Rincones de Xochimilco · zonaUrbana · Colonia. Parada más cercana: LOS ANDES (RA07), 383 m.
+- Roma · zonaUrbana · Colonia. Parada más cercana: ROSA MORADA (RC09), 83 m.
+- Rufino Tamayo · zonaUrbana · Colonia. Parada más cercana: DONAJÍ (RC07), 290 m.
+- Sabinos · zonaUrbana · Colonia. Parada más cercana: DEL PANTEÓN (RA02), 136 m.
+- Samaritana · zonaUrbana · Colonia. Parada más cercana: SAMARIA (RA02), 145 m.
+- San Francisco · zonaUrbana · Colonia. Parada más cercana: CUAUHTÉMOC (RT05), 62 m.
+- San Francisco Telixtlahuaca · zonaUrbana · Colonia. Parada más cercana: Telixtlahuaca (RA19), 918 m.
+- San Ignacio · zonaUrbana · Fraccionamiento. Parada más cercana: Meta Nutrition (RT01), 112 m.
+- San Isidro · zonaUrbana · Colonia. Parada más cercana: GENARO V. (RC01), 104 m.
+- San Joaquin · zonaUrbana · Barrio. Parada más cercana: AZTECAS (RC15), 393 m.
+- San José · zonaUrbana · Colonia. Parada más cercana: Asunción Etla (RA19), 476 m.
+- San José la Noria · zonaUrbana · Barrio. Parada más cercana: EDUARDO MATA (RC12), 203 m.
+- San Pedro el Carrizal · zonaUrbana · Colonia. Parada más cercana: BASE MONTE BELLO (RC07), 368 m.
+- Sangre de Cristo · zonaUrbana · Colonia. Parada más cercana: CARLOS GRACIDA (RA05), 68 m.
+- Santa Anita · zonaUrbana · Colonia. Parada más cercana: Santa Anita (RT01), 32 m.
+- Santa Anita Parte Alta · zonaUrbana · Colonia. Parada más cercana: BASE LA CUEVITA (RA10), 181 m.
+- Santa Anita Parte Baja · zonaUrbana · Colonia. Parada más cercana: AV. FERROCARRIL GUILLERMO PRIETO (RA08), 145 m.
+- Santa Anita Parte Media · zonaUrbana · Colonia. Parada más cercana: AV FERROCARRIL GUILLERMO PRIETO (RA08), 160 m.
+- Santa Cecilia · zonaUrbana · Colonia. Parada más cercana: ALDAMA (RC12), 114 m.
+- Santa Cruz · zonaUrbana · Colonia. Parada más cercana: 7 REGIONES (RA12), 85 m.
+- Santa Cruz Xoxocotlán · zonaUrbana · Colonia. Parada más cercana: CAMINO ANTIGUO A SAN BARTOLO (RA05), 47 m.
+- Santa Elena · zonaUrbana · Colonia. Parada más cercana: SANTA ELENA (RA08), 126 m.
+- Santa Lucia · zonaUrbana · Colonia. Parada más cercana: AV. JUÁREZ (RA04), 70 m.
+- Santa Lucia · zonaUrbana · Fraccionamiento. Parada más cercana: DONAJÍ (RC07), 132 m.
+- Santa Lucia del Camino · zonaUrbana · Colonia. Parada más cercana: TANQUE ELEVADO (RA04), 68 m.
+- Santa María · zonaUrbana · Colonia. Parada más cercana: FERNANDO MONTES DE OCA (RT05), 115 m.
+- Santo Tomás · zonaUrbana · Colonia. Parada más cercana: SAN MARCOS (RA07), 287 m.
+- Satélite · zonaUrbana · Colonia. Parada más cercana: PLAZA V (RT05), 587 m.
+- Satélite · zonaUrbana · Colonia. Parada más cercana: BASE SATÉLITE (RA08), 76 m.
+- Sauces · zonaUrbana · Fraccionamiento. Parada más cercana: Zonal Santa Rosa (RT01), 304 m.
+- Segunda · zonaUrbana · Sección. Parada más cercana: El Mezquite (RA19), 369 m.
+- Segunda · zonaUrbana · Sección. Parada más cercana: SAN ANTONIO DE LA CAL (GE41), 998 m.
+- Segunda Ampliacion de Santa Cruz Amilpas · zonaUrbana · Ampliación. Parada más cercana: EL PONTÓN (RA10), 608 m.
+- Segunda Ampliación Santa Cruz Xoxocotlán · zonaUrbana · Colonia. Parada más cercana: BASE MONTE BELLO (RC07), 725 m.
+- Segunda de Lomas de Santa Cruz · zonaUrbana · Ampliación. Parada más cercana: BASE FRACC. PUNTA VIZCAYA (RC09), 585 m.
+- Segunda de Santa Cruz Amilpas · zonaUrbana · Ampliación. Parada más cercana: TEHUANTEPEC (RC09), 722 m.
+- Segunda Etapa Infonavit Primero de Mayo · zonaUrbana · Unidad Habitacional. Parada más cercana: CIRCUITO P (RA11), 46 m.
+- Segunda Santa Cruz Amilpas · zonaUrbana · Ampliación. Parada más cercana: TEHUANTEPEC (RC09), 619 m.
+- Segunda Sección · zonaUrbana · Sección. Parada más cercana: El Mezquite (RA19), 531 m.
+- Segunda Sección del Casco de San Antonio de la Cal · zonaUrbana · Sección. Parada más cercana: SAN ANTONIO DE LA CAL (GE41), 541 m.
+- Segunda Sección la Lomita · zonaUrbana · Sección. Parada más cercana: SAN ANTONIO DE LA CAL (GE41), 235 m.
+- Segunda Sección San Isidro Monjas · zonaUrbana · Colonia. Parada más cercana: BASE SATÉLITE (RA08), 138 m.
+- Séptima Etapa Infonavit Primero de Mayo · zonaUrbana · Unidad Habitacional. Parada más cercana: MÓDULO AZUL (RA05), 292 m.
+- Sexta Etapa Infonavit Primero de Mayo · zonaUrbana · Unidad Habitacional. Parada más cercana: NIQUEL (RA12), 133 m.
+- Sexta Sección 24 de Febrero Zona Crucero · zonaUrbana · Colonia. Parada más cercana: AV. MORELOS (RA05), 58 m.
+- Simbolos Patrios · zonaUrbana · Colonia. Parada más cercana: FRESNOS (RC15), 290 m.
+- Sindicato Autónomo · zonaUrbana · Colonia. Parada más cercana: RIO PAPALOAPAM (RA07), 37 m.
+- Solidaridad · zonaUrbana · Colonia. Parada más cercana: LAZARO CÁRDENAS (RC08), 189 m.
+- Sor Juana Inés de la Cruz · zonaUrbana · Colonia. Parada más cercana: SANTA ELENA (RA08), 1244 m.
+- Surcos Largos · zonaUrbana · Colonia. Parada más cercana: PARQUE LOS CONOS (RC09), 267 m.
+- Tecera Sección la Soledad · zonaUrbana · Barrio. Parada más cercana: LOS PINOS (RA05), 85 m.
+- Tecera Sección las Moras · zonaUrbana · Colonia. Parada más cercana: CRUCERO DE LA EXPERIMENTAL (RA05), 92 m.
+- Tecera Sección Parte Baja · zonaUrbana · Colonia. Parada más cercana: CRUCERO DE LA EXPERIMENTAL (RA05), 292 m.
+- Tecera Sección Parte Media · zonaUrbana · Colonia. Parada más cercana: SAN ANTONIO DE LA CAL (GE41), 164 m.
+- Tecera Sección Pinos · zonaUrbana · Colonia. Parada más cercana: CRUCERO DE LA EXPERIMENTAL (RC15), 139 m.
+- Tenochtitlán · zonaUrbana · Colonia. Parada más cercana: BASE MONTE ALBAN (RC07), 32 m.
+- Tercera Etapa Infonavit Primero de Mayo · zonaUrbana · Colonia. Parada más cercana: AV. DE LAS ETNIAS (RC11), 64 m.
+- Tercera Sección · zonaUrbana · Barrio. Parada más cercana: Telixtlahuaca (RA19), 167 m.
+- Tercera Sección Casa del Temblor · zonaUrbana · Colonia. Parada más cercana: SAN ANTONIO DE LA CAL (GE41), 611 m.
+- Tercera Sección del Panteón · zonaUrbana · Sección. Parada más cercana: PRIVADA DE JAZMINES (RA05), 330 m.
+- Tercera Sección el Polvorín · zonaUrbana · Colonia. Parada más cercana: SAN ANTONIO DE LA CAL (GE41), 431 m.
+- Trinidad de las Huertas · zonaUrbana · Colonia. Parada más cercana: EMILIANO ZAPATA (RC12), 30 m.
+- Triplay · zonaUrbana · Colonia. Parada más cercana: PARQUE PRIMAVERA CHO NDOBÁ ACCESO SUR (RA18), 54 m.
+- Tulipanes · zonaUrbana · Colonia. Parada más cercana: Zonal Santa Rosa (RT01), 208 m.
+- Tulipanes · zonaUrbana · Colonia. Parada más cercana: Tulipanes (RA18), 35 m.
+- Unidad Deportiva (UABJO) · zonaUrbana · Fraccionamiento. Parada más cercana: GYM UNIVERSITARIO (RC03), 287 m.
+- Unidad Habitacional Deportiva · zonaUrbana · Colonia. Parada más cercana: CD. DE LAS CANTERAS (RA03), 210 m.
+- Unión · zonaUrbana · Colonia. Parada más cercana: ESQUIPULAS (RA08), 252 m.
+- Unión · zonaUrbana · Colonia. Parada más cercana: Insurgentes (RA18), 306 m.
+- Unión y Progreso · zonaUrbana · Colonia. Parada más cercana: 7 DE ENERO (RC01), 136 m.
+- Universidad Lasalle · zonaUrbana · Colonia. Parada más cercana: CAMINO ANTIGUO A SAN BARTOLO (RA05), 173 m.
+- Universitaria UABJO · zonaUrbana · Colonia. Parada más cercana: RECTORÍA C.U (RC03), 96 m.
+- Valle de los Lirios · zonaUrbana · Fraccionamiento. Parada más cercana: PLAZA OAXACA (RC04), 99 m.
+- Valle Esmeralda · zonaUrbana · Fraccionamiento. Parada más cercana: PLAZA V (RT05), 295 m.
+- Vicent Guerrero · zonaUrbana · Colonia. Parada más cercana: ALLENDE (RC15), 679 m.
+- Vicente Guerrero · zonaUrbana · Colonia. Parada más cercana: ALLENDE (RC15), 503 m.
+- Vicente Suárez · zonaUrbana · Colonia. Parada más cercana: MONTES DE OCA (RA04), 216 m.
+- Vicentenario · zonaUrbana · Colonia. Parada más cercana: Fresnos (RA18), 110 m.
+- Víctor Bravo Ahuja Norte · zonaUrbana · Colonia. Parada más cercana: 5 DE FEBRERO (GE22), 296 m.
+- Víctor Bravo Ahuja Sur · zonaUrbana · Colonia. Parada más cercana: 5 DE FEBRERO (GE23), 275 m.
+- Villa de Etla · zonaUrbana · Villa. Parada más cercana: Villa de Etla (RA19), 636 m.
+- Villa los Laureles · zonaUrbana · Fraccionamiento. Parada más cercana: ARBOLEDAS XOXO (RA05), 352 m.
+- Villas de Antequera · zonaUrbana · Colonia. Parada más cercana: CAMPO DE BÉISBOL VINICIO CASTILLA (RA11), 247 m.
+- Villas de Monte Albán · zonaUrbana · Fraccionamiento. Parada más cercana: SIDERITA (RA07), 241 m.
+- Villas de Monte Albán Geo · zonaUrbana · Fraccionamiento. Parada más cercana: MIGUEL MÉNDEZ (RA11), 228 m.
+- Villas de San Luis · zonaUrbana · Unidad Habitacional. Parada más cercana: 7 DE ENERO (RA06), 212 m.
+- Villas Hacienda Banca · zonaUrbana · Fraccionamiento. Parada más cercana: BLVD. HACIENDA BUENA VISTA (RC04), 87 m.
+- Villas Hacienda Blanca · zonaUrbana · Fraccionamiento. Parada más cercana: BLVD. HACIENDA BUENA VISTA (RC04), 227 m.
+- Villas Xoxo · zonaUrbana · Colonia. Parada más cercana: Moctezuma (RT01), 74 m.
+- Villas Xoxo Ll · zonaUrbana · Colonia. Parada más cercana: MOCTEZUMA (RA08), 86 m.
+- Vista Hermosa · zonaUrbana · Colonia. Parada más cercana: ESC. PRIM. JOSE MARIA MORELOS Y PAVON (RC10), 77 m.
+- Volcanes · zonaUrbana · Colonia. Parada más cercana: PICO DE ORIZABA (RA13), 125 m.
+- Volcanes y Ampl · zonaUrbana · Colonia. Parada más cercana: NUDO MIXTECO (RC01), 101 m.
+- Yalalag · zonaUrbana · Colonia. Parada más cercana: 1° DE MAYO (RA12), 536 m.

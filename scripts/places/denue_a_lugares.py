@@ -41,7 +41,7 @@ from collections import defaultdict
 from dataclasses import dataclass, field
 from pathlib import Path
 
-FUENTE_DENUE = 'INEGI DENUE'
+FUENTE_DENUE = 'INEGI DENUE 11/2026'
 MAX_BYTES = 1_900_000  # el contrato Places V1 admite 2 MiB
 MAX_METROS_PARADA = 1500.0
 
@@ -71,6 +71,7 @@ TIPOS_PUEBLO = {
     'EJIDO': 'Ejido',
     'PARAJE': 'Paraje',
     'LOCALIDAD': 'Localidad',
+    'AGENCIA': 'Agencia',
 }
 NOMBRES_VACIOS = {'', 'NINGUNO', 'NINGUNA', 'SIN NOMBRE', 'S/N', 'NA', 'N/A', 'OTRO', 'OTRA'}
 
@@ -103,6 +104,37 @@ SIGLAS = {'IMSS', 'ISSSTE', 'UABJO', 'ITO', 'IEBO', 'CECYTE', 'CBTIS', 'CETIS', 
           'UNID', 'UNIVAS', 'ADO', 'ESEF', 'CAM', 'USAER', 'CENDI', 'CAPASITS'}
 
 
+# El DENUE a menudo escribe sin acentos: se corrigen las palabras más comunes
+# de nombres de escuelas, hospitales y colonias (sólo palabras completas).
+ACENTOS = {w.replace('á', 'a').replace('é', 'e').replace('í', 'i').replace('ó', 'o').replace('ú', 'u'): w for w in [
+    'tecnológico', 'tecnológica', 'técnica', 'técnico', 'educación', 'básica', 'básico', 'clínica', 'médico',
+    'médica', 'pública', 'público', 'número', 'núm', 'juárez', 'lázaro', 'cárdenas', 'josé', 'maría', 'martín',
+    'sebastián', 'agustín', 'andrés', 'ángeles', 'jesús', 'tomás', 'nicolás', 'ramón', 'simón', 'josefa',
+    'policía', 'unión', 'revolución', 'independencia', 'constitución', 'educativo', 'pedagógica', 'psicología',
+    'ingeniería', 'tecnología', 'tecnologías', 'informática', 'administración', 'comunicación', 'estatal',
+    'méxico', 'mexicana', 'américa', 'américas', 'atención', 'integración', 'rehabilitación', 'formación',
+    'capacitación', 'investigación', 'superación', 'oaxaqueño', 'oaxaqueña', 'jardín', 'colón', 'león', 'avilés',
+    'gómez', 'gonzález', 'hernández', 'martínez', 'rodríguez', 'sánchez', 'pérez', 'lópez', 'garcía', 'ramírez',
+    'díaz', 'ordáz', 'ordaz', 'xoxocotlán', 'tlalixtac', 'huayápam', 'atzompa', 'etla', 'cuilápam', 'zaachila',
+    'ixcotel', 'mexicapan', 'candiani', 'donají', 'xochimilco', 'trinidad', 'ánimas', 'loma', 'lomas', 'pacífico',
+    'ciudad', 'judicial', 'emiliano', 'álvaro', 'obregón', 'magón', 'víctor', 'héctor', 'raúl', 'rubén', 'efraín',
+    'núcleos', 'básicos', 'sección', 'telesecundaria', 'bilingüe', 'música', 'artística', 'física', 'química', 'economía', 'contaduría', 'enfermería', 'odontología',
+]}
+OFICINAS = re.compile(r'\b(ORGANO INTERNO|SUBDELEGACION|DELEGACION|OFICINA|COORDINACION|JEFATURA|SUPERVISION|'
+                      r'DIRECCION|SINDICATO|ALMACEN|AREA DE|DEPARTAMENTO|ZONA ESCOLAR|SECTOR ESCOLAR)\b')
+PREFIJOS_AGENCIA = re.compile(r'^(AGENCIA\s+(MUNICIPAL|DE\s+POL[IÍ]C[IÍ]A)(\s+DE)?|AGENCIA(\s+DE)?)\s+', re.I)
+
+
+def con_acentos(texto: str) -> str:
+    def cambia(m):
+        w = m.group(0)
+        bueno = ACENTOS.get(w.lower())
+        if not bueno:
+            return w
+        return bueno.capitalize() if w[:1].isupper() else bueno
+    return re.sub(r"[A-Za-zÁÉÍÓÚáéíóúÑñÜü]+", cambia, texto)
+
+
 def sin_acentos(texto: str) -> str:
     return ''.join(c for c in unicodedata.normalize('NFD', texto)
                    if unicodedata.category(c) != 'Mn')
@@ -128,7 +160,7 @@ def titulo(texto: str) -> str:
             salida.append(p.lower())
         else:
             salida.append(p[:1].upper() + p[1:].lower())
-    return ' '.join(salida)
+    return con_acentos(' '.join(salida))
 
 
 def metros(a_lat: float, a_lng: float, b_lat: float, b_lng: float) -> float:
@@ -286,7 +318,10 @@ def armar(filas, paradas: list[Parada], *, min_negocios: int = 3,
         tipo = (fila.get('tipo_asent') or '').upper().strip()
         nombre_asent = (fila.get('nomb_asent') or '').strip()
         if nombre_asent.upper() not in NOMBRES_VACIOS and (tipo in TIPOS_ZONA or tipo in TIPOS_PUEBLO):
-            asentamientos[(municipio, tipo, nombre_asent.upper())].append((lat, lng, localidad))
+            agencia = bool(PREFIJOS_AGENCIA.match(nombre_asent))
+            base = PREFIJOS_AGENCIA.sub('', nombre_asent).strip() or nombre_asent
+            asentamientos[(municipio, normal(base))].append(
+                (lat, lng, localidad, 'AGENCIA' if agencia else tipo, base.upper(), nombre_asent.upper()))
         tipo_cc = (fila.get('tipocencom') or '').upper().strip()
         nombre_cc = (fila.get('nom_cencom') or '').strip()
         if nombre_cc and nombre_cc.upper() not in NOMBRES_VACIOS and (
@@ -295,6 +330,9 @@ def armar(filas, paradas: list[Parada], *, min_negocios: int = 3,
 
         codigo = (fila.get('codigo_act') or '').strip()
         clase = ESCUELAS.get(codigo) or SALUD.get(codigo)
+        if clase and OFICINAS.search(sin_acentos(fila.get('nom_estab', '')).upper()):
+            descartes['oficina, no destino'] += 1
+            clase = None
         if clase:
             nombre = titulo(fila.get('nom_estab', ''))
             if not nombre or normal(nombre) in {'escuela', 'hospital', 'clinica', 'centro de salud'}:
@@ -314,19 +352,22 @@ def armar(filas, paradas: list[Parada], *, min_negocios: int = 3,
             ))
 
     salida: list[Candidato] = []
-    for (municipio, tipo, nombre), puntos in asentamientos.items():
+    for (municipio, _), puntos in asentamientos.items():
         if len(puntos) < min_negocios:
             descartes['colonia con pocos negocios'] += 1
             continue
-        lat, lng, disp = centro([(a, b) for a, b, _ in puntos])
+        lat, lng, disp = centro([(p[0], p[1]) for p in puntos])
         if disp > max_dispersion:
             descartes['colonia dispersa'] += 1
             continue
-        localidad = statistics.mode(l for _, _, l in puntos)
+        localidad = statistics.mode(p[2] for p in puntos)
+        tipo = statistics.mode(p[3] for p in puntos)
+        nombre = statistics.mode(p[4] for p in puntos)
+        originales = sorted({titulo(p[5]) for p in puntos if p[5] != p[4]})
         bonito = titulo(nombre)
         es_pueblo = tipo in TIPOS_PUEBLO
         prefijo_tipo = (TIPOS_PUEBLO if es_pueblo else TIPOS_ZONA)[tipo]
-        aliases = [bonito, f'{prefijo_tipo} {bonito}']
+        aliases = [bonito, f'{prefijo_tipo} {bonito}', *originales[:3]]
         if tipo == 'COLONIA':
             aliases.append(f'Col. {bonito}')
         if tipo == 'FRACCIONAMIENTO':
@@ -385,7 +426,9 @@ def _sin_repetir_instituciones(items: list[Candidato]) -> list[Candidato]:
     for grupo in por_nombre.values():
         elegidos: list[Candidato] = []
         for c in grupo:
-            if any(metros(c.lat, c.lng, e.lat, e.lng) < 150 for e in elegidos):
+            if any(metros(c.lat, c.lng, e.lat, e.lng) < 150 or
+                   (c.clase.split('|', 1)[1] == e.clase.split('|', 1)[1] and
+                    metros(c.lat, c.lng, e.lat, e.lng) < 1000) for e in elegidos):
                 continue
             elegidos.append(c)
         repetido = len(elegidos) > 1

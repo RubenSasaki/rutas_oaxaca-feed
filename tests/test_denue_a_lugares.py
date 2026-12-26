@@ -95,8 +95,8 @@ class Prueba(unittest.TestCase):
         nombres = [f['properties']['nombre'] for f in d['features']]
         self.assertEqual(nombres[0], 'Zócalo')
         self.assertIn('San Felipe del Agua', nombres)
-        self.assertIn('Secundaria Tecnica 1', nombres)
-        self.assertEqual(nombres.count('Secundaria Tecnica 1'), 1)
+        self.assertIn('Secundaria Técnica 1', nombres)
+        self.assertEqual(nombres.count('Secundaria Técnica 1'), 1)
         self.assertIn('Plaza del Valle', nombres)
         self.assertNotIn('La Escondida', nombres)
         self.assertNotIn('Revuelta', nombres)
@@ -105,7 +105,7 @@ class Prueba(unittest.TestCase):
         san_felipe = next(f for f in d['features'] if f['properties']['nombre'] == 'San Felipe del Agua')
         self.assertEqual(san_felipe['properties']['categoria'], 'pueblo')
         self.assertIn('Pueblo San Felipe del Agua', san_felipe['properties']['aliases'].split('|'))
-        self.assertEqual(san_felipe['properties']['fuente'], 'INEGI DENUE')
+        self.assertEqual(san_felipe['properties']['fuente'], 'INEGI DENUE 11/2026')
 
     def test_cumple_el_contrato_places_v1_y_no_guarda_datos_de_contacto(self):
         d = self.correr()
