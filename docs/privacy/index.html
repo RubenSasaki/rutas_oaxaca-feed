@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
-  <title>Política de privacidad | Yuu Bus: Rutas Oaxaca</title>
+  <title>Aviso de privacidad | YuuBus: Rutas Oaxaca</title>
   <style>
     :root {
       color-scheme: light;
@@ -130,6 +130,30 @@
       font-size: 0.9rem;
     }
 
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0 18px;
+      font-size: 0.94rem;
+    }
+
+    th,
+    td {
+      padding: 9px 10px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface);
+      color: var(--maguey);
+    }
+
+    .tabla {
+      overflow-x: auto;
+    }
+
     @media (max-width: 600px) {
       .header-inner {
         padding: 34px 0 30px;
@@ -145,12 +169,12 @@
   <header>
     <div class="header-inner">
       <p class="eyebrow">MonteCode · Código con raíz</p>
-      <h1>Política de privacidad</h1>
+      <h1>Aviso de privacidad integral</h1>
       <p class="subtitle">
-        Información sobre el tratamiento de datos en Yuu Bus: Rutas Oaxaca.
+        Cómo tratamos tus datos personales en la aplicación YuuBus: Rutas Oaxaca.
       </p>
       <div class="metadata">
-        <span>Última actualización: 12 de junio de 2026</span>
+        <span>Versión 1.2.2 · 26 de diciembre de 2026</span>
         <span>Paquete: mx.oaxaca.rutasoaxaca</span>
       </div>
     </div>
@@ -158,143 +182,241 @@
 
   <main>
     <section class="summary">
-      <strong>Resumen:</strong> Yuu Bus no requiere una cuenta y no vende información personal. La ubicación se solicita solo
-      cuando el usuario utiliza funciones que la necesitan y no se accede a
-      ella en segundo plano.
+      <strong>En corto:</strong> puedes usar el mapa, las rutas y el planificador
+      sin cuenta. Tu ubicación se usa en tu teléfono y no se envía a YuuBus,
+      salvo que tú decidas compartir un camión en Comunidad. No vendemos datos,
+      no hay anuncios y no te perfilamos. La cuenta es opcional y la puedes
+      eliminar desde la app.
     </section>
 
-    <h2>1. Responsable y alcance</h2>
+    <h2>1. Responsable</h2>
     <p>
-      Esta política corresponde a la aplicación <strong>Yuu Bus: Rutas
-      Oaxaca</strong>, desarrollada por <strong>MonteCode</strong>. Describe
-      cómo la aplicación accede, utiliza, almacena y protege información al
-      ofrecer mapas, rutas de transporte, paradas cercanas y eventos de
-      Oaxaca.
+      Rubén Giovanni Sánchez Reyes, persona física que opera con el nombre
+      comercial <strong>MonteCode</strong>, con domicilio en Segunda Privada de
+      Chicago número 7, colonia Los Ángeles, C.P. 68274, Oaxaca, México, es el
+      responsable del tratamiento de los datos personales que se obtienen
+      mediante la aplicación YuuBus: Rutas Oaxaca (en adelante, «YuuBus»).
+    </p>
+    <p>
+      Contacto para privacidad y soporte:
+      <a href="mailto:montealbancode@gmail.com">montealbancode@gmail.com</a>.
     </p>
 
-    <h2>2. Ubicación del dispositivo </h2>
+    <h2>2. Qué datos tratamos y para qué</h2>
     <p>
-      La aplicación puede solicitar ubicación aproximada o precisa para
-      mostrar la posición del usuario en el mapa, encontrar paradas cercanas,
-      recomendar puntos de abordaje y seguir una ruta mientras la función está
-      activa.
+      YuuBus trata sólo los datos que cada función necesita. La tabla separa lo
+      que se queda en tu teléfono de lo que sale de él.
+    </p>
+    <div class="tabla">
+      <table>
+        <thead>
+          <tr><th>Función</th><th>Datos</th><th>¿Sale de tu teléfono?</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Mapa, Cerca de mí y planificador</td>
+            <td>Ubicación precisa o aproximada del teléfono</td>
+            <td>No se envía a YuuBus. Los proveedores del mapa reciben la zona
+              del mapa que estás viendo (ver sección 5).</td>
+          </tr>
+          <tr>
+            <td>Seguir mi viaje</td>
+            <td>Ubicación del teléfono mientras sigues un viaje que tú
+              iniciaste, también con la pantalla bloqueada o con la app en
+              segundo plano</td>
+            <td>No. El avance, los avisos de bajada y la isla dinámica se
+              calculan en el teléfono. Se apaga al terminar el viaje.</td>
+          </tr>
+          <tr>
+            <td>Caminatas por calles</td>
+            <td>Inicio y fin de cada tramo a pie, redondeados a unos 11 metros</td>
+            <td>Sí, al proveedor de rutas a pie (Mapbox y, de respaldo,
+              FOSSGIS/OpenStreetMap) para trazar el camino. No se guarda la
+              respuesta.</td>
+          </tr>
+          <tr>
+            <td>Tráfico en las rutas</td>
+            <td>Identificador aleatorio de instalación (no ligado a tu cuenta) y
+              la zona del corredor que estás viendo</td>
+            <td>Sí, al servidor de tráfico de MonteCode. Nunca tu ubicación.</td>
+          </tr>
+          <tr>
+            <td>Búsquedas sin resultado</td>
+            <td>Cuando buscas un destino que no encontramos: el texto buscado
+              sin números, la zona aproximada de origen y destino (cuadros de
+              unos 500 metros), el tipo de teléfono y la versión de la app</td>
+            <td>Sí, de forma anónima: sin cuenta, sin identificador del
+              teléfono y sin tu ubicación exacta. Sirve para saber qué lugares
+              faltan en el buscador.</td>
+          </tr>
+          <tr>
+            <td>Compartir parada, ruta o viaje</td>
+            <td>La liga lleva la parada, la ruta o los tramos del viaje, el
+              nombre del destino y la duración</td>
+            <td>Sólo si tú la compartes. No lleva tu ubicación ni tu cuenta.
+              Quien la abre consulta la página pública ir.yuubus.com.</td>
+          </tr>
+          <tr>
+            <td>Cuenta (opcional)</td>
+            <td>Correo, contraseña (guardada cifrada por el proveedor de
+              autenticación), nombre visible opcional, idioma y rutas favoritas</td>
+            <td>Sí, para iniciar sesión y sincronizar tus favoritas.</td>
+          </tr>
+          <tr>
+            <td>Aportes (opcional)</td>
+            <td>Lo que escribes, la ruta y parada, la tarifa, la ubicación y la
+              foto si las agregas, y un identificador aleatorio de la
+              instalación</td>
+            <td>Sí, para revisar y corregir rutas y paradas.</td>
+          </tr>
+          <tr>
+            <td>Compartir este camión (Comunidad, opcional)</td>
+            <td>Tu ubicación precisa cada 15 segundos mientras compartes, con su
+              precisión y hora, la ruta elegida y tu cuenta</td>
+            <td>Sí, sólo después de que aceptas el consentimiento de Comunidad
+              y mientras compartes.</td>
+          </tr>
+          <tr>
+            <td>Reportes de detención (Comunidad)</td>
+            <td>Por qué está parado el camión (tráfico, bloqueo o desvío, o
+              parada normal), la ruta, la parada aproximada de tu sesión y tu
+              cuenta</td>
+            <td>Sí. Se publican sin tu identidad; con varios reportes de
+              bloqueo cercanos se muestra un aviso «sin confirmar» a otras
+              personas.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>
+      No tratamos datos personales sensibles. No pedimos tu nombre legal,
+      teléfono ni datos de pago. No usamos identificadores publicitarios.
+    </p>
+
+    <h2>3. Finalidades</h2>
+    <p><strong>Necesarias para el servicio:</strong></p>
+    <ul>
+      <li>Mostrar rutas, paradas, mapas, tráfico y avisos.</li>
+      <li>Planificar y seguir viajes, y avisarte cuándo bajar.</li>
+      <li>Administrar tu cuenta y sincronizar tus favoritas.</li>
+      <li>Revisar aportes y reportes, y producir señales y avisos comunitarios aproximados.</li>
+      <li>Mejorar el buscador con las búsquedas sin resultado, de forma anónima.</li>
+      <li>Seguridad y prevención de abuso.</li>
+    </ul>
+    <p>
+      <strong>Con tu consentimiento expreso:</strong> compartir tu ubicación en
+      Comunidad. Te lo pedimos dentro de la app antes de la primera sesión y otra
+      vez cada vez que cambian las condiciones.
+    </p>
+    <p>
+      No usamos tus datos para publicidad, mercadotecnia ni perfilamiento, ni
+      para finalidades secundarias.
+    </p>
+
+    <h2>4. Qué ven otras personas</h2>
+    <p>
+      Cuando compartes un camión, nadie ve tu posición. Las demás personas ven,
+      como mucho, una parada aproximada de la ruta, con al menos un minuto de
+      retraso y sólo después de que el camión se alejó de donde empezaste. Los
+      reportes de detención se muestran con la ruta, el motivo y una parada
+      aproximada, sin tu nombre ni tu cuenta. No es anonimato absoluto: en
+      combinación con otros datos, una parada en una ruta podría asociarse con
+      una persona. La app no siempre detecta que bajaste del camión; detén la
+      función al bajar.
+    </p>
+
+    <h2>5. Proveedores (encargados) y transferencias</h2>
+    <p>
+      Para operar, YuuBus se apoya en proveedores que tratan datos por cuenta de
+      MonteCode, conforme a sus contratos y políticas. Varios están fuera de
+      México, por lo que tus datos pueden alojarse o procesarse en otros países,
+      principalmente Estados Unidos.
     </p>
     <ul>
-      <li>El permiso es opcional y se solicita mediante el sistema operativo.</li>
-      <li>La ubicación se utiliza mientras la aplicación está en uso.</li>
-      <li>La aplicación no solicita acceso a la ubicación en segundo plano.</li>
-      <li>
-        MonteCode no opera un servidor que reciba o almacene el historial de
-        ubicación del usuario.
-      </li>
-      <li>
-        Si se rechaza el permiso, siguen disponibles las funciones que no
-        requieren posicionamiento automático.
-      </li>
+      <li><strong>Supabase</strong> (Estados Unidos): cuenta, favoritas,
+        aportes, Comunidad, reportes y búsquedas sin resultado.</li>
+      <li><strong>Mapbox</strong> (Estados Unidos): mapas y caminatas. Su SDK
+        puede enviar datos de uso desidentificados; puedes desactivarlo desde
+        el botón de información del mapa.</li>
+      <li><strong>Cloudflare</strong>: servidor de tráfico de MonteCode y
+        páginas públicas de ir.yuubus.com.</li>
+      <li><strong>TomTom</strong>: datos de tráfico. Recibe sólo zonas del mapa
+        desde el servidor de MonteCode, nunca datos tuyos.</li>
+      <li><strong>FOSSGIS / OpenStreetMap</strong>: respaldo de rutas a pie.</li>
+      <li><strong>OpenFreeMap</strong>: mapa de respaldo.</li>
+      <li><strong>GitHub</strong>: catálogo público de rutas, lugares, avisos y eventos.</li>
+      <li><strong>Google y Apple</strong>: distribución de la app en sus tiendas.</li>
     </ul>
-
-    <h2>3. Información almacenada localmente</h2>
     <p>
-      La aplicación guarda en el dispositivo preferencias como idioma,
-      accesibilidad, tutoriales vistos, rutas o paradas favoritas y cachés
-      necesarios para consultar rutas y eventos con mayor rapidez o sin
-      conexión. Esta información no se usa para identificar personalmente al
-      usuario y permanece en el dispositivo hasta que se borren los datos de
-      la aplicación o se desinstale.
+      Estos proveedores reciben datos técnicos habituales de cualquier conexión
+      (dirección IP, fecha y hora, recurso solicitado). No vendemos ni
+      transferimos tus datos a terceros para sus propios fines. Sólo los
+      entregaríamos a una autoridad si la ley lo exige.
     </p>
 
-    <h2>4. Servicios de terceros y conexión a internet</h2>
-    <p>
-      Para mostrar mapas, imágenes y contenido actualizado, la aplicación
-      realiza solicitudes a servicios externos. Esos proveedores pueden
-      recibir datos técnicos habituales de una conexión, como dirección IP,
-      fecha y hora, agente de usuario y el recurso solicitado. En el caso de
-      los mapas, el recurso solicitado identifica la zona geográfica que se
-      está visualizando, la cual podría coincidir con la ubicación del usuario.
-    </p>
-    <p>Los servicios utilizados actualmente incluyen:</p>
+    <h2>6. Conservación</h2>
     <ul>
-      <li>
-        <a href="https://carto.com/privacy/" rel="noopener noreferrer">
-          CARTO
-        </a>, para mosaicos del mapa.
-      </li>
-      <li>
-        <a
-          href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement"
-          rel="noopener noreferrer">
-          GitHub
-        </a>, para archivos públicos de eventos y actualizaciones.
-      </li>
-      <li>
-        <a
-          href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy"
-          rel="noopener noreferrer">
-          Wikimedia
-        </a>, para algunas imágenes informativas.
-      </li>
-      <li>
-        <a href="https://ko-fi.com/home/privacy" rel="noopener noreferrer">
-          Ko-fi
-        </a>, únicamente cuando el usuario decide abrir voluntariamente el
-        enlace externo de apoyo.
-      </li>
+      <li><strong>Comunidad:</strong> la posición de tu sesión se borra al
+        detenerla o, como máximo, a las 2 horas.</li>
+      <li><strong>Reportes de detención:</strong> 30 días.</li>
+      <li><strong>Búsquedas sin resultado:</strong> 180 días.</li>
+      <li><strong>Cuenta y favoritas:</strong> hasta que eliminas la cuenta.</li>
+      <li><strong>Aportes:</strong> mientras sirvan para mantener el catálogo;
+        se eliminan los vinculados a tu cuenta cuando la eliminas.</li>
+      <li><strong>En tu teléfono:</strong> preferencias, favoritas y cachés
+        hasta que borras los datos de la app o la desinstalas.</li>
     </ul>
-    <p>
-      El tratamiento realizado directamente por esos servicios se rige por sus
-      respectivas políticas de privacidad.
-    </p>
 
-    <h2>5. Datos que no solicitamos</h2>
+    <h2>7. Tus derechos (ARCO) y cómo revocar tu consentimiento</h2>
+    <p>
+      Puedes acceder a tus datos, rectificarlos, cancelarlos u oponerte a su
+      tratamiento, así como revocar tu consentimiento o limitar su uso,
+      escribiendo a
+      <a href="mailto:montealbancode@gmail.com">montealbancode@gmail.com</a>
+      con: tu nombre, el correo de tu cuenta (si tienes), el derecho que quieres
+      ejercer y una descripción clara de lo que pides. Si hace falta confirmar tu
+      identidad, te pediremos verificar el acceso al correo de tu cuenta.
+      Responderemos en un máximo de 20 días hábiles.
+    </p>
     <ul>
-      <li>No se requiere crear una cuenta ni proporcionar contraseña.</li>
-      <li>No se solicitan nombre legal, correo, teléfono ni datos de pago.</li>
-      <li>No se integran anuncios ni identificadores publicitarios.</li>
-      <li>No se venden datos personales.</li>
-      <li>No se usan datos personales para publicidad o perfilado.</li>
+      <li>Para eliminar tu cuenta: en la app, <strong>Ajustes → Tu cuenta
+        YuuBus → Eliminar cuenta</strong>, o desde la
+        <a href="eliminar-cuenta.html">página de eliminación de cuenta</a>.</li>
+      <li>Para dejar de compartir en Comunidad: detén la sesión; el envío para
+        al instante.</li>
+      <li>Para que la app deje de usar tu ubicación: quita el permiso en los
+        ajustes del teléfono.</li>
     </ul>
 
-    <h2>6. Conservación y eliminación</h2>
+    <h2>8. Edad mínima</h2>
     <p>
-      MonteCode no mantiene una base de datos de cuentas o ubicaciones de los
-      usuarios. Las preferencias y cachés locales pueden eliminarse desde los
-      ajustes del dispositivo al borrar los datos de la aplicación, o al
-      desinstalarla.
+      Consultar el mapa y las rutas está abierto a todas las personas. Crear una
+      cuenta y usar Comunidad (compartir camión y reportes) es sólo para
+      mayores de 18 años. Si sabemos que una cuenta pertenece a una persona
+      menor de edad, la eliminaremos.
     </p>
 
-    <h2>7. Seguridad</h2>
+    <h2>9. Seguridad</h2>
     <p>
-      La aplicación limita los permisos a los necesarios para sus funciones y
-      utiliza conexiones HTTPS para solicitar contenido remoto. Ningún método
-      de transmisión o almacenamiento es infalible, pero se aplican medidas
-      razonables para reducir el acceso o uso no autorizado.
+      Usamos conexiones cifradas (HTTPS), permisos mínimos y reglas de acceso en
+      la base de datos para que cada persona sólo vea lo suyo. Ningún sistema
+      es infalible, pero aplicamos medidas razonables para evitar accesos o usos
+      no autorizados.
     </p>
 
-    <h2>8. Menores de edad</h2>
+    <h2>10. Cambios a este aviso</h2>
     <p>
-      Yuu Bus es una herramienta general de movilidad y turismo. No está
-      dirigida específicamente a menores de 13 años y no recopila
-      intencionalmente información personal de niñas o niños.
+      Cuando cambien las funciones, los proveedores o la ley, actualizaremos
+      este aviso y su fecha en esta página. Si el cambio afecta a Comunidad, te
+      volveremos a pedir el consentimiento dentro de la app.
     </p>
-
-    <h2>9. Cambios en esta política</h2>
     <p>
-      Esta política puede actualizarse cuando cambien las funciones, los
-      proveedores o los requisitos legales. La fecha de la versión vigente se
-      mostrará al inicio de esta página.
-    </p>
-
-    <h2>10. Contacto</h2>
-    <p>
-      Para preguntas sobre privacidad o el funcionamiento de la aplicación:
-      <a href="mailto:rubengioreyes@outlook.com">
-        rubengioreyes@outlook.com
-      </a>.
+      Consulta también los <a href="terminos.html">Términos de uso</a>.
     </p>
   </main>
 
   <footer>
-    © 2026 MonteCode. Yuu Bus es una aplicación comunitaria no oficial de
+    © 2026 MonteCode. YuuBus es una aplicación comunitaria no oficial de
     movilidad y turismo de Oaxaca.
   </footer>
 </body>
