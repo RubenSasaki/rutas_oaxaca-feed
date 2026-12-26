@@ -173,7 +173,7 @@ def metros(a_lat: float, a_lng: float, b_lat: float, b_lng: float) -> float:
 
 def id_de(prefijo: str, *partes: str) -> str:
     base = '_'.join(re.sub(r'[^A-Z0-9]+', '_', sin_acentos(p).upper()).strip('_') for p in partes if p)
-    base = re.sub(r'_+', '_', base)[:100]
+    base = re.sub(r'_+', '_', base)[:100].strip('_')
     return f'PL_{prefijo}_{base}'
 
 

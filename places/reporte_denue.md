@@ -3,7 +3,7 @@
 - Editoriales que se conservan: 66
 - Nuevos: 1289 institucion 665, mercado 37, pueblo 98, zonaUrbana 489
 - Paradas usadas para el cruce: 2653 (máximo 1500 m a pie)
-- Tamaño: 793,301 bytes
+- Tamaño: 793,300 bytes
 
 ## Descartes
 - colonia con pocos negocios: 392
