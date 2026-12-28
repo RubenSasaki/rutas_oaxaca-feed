@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-27-rt05-baja",
-  "generatedAt": "2026-12-28T04:07:53.107441Z",
+  "version": "2026-12-27-nombre-ra19",
+  "generatedAt": "2026-12-28T05:15:03.631421Z",
   "rutas": [
     {
       "id": "RC01",
@@ -292,8 +292,8 @@
     },
     {
       "id": "RA19",
-      "version": "20260913T193802Z-metadata-01-54",
-      "nombre": "RA19 NANDÁ",
+      "version": "2026-12-27-54",
+      "nombre": "NANDÁ",
       "color": "#40b9c3",
       "activa": true,
       "temporal": false
