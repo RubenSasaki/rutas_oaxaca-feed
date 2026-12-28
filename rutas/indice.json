@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-27-nombre-ra19",
-  "generatedAt": "2026-12-28T05:15:03.631421Z",
+  "version": "2026-12-27-nombre-rc14",
+  "generatedAt": "2026-12-28T05:54:07.534140Z",
   "rutas": [
     {
       "id": "RC01",
@@ -124,8 +124,8 @@
     },
     {
       "id": "RC14",
-      "version": "2026-07-08-111",
-      "nombre": "LABA’ YUROO",
+      "version": "2026-12-27-111",
+      "nombre": "LABA’",
       "color": "#F44C63",
       "activa": true,
       "temporal": false
