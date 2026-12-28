@@ -1,6 +1,6 @@
 {
-  "version": "2026-09-28-ra18",
-  "generatedAt": "2026-09-28T22:25:38.181319Z",
+  "version": "2026-12-27-rt05-baja",
+  "generatedAt": "2026-12-28T04:07:53.107441Z",
   "rutas": [
     {
       "id": "RC01",
@@ -39,7 +39,7 @@
       "version": "2026-07-08-124",
       "nombre": "Los Angeles",
       "color": "#3A86FF",
-      "activa": true,
+      "activa": false,
       "temporal": false
     },
     {
