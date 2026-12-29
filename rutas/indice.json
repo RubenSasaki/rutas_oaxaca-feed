@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-29-rc08",
-  "generatedAt": "2026-12-29T16:32:11.228994Z",
+  "version": "2026-12-29-rt01",
+  "generatedAt": "2026-12-29T16:32:14.028090Z",
   "rutas": [
     {
       "id": "RC01",
@@ -28,11 +28,12 @@
     },
     {
       "id": "RT01",
-      "version": "2026-06-15-72",
+      "version": "2026-12-29-rt01-70",
       "nombre": "KAYAAL",
-      "color": "#E63950",
+      "color": "#9D2449",
       "activa": true,
-      "temporal": false
+      "temporal": false,
+      "sha256": "6b73e715b7d73a15ce03721efd09b59a4de5874067c1fb458ac59502db92db76"
     },
     {
       "id": "RT05",
