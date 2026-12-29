@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-29-ra03",
-  "generatedAt": "2026-12-29T16:31:59.447927Z",
+  "version": "2026-12-29-ra08",
+  "generatedAt": "2026-12-29T16:32:02.454458Z",
   "rutas": [
     {
       "id": "RC01",
@@ -189,11 +189,12 @@
     },
     {
       "id": "RA08",
-      "version": "2026-07-08-72",
+      "version": "2026-12-29-ra08-112",
       "nombre": "KOO",
       "color": "#016069",
       "activa": true,
-      "temporal": false
+      "temporal": false,
+      "sha256": "6ed1e9f253e25a4ca78f7105ea465860e4cd43dd8bee1105b123385bf427fd38"
     },
     {
       "id": "RA10",
