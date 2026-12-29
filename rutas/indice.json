@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-29-rc05",
-  "generatedAt": "2026-12-29T16:32:05.421379Z",
+  "version": "2026-12-29-rc06",
+  "generatedAt": "2026-12-29T16:32:08.400175Z",
   "rutas": [
     {
       "id": "RC01",
@@ -61,11 +61,12 @@
     },
     {
       "id": "RC06",
-      "version": "2026-07-07-96",
+      "version": "2026-12-29-rc06-114",
       "nombre": "MONDOK",
       "color": "#5184C3",
       "activa": true,
-      "temporal": false
+      "temporal": false,
+      "sha256": "c2f6d0c23ec37c7895644e19fc620bc4f59ce554b3a292c378bdbdcee0e62a29"
     },
     {
       "id": "RC07",
