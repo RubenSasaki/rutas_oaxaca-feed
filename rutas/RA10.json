@@ -7,7 +7,7 @@
   "destino": "FRACCIONAMIENTO EL ROSARIO 5A. ETAPA",
   "destinoEN": "FRACCIONAMIENTO EL ROSARIO 5A. ETAPA",
   "color": "#51457D",
-  "tipo": "citibus",
+  "tipo": "binnibus",
   "esGratuita": false,
   "notaEspecial": "Ruta generada desde GeoJSON actualizado. Horario de servicio de lunes a viernes de 06:00 a 22:00; sábado y domingo sin horario cargado. Horarios referenciales sujetos a validación en campo.",
   "paradas": [
@@ -15,8 +15,8 @@
       "id": "RA10_IDA_01",
       "nombre": "ADO",
       "nombreEN": "ADO",
-      "lat": 17.070913,
-      "lng": -96.716447,
+      "lat": 17.0709215,
+      "lng": -96.7164396,
       "rutasQueParanAqui": [
         "RA10"
       ],
@@ -27,8 +27,8 @@
       "id": "RA10_IDA_02",
       "nombre": "IMSS",
       "nombreEN": "IMSS",
-      "lat": 17.072116,
-      "lng": -96.721477,
+      "lat": 17.0721335,
+      "lng": -96.7215768,
       "rutasQueParanAqui": [
         "RA10"
       ],
@@ -37,8 +37,8 @@
     },
     {
       "id": "RA10_IDA_03",
-      "nombre": "BARRIO XOCHIMILCO",
-      "nombreEN": "BARRIO XOCHIMILCO",
+      "nombre": "Barrio de Xochimilco",
+      "nombreEN": "Barrio de Xochimilco",
       "lat": 17.072618,
       "lng": -96.724284,
       "rutasQueParanAqui": [
@@ -49,8 +49,8 @@
     },
     {
       "id": "RA10_IDA_04",
-      "nombre": "JOAQUIN AMARO",
-      "nombreEN": "JOAQUIN AMARO",
+      "nombre": "Joaquín Amaro",
+      "nombreEN": "Joaquín Amaro",
       "lat": 17.072017,
       "lng": -96.725885,
       "rutasQueParanAqui": [
@@ -61,10 +61,10 @@
     },
     {
       "id": "RA10_IDA_05",
-      "nombre": "QUETZALCOATL",
-      "nombreEN": "QUETZALCOATL",
-      "lat": 17.068187,
-      "lng": -96.726523,
+      "nombre": "Quetzalcóatl",
+      "nombreEN": "Quetzalcóatl",
+      "lat": 17.0681844,
+      "lng": -96.7265457,
       "rutasQueParanAqui": [
         "RA10"
       ],
@@ -73,8 +73,8 @@
     },
     {
       "id": "RA10_IDA_06",
-      "nombre": "MANUEL BRAVO",
-      "nombreEN": "MANUEL BRAVO",
+      "nombre": "Manuel Bravo",
+      "nombreEN": "Manuel Bravo",
       "lat": 17.065384,
       "lng": -96.726944,
       "rutasQueParanAqui": [
@@ -85,10 +85,10 @@
     },
     {
       "id": "RA10_IDA_07",
-      "nombre": "INDEPENDENCIA",
-      "nombreEN": "INDEPENDENCIA",
-      "lat": 17.062656,
-      "lng": -96.727514,
+      "nombre": "Independencia",
+      "nombreEN": "Independencia",
+      "lat": 17.0626493,
+      "lng": -96.7275048,
       "rutasQueParanAqui": [
         "RA10"
       ],
@@ -97,8 +97,8 @@
     },
     {
       "id": "RA10_IDA_08",
-      "nombre": "CARRETERA A SAN AGUSTIN YATARENI",
-      "nombreEN": "CARRETERA A SAN AGUSTIN YATARENI",
+      "nombre": "Carretera a San Agustín Yatareni",
+      "nombreEN": "Carretera a San Agustín Yatareni",
       "lat": 17.068625,
       "lng": -96.690703,
       "rutasQueParanAqui": [
@@ -109,8 +109,8 @@
     },
     {
       "id": "RA10_IDA_09",
-      "nombre": "MACROPLAZA OAXACA",
-      "nombreEN": "MACROPLAZA OAXACA",
+      "nombre": "Macroplaza Oaxaca",
+      "nombreEN": "Macroplaza Oaxaca",
       "lat": 17.06891,
       "lng": -96.694573,
       "rutasQueParanAqui": [
@@ -121,8 +121,8 @@
     },
     {
       "id": "RA10_IDA_10",
-      "nombre": "28° ZONA MILITAR",
-      "nombreEN": "28° ZONA MILITAR",
+      "nombre": "28° Zona Militar",
+      "nombreEN": "28° Zona Militar",
       "lat": 17.069361,
       "lng": -96.699727,
       "rutasQueParanAqui": [
@@ -133,8 +133,8 @@
     },
     {
       "id": "RA10_IDA_11",
-      "nombre": "MERCADO ZONAL LAS FLORES",
-      "nombreEN": "MERCADO ZONAL LAS FLORES",
+      "nombre": "Mercado Zonal Las Flores",
+      "nombreEN": "Mercado Zonal Las Flores",
       "lat": 17.069779,
       "lng": -96.704589,
       "rutasQueParanAqui": [
@@ -145,10 +145,10 @@
     },
     {
       "id": "RA10_IDA_12",
-      "nombre": "EL COLUMPIO",
-      "nombreEN": "EL COLUMPIO",
-      "lat": 17.070026,
-      "lng": -96.707674,
+      "nombre": "El Columpio",
+      "nombreEN": "El Columpio",
+      "lat": 17.0700511,
+      "lng": -96.7076789,
       "rutasQueParanAqui": [
         "RA10"
       ],
@@ -157,8 +157,8 @@
     },
     {
       "id": "RA10_IDA_13",
-      "nombre": "MANUEL RUIZ",
-      "nombreEN": "MANUEL RUIZ",
+      "nombre": "Manuel Ruiz",
+      "nombreEN": "Manuel Ruiz",
       "lat": 17.070345,
       "lng": -96.711163,
       "rutasQueParanAqui": [
@@ -169,8 +169,8 @@
     },
     {
       "id": "RA10_IDA_14",
-      "nombre": "VALERIO TRUJANO",
-      "nombreEN": "VALERIO TRUJANO",
+      "nombre": "Valerio Trujano",
+      "nombreEN": "Valerio Trujano",
       "lat": 17.06073,
       "lng": -96.727943,
       "rutasQueParanAqui": [
@@ -181,8 +181,8 @@
     },
     {
       "id": "RA10_IDA_15",
-      "nombre": "DÍAZ ORDAZ",
-      "nombreEN": "DÍAZ ORDAZ",
+      "nombre": "Díaz Ordaz",
+      "nombreEN": "Díaz Ordaz",
       "lat": 17.059937,
       "lng": -96.728932,
       "rutasQueParanAqui": [
@@ -193,8 +193,8 @@
     },
     {
       "id": "RA10_IDA_16",
-      "nombre": "GUADALUPE VICTORIA",
-      "nombreEN": "GUADALUPE VICTORIA",
+      "nombre": "Guadalupe Victoria",
+      "nombreEN": "Guadalupe Victoria",
       "lat": 17.060575,
       "lng": -96.732022,
       "rutasQueParanAqui": [
@@ -205,8 +205,8 @@
     },
     {
       "id": "RA10_IDA_17",
-      "nombre": "BASE EL ROSARIO PUNTA VIZCAYA",
-      "nombreEN": "BASE EL ROSARIO PUNTA VIZCAYA",
+      "nombre": "Base El Rosario Punta Vizcaya",
+      "nombreEN": "Base El Rosario Punta Vizcaya",
       "lat": 17.036881,
       "lng": -96.690203,
       "rutasQueParanAqui": [
@@ -217,8 +217,8 @@
     },
     {
       "id": "RA10_IDA_18",
-      "nombre": "ARANTZAZÚ",
-      "nombreEN": "ARANTZAZÚ",
+      "nombre": "Arantzazú",
+      "nombreEN": "Arantzazú",
       "lat": 17.038273,
       "lng": -96.691386,
       "rutasQueParanAqui": [
@@ -229,8 +229,8 @@
     },
     {
       "id": "RA10_IDA_19",
-      "nombre": "EL PONTÓN",
-      "nombreEN": "EL PONTÓN",
+      "nombre": "El Pontón",
+      "nombreEN": "El Pontón",
       "lat": 17.039319,
       "lng": -96.69193,
       "rutasQueParanAqui": [
@@ -241,8 +241,8 @@
     },
     {
       "id": "RA10_REG_01",
-      "nombre": "MORELOS",
-      "nombreEN": "MORELOS",
+      "nombre": "Morelos",
+      "nombreEN": "Morelos",
       "lat": 17.063473,
       "lng": -96.728223,
       "rutasQueParanAqui": [
@@ -253,10 +253,10 @@
     },
     {
       "id": "RA10_REG_02",
-      "nombre": "ASILO LOS TAMAYO",
-      "nombreEN": "ASILO LOS TAMAYO",
-      "lat": 17.066604,
-      "lng": -96.727632,
+      "nombre": "Asilo los Tamayo",
+      "nombreEN": "Asilo los Tamayo",
+      "lat": 17.0666038,
+      "lng": -96.7276187,
       "rutasQueParanAqui": [
         "RA10"
       ],
@@ -265,8 +265,8 @@
     },
     {
       "id": "RA10_REG_03",
-      "nombre": "ESCALERAS AL FORTIN",
-      "nombreEN": "ESCALERAS AL FORTIN",
+      "nombre": "Escaleras al Fortín",
+      "nombreEN": "Escaleras al Fortín",
       "lat": 17.067952,
       "lng": -96.727447,
       "rutasQueParanAqui": [
@@ -277,8 +277,8 @@
     },
     {
       "id": "RA10_REG_04",
-      "nombre": "FAUSTINO G. OLIVERA",
-      "nombreEN": "FAUSTINO G. OLIVERA",
+      "nombre": "Faustino G. Olivera",
+      "nombreEN": "Faustino G. Olivera",
       "lat": 17.070168,
       "lng": -96.727552,
       "rutasQueParanAqui": [
@@ -289,8 +289,8 @@
     },
     {
       "id": "RA10_REG_05",
-      "nombre": "NIÑOS HÉROES DE CHAPULTEPEC",
-      "nombreEN": "NIÑOS HÉROES DE CHAPULTEPEC",
+      "nombre": "Niños Héroes de Chapultepec",
+      "nombreEN": "Niños Héroes de Chapultepec",
       "lat": 17.072479,
       "lng": -96.727059,
       "rutasQueParanAqui": [
@@ -301,10 +301,10 @@
     },
     {
       "id": "RA10_REG_06",
-      "nombre": "PORFIRIO DIAZ",
-      "nombreEN": "PORFIRIO DIAZ",
-      "lat": 17.072465,
-      "lng": -96.724645,
+      "nombre": "Porfirio Díaz",
+      "nombreEN": "Porfirio Díaz",
+      "lat": 17.0724612,
+      "lng": -96.7246356,
       "rutasQueParanAqui": [
         "RA10"
       ],
@@ -337,8 +337,8 @@
     },
     {
       "id": "RA10_REG_09",
-      "nombre": "MANUEL RUIZ",
-      "nombreEN": "MANUEL RUIZ",
+      "nombre": "Manuel Ruiz",
+      "nombreEN": "Manuel Ruiz",
       "lat": 17.070135,
       "lng": -96.711683,
       "rutasQueParanAqui": [
@@ -349,8 +349,8 @@
     },
     {
       "id": "RA10_REG_10",
-      "nombre": "PERÚ",
-      "nombreEN": "PERÚ",
+      "nombre": "Perú",
+      "nombreEN": "Perú",
       "lat": 17.069759,
       "lng": -96.707911,
       "rutasQueParanAqui": [
@@ -361,8 +361,8 @@
     },
     {
       "id": "RA10_REG_11",
-      "nombre": "CD. DE LAS CANTERAS",
-      "nombreEN": "CD. DE LAS CANTERAS",
+      "nombre": "Cd. de las Canteras",
+      "nombreEN": "Cd. de las Canteras",
       "lat": 17.069534,
       "lng": -96.705167,
       "rutasQueParanAqui": [
@@ -373,10 +373,10 @@
     },
     {
       "id": "RA10_REG_12",
-      "nombre": "16 DE SEPTIEMBRE",
-      "nombreEN": "16 DE SEPTIEMBRE",
-      "lat": 17.06935,
-      "lng": -96.702344,
+      "nombre": "16 de Septiembre",
+      "nombreEN": "16 de Septiembre",
+      "lat": 17.0693406,
+      "lng": -96.7023454,
       "rutasQueParanAqui": [
         "RA10"
       ],
@@ -385,8 +385,8 @@
     },
     {
       "id": "RA10_REG_13",
-      "nombre": "28° ZONA MILITAR",
-      "nombreEN": "28° ZONA MILITAR",
+      "nombre": "28° Zona Militar",
+      "nombreEN": "28° Zona Militar",
       "lat": 17.069121,
       "lng": -96.700162,
       "rutasQueParanAqui": [
@@ -397,8 +397,8 @@
     },
     {
       "id": "RA10_REG_14",
-      "nombre": "MACROPLAZA",
-      "nombreEN": "MACROPLAZA",
+      "nombre": "Macroplaza Oaxaca",
+      "nombreEN": "Macroplaza Oaxaca",
       "lat": 17.068655,
       "lng": -96.694638,
       "rutasQueParanAqui": [
@@ -409,8 +409,8 @@
     },
     {
       "id": "RA10_REG_15",
-      "nombre": "SIRACUZA",
-      "nombreEN": "SIRACUZA",
+      "nombre": "Siracuza",
+      "nombreEN": "Siracuza",
       "lat": 17.06834,
       "lng": -96.690922,
       "rutasQueParanAqui": [
@@ -421,8 +421,8 @@
     },
     {
       "id": "RA10_REG_16",
-      "nombre": "PARQUE JUÁREZ",
-      "nombreEN": "PARQUE JUÁREZ",
+      "nombre": "Parque Juárez",
+      "nombreEN": "Parque Juárez",
       "lat": 17.066382,
       "lng": -96.693449,
       "rutasQueParanAqui": [
@@ -433,8 +433,8 @@
     },
     {
       "id": "RA10_REG_17",
-      "nombre": "AV. JUÁREZ",
-      "nombreEN": "AV. JUÁREZ",
+      "nombre": "Av. Juárez",
+      "nombreEN": "Av. Juárez",
       "lat": 17.064774,
       "lng": -96.693798,
       "rutasQueParanAqui": [
@@ -445,8 +445,8 @@
     },
     {
       "id": "RA10_REG_18",
-      "nombre": "SAN DIEGO DE LOS HORNOS",
-      "nombreEN": "SAN DIEGO DE LOS HORNOS",
+      "nombre": "San Diego de los Hornos",
+      "nombreEN": "San Diego de los Hornos",
       "lat": 17.064495,
       "lng": -96.690604,
       "rutasQueParanAqui": [
@@ -457,8 +457,8 @@
     },
     {
       "id": "RA10_REG_19",
-      "nombre": "BASE LA CUEVITA",
-      "nombreEN": "BASE LA CUEVITA",
+      "nombre": "Base La Cuevita",
+      "nombreEN": "Base La Cuevita",
       "lat": 17.049137,
       "lng": -96.736056,
       "rutasQueParanAqui": [
@@ -469,8 +469,8 @@
     },
     {
       "id": "RA10_REG_20",
-      "nombre": "JOSEFA ORTIZ DE DOMÍNGUEZ",
-      "nombreEN": "JOSEFA ORTIZ DE DOMÍNGUEZ",
+      "nombre": "Josefa Ortiz de Domínguez",
+      "nombreEN": "Josefa Ortiz de Domínguez",
       "lat": 17.049158,
       "lng": -96.738604,
       "rutasQueParanAqui": [
@@ -7216,170 +7216,5 @@
       ]
     ]
   },
-  "horarios": [
-    {
-      "paradaId": "RA10_IDA_01",
-      "horariosLV": [
-        "06:00",
-        "06:30",
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00",
-        "15:30",
-        "16:00",
-        "16:30",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00",
-        "20:30",
-        "21:00",
-        "21:30",
-        "22:00"
-      ],
-      "horariosSab": [],
-      "horariosDom": [],
-      "servicioGratuito": false
-    },
-    {
-      "paradaId": "RA10_IDA_19",
-      "horariosLV": [
-        "06:00",
-        "06:30",
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00",
-        "15:30",
-        "16:00",
-        "16:30",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00",
-        "20:30",
-        "21:00",
-        "21:30",
-        "22:00"
-      ],
-      "horariosSab": [],
-      "horariosDom": [],
-      "servicioGratuito": false
-    },
-    {
-      "paradaId": "RA10_REG_01",
-      "horariosLV": [
-        "06:00",
-        "06:30",
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00",
-        "15:30",
-        "16:00",
-        "16:30",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00",
-        "20:30",
-        "21:00",
-        "21:30",
-        "22:00"
-      ],
-      "horariosSab": [],
-      "horariosDom": [],
-      "servicioGratuito": false
-    },
-    {
-      "paradaId": "RA10_REG_20",
-      "horariosLV": [
-        "06:00",
-        "06:30",
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00",
-        "15:30",
-        "16:00",
-        "16:30",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00",
-        "20:30",
-        "21:00",
-        "21:30",
-        "22:00"
-      ],
-      "horariosSab": [],
-      "horariosDom": [],
-      "servicioGratuito": false
-    }
-  ]
+  "horarios": []
 }

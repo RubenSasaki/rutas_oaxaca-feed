@@ -1,30 +1,33 @@
 {
-  "version": "2026-12-29-rt01",
-  "generatedAt": "2026-12-29T16:32:14.028090Z",
+  "version": "2026-12-29-catalogo-paradas",
+  "generatedAt": "2026-12-29T16:32:17.003947Z",
   "rutas": [
     {
       "id": "RC01",
-      "version": "2026-07-07-114",
+      "version": "2026-12-29-catalogo-114",
       "nombre": "DUGUE",
       "color": "#D946B0",
       "activa": true,
-      "temporal": false
+      "temporal": false,
+      "sha256": "84bdd76bda04e277b69c7e588c569e93eba053930c29e5bf9d62609f2fe0b2ee"
     },
     {
       "id": "RC02",
-      "version": "2026-07-07-115",
+      "version": "2026-12-29-catalogo-115",
       "nombre": "FANE KANTSINI",
       "color": "#EC6B83",
       "activa": true,
-      "temporal": false
+      "temporal": false,
+      "sha256": "87b1706fed2e6be750578b81686157ee42d4ee8855c193cc63412e5400a8f79b"
     },
     {
       "id": "RC03",
-      "version": "2026-07-07-68",
+      "version": "2026-12-29-catalogo-68",
       "nombre": "NISA",
       "color": "#BB4639",
       "activa": true,
-      "temporal": false
+      "temporal": false,
+      "sha256": "41152759b4902e970c050d9d58eaeafc186ccc981f3ae629c387344623090560"
     },
     {
       "id": "RT01",
@@ -45,11 +48,12 @@
     },
     {
       "id": "RC04",
-      "version": "2026-07-07-103",
+      "version": "2026-12-29-catalogo-103",
       "nombre": "ATLANTEKOMATL",
       "color": "#7AA2C1",
       "activa": true,
-      "temporal": false
+      "temporal": false,
+      "sha256": "c0ebd7818a90f6cbde966446188cb8be825fe3eb762c6e9859e70b6220abbb1d"
     },
     {
       "id": "RC05",
@@ -71,11 +75,12 @@
     },
     {
       "id": "RC07",
-      "version": "2026-07-07-31",
+      "version": "2026-12-29-catalogo-31",
       "nombre": "VITÚ VIÍ",
       "color": "#1873A5",
       "activa": true,
-      "temporal": false
+      "temporal": false,
+      "sha256": "03a0e177b278ee281898b1e44a20636397457576a6099d907066ab918014fa2d"
     },
     {
       "id": "RC08",
@@ -88,67 +93,75 @@
     },
     {
       "id": "RC09",
-      "version": "2026-07-08-99",
+      "version": "2026-12-29-catalogo-99",
       "nombre": "KÍTSIAN JAN",
       "color": "#06AFA5",
       "activa": true,
-      "temporal": false
+      "temporal": false,
+      "sha256": "03bfa21848de26383aeec50a80de4284e115cb9c6bc90dd8c54bb393209d775d"
     },
     {
       "id": "RC10",
-      "version": "2026-07-08-113",
+      "version": "2026-12-29-catalogo-113",
       "nombre": "KAIMO",
       "color": "#17738D",
       "activa": true,
-      "temporal": false
+      "temporal": false,
+      "sha256": "22dfbbfa1e01e2330fba10bfc90b65daf80f986584099f5254a53a5a4469e9b1"
     },
     {
       "id": "RC11",
-      "version": "2026-07-08-85",
+      "version": "2026-12-29-catalogo-85",
       "nombre": "MÁ",
       "color": "#006634",
       "activa": true,
-      "temporal": false
+      "temporal": false,
+      "sha256": "9dec84a1e105cfa7def721efee234d291f8e34433e580e9de922ef09dc23ac5b"
     },
     {
       "id": "RC12",
-      "version": "2026-07-08-64",
+      "version": "2026-12-29-catalogo-64",
       "nombre": "ÑUNDA",
       "color": "#F3632D",
       "activa": true,
-      "temporal": false
+      "temporal": false,
+      "sha256": "5cb5ae2245a490ea7f77988690a7602aa14c9b5bd9fb0fb04cde6833eb901795"
     },
     {
       "id": "RC13",
-      "version": "2026-07-08-96",
+      "version": "2026-12-29-catalogo-96",
       "nombre": "YUKU TAY",
       "color": "#682B69",
       "activa": true,
-      "temporal": false
+      "temporal": false,
+      "sha256": "1da20232bec3e90124c6c6a6b11478ebf36c8055f9243c070aac4963eab2d4b0"
     },
     {
       "id": "RC14",
-      "version": "2026-12-27-111",
+      "version": "2026-12-29-catalogo-111",
       "nombre": "LABA’",
       "color": "#F44C63",
       "activa": true,
-      "temporal": false
+      "temporal": false,
+      "sha256": "2f0ec2c2369d114bc138a0b2cce5c3c3c98a003e2dc86ed9c94f20bf4f89a782"
     },
     {
       "id": "RC15",
-      "version": "2026-07-08-138",
+      "version": "2026-12-29-catalogo-138",
       "nombre": "YU NGTA’",
       "color": "#8E418D",
       "activa": true,
-      "temporal": false
+      "temporal": false,
+      "sha256": "12d26dae1cffe2d5e9e9f9efe11324af0753db034825e1d5a28e089983e1eb2e"
     },
     {
       "id": "RA02",
-      "version": "2026-07-07-108",
+      "version": "2026-12-29-catalogo-108",
       "nombre": "MO’",
       "color": "#0C495B",
       "activa": true,
-      "temporal": false
+      "temporal": false,
+      "sha256": "ad98f85d3801db5ec8929e0d975681e7522fb356864eca016330e62af8cb0073"
     },
     {
       "id": "RA03",
@@ -161,27 +174,30 @@
     },
     {
       "id": "RA04",
-      "version": "2026-07-08-71",
+      "version": "2026-12-29-catalogo-71",
       "nombre": "NAA",
       "color": "#AA2584",
       "activa": true,
-      "temporal": false
+      "temporal": false,
+      "sha256": "0ce8ed07c38fb50cee1b92f1c8866d5076baa98fd8043d5699ed8819a93206b0"
     },
     {
       "id": "RA05",
-      "version": "2026-07-08-106",
+      "version": "2026-12-29-catalogo-106",
       "nombre": "GUIE’",
       "color": "#EB691C",
       "activa": true,
-      "temporal": false
+      "temporal": false,
+      "sha256": "03e995b79f079f00b7507117eed1000e299b5e008987f6fd6af3311e16e7beb8"
     },
     {
       "id": "RA06",
-      "version": "2026-07-08-82",
+      "version": "2026-12-29-catalogo-82",
       "nombre": "WAGUL",
       "color": "#87509A",
       "activa": true,
-      "temporal": false
+      "temporal": false,
+      "sha256": "1e58609b23f4c6c8252b189eb1391a6ed2cbe69e01e4bf932c2cef2334659bd6"
     },
     {
       "id": "RA07",
@@ -202,35 +218,39 @@
     },
     {
       "id": "RA10",
-      "version": "2026-07-16-39",
+      "version": "2026-12-29-catalogo-39",
       "nombre": "TZA’ TØK",
       "color": "#51457D",
       "activa": true,
-      "temporal": false
+      "temporal": false,
+      "sha256": "2928d00ff97181395f8316f9ff191721eb4c65f1c95a44c65b75238e793d61d9"
     },
     {
       "id": "RA11",
-      "version": "2026-07-16-63",
+      "version": "2026-12-29-catalogo-63",
       "nombre": "TÜCHI",
       "color": "#BC7112",
       "activa": true,
-      "temporal": false
+      "temporal": false,
+      "sha256": "a4e73a16fed1d7654e83180df9c0c295b671a3450de4d2eaeec57840a71d4c11"
     },
     {
       "id": "RA12",
-      "version": "2026-07-16-104",
+      "version": "2026-12-29-catalogo-104",
       "nombre": "NAJMÉ",
       "color": "#009641",
       "activa": true,
-      "temporal": false
+      "temporal": false,
+      "sha256": "8cf8ad459d334cd9c904bc23985da1951adfa1de3747b5d4be88eebfe19575e5"
     },
     {
       "id": "RA13",
-      "version": "2026-07-16-59",
+      "version": "2026-12-29-catalogo-59",
       "nombre": "WAXIN",
       "color": "#00833E",
       "activa": true,
-      "temporal": false
+      "temporal": false,
+      "sha256": "1cda56ea4b20182a250bd22ba9350d96fd9384ff01cad0d1591b201529ab1f2e"
     },
     {
       "id": "GE11",
@@ -290,27 +310,30 @@
     },
     {
       "id": "RT02",
-      "version": "2026-08-22-62",
+      "version": "2026-12-29-catalogo-62",
       "nombre": "YII GAP",
       "color": "#B48347",
       "activa": true,
-      "temporal": false
+      "temporal": false,
+      "sha256": "fd78a61bdd236edbd9a9784a7d1e46b289f971c5f35de128d528b3a3a7257527"
     },
     {
       "id": "RA19",
-      "version": "2026-12-27-54",
+      "version": "2026-12-29-catalogo-54",
       "nombre": "NANDÁ",
       "color": "#40b9c3",
       "activa": true,
-      "temporal": false
+      "temporal": false,
+      "sha256": "b775994b44c09d92e2367c23476a321081c8e661618a47eb904c0839d9f4bb71"
     },
     {
       "id": "RA18",
-      "version": "20260928-human-approved-83",
+      "version": "2026-12-29-catalogo-83",
       "nombre": "RA18 Nave’e",
       "color": "#59b038",
       "activa": true,
-      "temporal": false
+      "temporal": false,
+      "sha256": "b185b02a78f1c81fe4a1c2cf9a89c08313b003d79e541ab615368a2c1c8f63a6"
     },
     {
       "id": "RA01",

@@ -7,14 +7,14 @@
   "destino": "PRIMERA ETAPA",
   "destinoEN": "PRIMERA ETAPA",
   "color": "#87509A",
-  "tipo": "citibus",
+  "tipo": "binnibus",
   "esGratuita": false,
   "notaEspecial": "Ruta generada desde GeoJSON actualizado. Horario de servicio de lunes a viernes de 06:00 a 22:00; sábado y domingo sin horario cargado. Horarios referenciales sujetos a validación en campo.",
   "paradas": [
     {
       "id": "RA06_IDA_01",
-      "nombre": "YUBEZ MARÍA SABINA",
-      "nombreEN": "YUBEZ MARÍA SABINA",
+      "nombre": "Yubez María Sabina",
+      "nombreEN": "Yubez María Sabina",
       "lat": 17.057005,
       "lng": -96.730952,
       "rutasQueParanAqui": [
@@ -25,8 +25,8 @@
     },
     {
       "id": "RA06_IDA_02",
-      "nombre": "PERIFÉRICO",
-      "nombreEN": "PERIFÉRICO",
+      "nombre": "Periférico",
+      "nombreEN": "Periférico",
       "lat": 17.051422,
       "lng": -96.729176,
       "rutasQueParanAqui": [
@@ -37,10 +37,10 @@
     },
     {
       "id": "RA06_IDA_03",
-      "nombre": "CFE PERIFÉRICO",
-      "nombreEN": "CFE PERIFÉRICO",
-      "lat": 17.050993,
-      "lng": -96.72508,
+      "nombre": "CFE Periférico",
+      "nombreEN": "CFE Periférico",
+      "lat": 17.0509732,
+      "lng": -96.7251125,
       "rutasQueParanAqui": [
         "RA06"
       ],
@@ -49,8 +49,8 @@
     },
     {
       "id": "RA06_IDA_04",
-      "nombre": "XICOTÉNCATL",
-      "nombreEN": "XICOTÉNCATL",
+      "nombre": "Xicoténcatl",
+      "nombreEN": "Xicoténcatl",
       "lat": 17.05156,
       "lng": -96.722757,
       "rutasQueParanAqui": [
@@ -61,8 +61,8 @@
     },
     {
       "id": "RA06_IDA_05",
-      "nombre": "EDUARDO MATA",
-      "nombreEN": "EDUARDO MATA",
+      "nombre": "Eduardo Mata",
+      "nombreEN": "Eduardo Mata",
       "lat": 17.052248,
       "lng": -96.720017,
       "rutasQueParanAqui": [
@@ -73,10 +73,10 @@
     },
     {
       "id": "RA06_IDA_06",
-      "nombre": "CHEDRAUI PERIFÉRICO",
-      "nombreEN": "CHEDRAUI PERIFÉRICO",
-      "lat": 17.052998,
-      "lng": -96.717001,
+      "nombre": "Chedraui Periférico",
+      "nombreEN": "Chedraui Periférico",
+      "lat": 17.0530087,
+      "lng": -96.7170033,
       "rutasQueParanAqui": [
         "RA06"
       ],
@@ -85,8 +85,8 @@
     },
     {
       "id": "RA06_IDA_07",
-      "nombre": "LUIS G. URBINA",
-      "nombreEN": "LUIS G. URBINA",
+      "nombre": "Luis G. Urbina",
+      "nombreEN": "Luis G. Urbina",
       "lat": 17.055592,
       "lng": -96.712857,
       "rutasQueParanAqui": [
@@ -97,8 +97,8 @@
     },
     {
       "id": "RA06_IDA_08",
-      "nombre": "MIGUEL HIDALGO",
-      "nombreEN": "MIGUEL HIDALGO",
+      "nombre": "Miguel Hidalgo",
+      "nombreEN": "Miguel Hidalgo",
       "lat": 17.058275,
       "lng": -96.712656,
       "rutasQueParanAqui": [
@@ -109,8 +109,8 @@
     },
     {
       "id": "RA06_IDA_09",
-      "nombre": "PROL. CALZADA DE LA REPÚBLICA",
-      "nombreEN": "PROL. CALZADA DE LA REPÚBLICA",
+      "nombre": "Prol. Calzada de la República",
+      "nombreEN": "Prol. Calzada de la República",
       "lat": 17.059735,
       "lng": -96.713087,
       "rutasQueParanAqui": [
@@ -121,8 +121,8 @@
     },
     {
       "id": "RA06_IDA_10",
-      "nombre": "PANTEÓN GENERAL",
-      "nombreEN": "PANTEÓN GENERAL",
+      "nombre": "Panteón General",
+      "nombreEN": "Panteón General",
       "lat": 17.062814,
       "lng": -96.713983,
       "rutasQueParanAqui": [
@@ -133,10 +133,10 @@
     },
     {
       "id": "RA06_IDA_11",
-      "nombre": "ESC. SEC. TEC. N° 6",
-      "nombreEN": "ESC. SEC. TEC. N° 6",
-      "lat": 17.066459,
-      "lng": -96.714023,
+      "nombre": "Esc. Sec. Téc. N.° 6",
+      "nombreEN": "Esc. Sec. Téc. N.° 6",
+      "lat": 17.0664657,
+      "lng": -96.7140732,
       "rutasQueParanAqui": [
         "RA06"
       ],
@@ -145,8 +145,8 @@
     },
     {
       "id": "RA06_IDA_12",
-      "nombre": "PRIV. ALIANZA",
-      "nombreEN": "PRIV. ALIANZA",
+      "nombre": "Priv. Alianza",
+      "nombreEN": "Priv. Alianza",
       "lat": 17.067974,
       "lng": -96.713833,
       "rutasQueParanAqui": [
@@ -157,8 +157,8 @@
     },
     {
       "id": "RA06_IDA_13",
-      "nombre": "HEROICO COLEGIO MILITAR",
-      "nombreEN": "HEROICO COLEGIO MILITAR",
+      "nombre": "Heroico Colegio Militar",
+      "nombreEN": "Heroico Colegio Militar",
       "lat": 17.071131,
       "lng": -96.713411,
       "rutasQueParanAqui": [
@@ -169,8 +169,8 @@
     },
     {
       "id": "RA06_IDA_14",
-      "nombre": "ALMENDROS",
-      "nombreEN": "ALMENDROS",
+      "nombre": "Almendros",
+      "nombreEN": "Almendros",
       "lat": 17.072746,
       "lng": -96.713207,
       "rutasQueParanAqui": [
@@ -181,8 +181,8 @@
     },
     {
       "id": "RA06_IDA_15",
-      "nombre": "BELISARIO DOMINGUEZ",
-      "nombreEN": "BELISARIO DOMINGUEZ",
+      "nombre": "Belisario Domínguez",
+      "nombreEN": "Belisario Domínguez",
       "lat": 17.074853,
       "lng": -96.712956,
       "rutasQueParanAqui": [
@@ -193,8 +193,8 @@
     },
     {
       "id": "RA06_IDA_16",
-      "nombre": "SABINOS",
-      "nombreEN": "SABINOS",
+      "nombre": "Sabinos",
+      "nombreEN": "Sabinos",
       "lat": 17.076976,
       "lng": -96.712609,
       "rutasQueParanAqui": [
@@ -205,10 +205,10 @@
     },
     {
       "id": "RA06_IDA_17",
-      "nombre": "7 DE ENERO",
-      "nombreEN": "7 DE ENERO",
-      "lat": 17.08136,
-      "lng": -96.711983,
+      "nombre": "7 de Enero",
+      "nombreEN": "7 de Enero",
+      "lat": 17.0814005,
+      "lng": -96.7119853,
       "rutasQueParanAqui": [
         "RA06"
       ],
@@ -217,8 +217,8 @@
     },
     {
       "id": "RA06_IDA_18",
-      "nombre": "BASE SAN MARTÍN",
-      "nombreEN": "BASE SAN MARTÍN",
+      "nombre": "Base San Martín",
+      "nombreEN": "Base San Martín",
       "lat": 17.059655,
       "lng": -96.753721,
       "rutasQueParanAqui": [
@@ -229,8 +229,8 @@
     },
     {
       "id": "RA06_IDA_19",
-      "nombre": "GUILLERMO PRIETO",
-      "nombreEN": "GUILLERMO PRIETO",
+      "nombre": "Guillermo Prieto",
+      "nombreEN": "Guillermo Prieto",
       "lat": 17.061801,
       "lng": -96.753154,
       "rutasQueParanAqui": [
@@ -241,8 +241,8 @@
     },
     {
       "id": "RA06_IDA_20",
-      "nombre": "MORELOS",
-      "nombreEN": "MORELOS",
+      "nombre": "Morelos",
+      "nombreEN": "Morelos",
       "lat": 17.063217,
       "lng": -96.751699,
       "rutasQueParanAqui": [
@@ -253,10 +253,10 @@
     },
     {
       "id": "RA06_IDA_21",
-      "nombre": "ITANDEHUI",
-      "nombreEN": "ITANDEHUI",
-      "lat": 17.064237,
-      "lng": -96.750132,
+      "nombre": "Itandehui",
+      "nombreEN": "Itandehui",
+      "lat": 17.064402,
+      "lng": -96.750189,
       "rutasQueParanAqui": [
         "RA06"
       ],
@@ -265,8 +265,8 @@
     },
     {
       "id": "RA06_IDA_22",
-      "nombre": "MIXCÓATL",
-      "nombreEN": "MIXCÓATL",
+      "nombre": "Mixcóatl",
+      "nombreEN": "Mixcóatl",
       "lat": 17.062618,
       "lng": -96.74665,
       "rutasQueParanAqui": [
@@ -277,8 +277,8 @@
     },
     {
       "id": "RA06_IDA_23",
-      "nombre": "QUETZALCÓATL",
-      "nombreEN": "QUETZALCÓATL",
+      "nombre": "Quetzalcóatl",
+      "nombreEN": "Quetzalcóatl",
       "lat": 17.064116,
       "lng": -96.74783,
       "rutasQueParanAqui": [
@@ -289,8 +289,8 @@
     },
     {
       "id": "RA06_IDA_24",
-      "nombre": "MONTE ALBÁN",
-      "nombreEN": "MONTE ALBÁN",
+      "nombre": "Monte Albán",
+      "nombreEN": "Monte Albán",
       "lat": 17.060322,
       "lng": -96.744892,
       "rutasQueParanAqui": [
@@ -301,8 +301,8 @@
     },
     {
       "id": "RA06_IDA_25",
-      "nombre": "AV. MEXICAPAN",
-      "nombreEN": "AV. MEXICAPAN",
+      "nombre": "Av. Mexicapan",
+      "nombreEN": "Av. Mexicapan",
       "lat": 17.058641,
       "lng": -96.743107,
       "rutasQueParanAqui": [
@@ -313,8 +313,8 @@
     },
     {
       "id": "RA06_IDA_26",
-      "nombre": "SIERRA JUÁREZ",
-      "nombreEN": "SIERRA JUÁREZ",
+      "nombre": "Sierra Juárez",
+      "nombreEN": "Sierra Juárez",
       "lat": 17.061022,
       "lng": -96.740254,
       "rutasQueParanAqui": [
@@ -325,8 +325,8 @@
     },
     {
       "id": "RA06_IDA_27",
-      "nombre": "VALERIO TRUJANO",
-      "nombreEN": "VALERIO TRUJANO",
+      "nombre": "Valerio Trujano",
+      "nombreEN": "Valerio Trujano",
       "lat": 17.061339,
       "lng": -96.737135,
       "rutasQueParanAqui": [
@@ -337,8 +337,8 @@
     },
     {
       "id": "RA06_IDA_28",
-      "nombre": "DE MERCADERES",
-      "nombreEN": "DE MERCADERES",
+      "nombre": "De Mercaderes",
+      "nombreEN": "De Mercaderes",
       "lat": 17.05927,
       "lng": -96.735815,
       "rutasQueParanAqui": [
@@ -349,8 +349,8 @@
     },
     {
       "id": "RA06_IDA_29",
-      "nombre": "CENTRAL DE ABASTOS",
-      "nombreEN": "CENTRAL DE ABASTOS",
+      "nombre": "Central de Abastos",
+      "nombreEN": "Central de Abastos",
       "lat": 17.060504,
       "lng": -96.733935,
       "rutasQueParanAqui": [
@@ -361,8 +361,8 @@
     },
     {
       "id": "RA06_IDA_30",
-      "nombre": "NIQUEL",
-      "nombreEN": "NIQUEL",
+      "nombre": "Níquel",
+      "nombreEN": "Níquel",
       "lat": 17.081186,
       "lng": -96.710193,
       "rutasQueParanAqui": [
@@ -373,8 +373,8 @@
     },
     {
       "id": "RA06_IDA_31",
-      "nombre": "7 DE ENERO",
-      "nombreEN": "7 DE ENERO",
+      "nombre": "7 de Enero",
+      "nombreEN": "7 de Enero",
       "lat": 17.0807,
       "lng": -96.706426,
       "rutasQueParanAqui": [
@@ -385,8 +385,8 @@
     },
     {
       "id": "RA06_IDA_32",
-      "nombre": "ESCUADRÓN 201",
-      "nombreEN": "ESCUADRÓN 201",
+      "nombre": "Escuadrón 201",
+      "nombreEN": "Escuadrón 201",
       "lat": 17.07986,
       "lng": -96.706274,
       "rutasQueParanAqui": [
@@ -397,8 +397,8 @@
     },
     {
       "id": "RA06_IDA_33",
-      "nombre": "1° DE MAYO",
-      "nombreEN": "1° DE MAYO",
+      "nombre": "1° de Mayo",
+      "nombreEN": "1° de Mayo",
       "lat": 17.079431,
       "lng": -96.705069,
       "rutasQueParanAqui": [
@@ -409,8 +409,8 @@
     },
     {
       "id": "RA06_IDA_34",
-      "nombre": "ORQUIDEAS",
-      "nombreEN": "ORQUIDEAS",
+      "nombre": "Orquídeas",
+      "nombreEN": "Orquídeas",
       "lat": 17.079206,
       "lng": -96.703317,
       "rutasQueParanAqui": [
@@ -421,8 +421,8 @@
     },
     {
       "id": "RA06_IDA_35",
-      "nombre": "SAUCES",
-      "nombreEN": "SAUCES",
+      "nombre": "Sauces",
+      "nombreEN": "Sauces",
       "lat": 17.080326,
       "lng": -96.702924,
       "rutasQueParanAqui": [
@@ -433,8 +433,8 @@
     },
     {
       "id": "RA06_IDA_36",
-      "nombre": "RIO VERDE",
-      "nombreEN": "RIO VERDE",
+      "nombre": "Río Verde",
+      "nombreEN": "Río Verde",
       "lat": 17.081836,
       "lng": -96.702701,
       "rutasQueParanAqui": [
@@ -445,8 +445,8 @@
     },
     {
       "id": "RA06_IDA_37",
-      "nombre": "RÍO GRIJALVA",
-      "nombreEN": "RÍO GRIJALVA",
+      "nombre": "Río Grijalva",
+      "nombreEN": "Río Grijalva",
       "lat": 17.081876,
       "lng": -96.699992,
       "rutasQueParanAqui": [
@@ -457,8 +457,8 @@
     },
     {
       "id": "RA06_IDA_38",
-      "nombre": "CENTRAL ORIENTE PONIENTE",
-      "nombreEN": "CENTRAL ORIENTE PONIENTE",
+      "nombre": "Central Oriente Poniente",
+      "nombreEN": "Central Oriente Poniente",
       "lat": 17.083325,
       "lng": -96.699886,
       "rutasQueParanAqui": [
@@ -469,8 +469,8 @@
     },
     {
       "id": "RA06_IDA_39",
-      "nombre": "REGENERACIÓN",
-      "nombreEN": "REGENERACIÓN",
+      "nombre": "Regeneración",
+      "nombreEN": "Regeneración",
       "lat": 17.083494,
       "lng": -96.698493,
       "rutasQueParanAqui": [
@@ -481,8 +481,8 @@
     },
     {
       "id": "RA06_IDA_40",
-      "nombre": "CENTRAL NORTE SUR",
-      "nombreEN": "CENTRAL NORTE SUR",
+      "nombre": "Central Norte Sur",
+      "nombreEN": "Central Norte Sur",
       "lat": 17.08381,
       "lng": -96.696978,
       "rutasQueParanAqui": [
@@ -493,8 +493,8 @@
     },
     {
       "id": "RA06_IDA_41",
-      "nombre": "ORIENTE",
-      "nombreEN": "ORIENTE",
+      "nombre": "Oriente",
+      "nombreEN": "Oriente",
       "lat": 17.084349,
       "lng": -96.694362,
       "rutasQueParanAqui": [
@@ -505,8 +505,8 @@
     },
     {
       "id": "RA06_IDA_42",
-      "nombre": "BASE PRIMERA ETAPA",
-      "nombreEN": "BASE PRIMERA ETAPA",
+      "nombre": "Base Primera Etapa",
+      "nombreEN": "Base Primera Etapa",
       "lat": 17.086669,
       "lng": -96.69388,
       "rutasQueParanAqui": [
@@ -517,8 +517,8 @@
     },
     {
       "id": "RA06_REG_01",
-      "nombre": "EMILIANO ZAPATA",
-      "nombreEN": "EMILIANO ZAPATA",
+      "nombre": "Emiliano Zapata",
+      "nombreEN": "Emiliano Zapata",
       "lat": 17.053537,
       "lng": -96.715989,
       "rutasQueParanAqui": [
@@ -529,8 +529,8 @@
     },
     {
       "id": "RA06_REG_02",
-      "nombre": "GONZÁLEZ ORTEGA",
-      "nombreEN": "GONZÁLEZ ORTEGA",
+      "nombre": "González Ortega",
+      "nombreEN": "González Ortega",
       "lat": 17.05267,
       "lng": -96.719391,
       "rutasQueParanAqui": [
@@ -541,8 +541,8 @@
     },
     {
       "id": "RA06_REG_03",
-      "nombre": "XICOTÉNCATL",
-      "nombreEN": "XICOTÉNCATL",
+      "nombre": "Xicoténcatl",
+      "nombreEN": "Xicoténcatl",
       "lat": 17.051956,
       "lng": -96.722458,
       "rutasQueParanAqui": [
@@ -553,10 +553,10 @@
     },
     {
       "id": "RA06_REG_04",
-      "nombre": "CFE PERIFÉRICO",
-      "nombreEN": "CFE PERIFÉRICO",
-      "lat": 17.051305,
-      "lng": -96.725044,
+      "nombre": "CFE Periférico",
+      "nombreEN": "CFE Periférico",
+      "lat": 17.0512682,
+      "lng": -96.725034,
       "rutasQueParanAqui": [
         "RA06"
       ],
@@ -565,8 +565,8 @@
     },
     {
       "id": "RA06_REG_05",
-      "nombre": "MIGUEL CABRERA",
-      "nombreEN": "MIGUEL CABRERA",
+      "nombre": "Miguel Cabrera",
+      "nombreEN": "Miguel Cabrera",
       "lat": 17.050733,
       "lng": -96.727681,
       "rutasQueParanAqui": [
@@ -577,8 +577,8 @@
     },
     {
       "id": "RA06_REG_06",
-      "nombre": "YUBEZ LÁZARO CÁRDENAS",
-      "nombreEN": "YUBEZ LÁZARO CÁRDENAS",
+      "nombre": "Yubez Lázaro Cárdenas",
+      "nombreEN": "Yubez Lázaro Cárdenas",
       "lat": 17.055842,
       "lng": -96.730253,
       "rutasQueParanAqui": [
@@ -589,8 +589,8 @@
     },
     {
       "id": "RA06_REG_07",
-      "nombre": "YUBEZ FLORES MAGÓN",
-      "nombreEN": "YUBEZ FLORES MAGÓN",
+      "nombre": "Yubez Flores Magón",
+      "nombreEN": "Yubez Flores Magón",
       "lat": 17.060226,
       "lng": -96.733162,
       "rutasQueParanAqui": [
@@ -601,8 +601,8 @@
     },
     {
       "id": "RA06_REG_08",
-      "nombre": "HEROICA ESCUELA NAVAL MILITAR",
-      "nombreEN": "HEROICA ESCUELA NAVAL MILITAR",
+      "nombre": "Heroica Escuela Naval Militar",
+      "nombreEN": "Heroica Escuela Naval Militar",
       "lat": 17.078533,
       "lng": -96.712676,
       "rutasQueParanAqui": [
@@ -613,8 +613,8 @@
     },
     {
       "id": "RA06_REG_09",
-      "nombre": "BELISARIO DOMINGUEZ",
-      "nombreEN": "BELISARIO DOMINGUEZ",
+      "nombre": "Belisario Domínguez",
+      "nombreEN": "Belisario Domínguez",
       "lat": 17.075109,
       "lng": -96.713141,
       "rutasQueParanAqui": [
@@ -625,8 +625,8 @@
     },
     {
       "id": "RA06_REG_10",
-      "nombre": "ALMENDROS",
-      "nombreEN": "ALMENDROS",
+      "nombre": "Almendros",
+      "nombreEN": "Almendros",
       "lat": 17.073029,
       "lng": -96.713414,
       "rutasQueParanAqui": [
@@ -637,8 +637,8 @@
     },
     {
       "id": "RA06_REG_11",
-      "nombre": "HEROICO COLEGIO MILITAR",
-      "nombreEN": "HEROICO COLEGIO MILITAR",
+      "nombre": "Heroico Colegio Militar",
+      "nombreEN": "Heroico Colegio Militar",
       "lat": 17.070685,
       "lng": -96.713716,
       "rutasQueParanAqui": [
@@ -649,8 +649,8 @@
     },
     {
       "id": "RA06_REG_12",
-      "nombre": "PREPARATORIA 2",
-      "nombreEN": "PREPARATORIA 2",
+      "nombre": "Preparatoria 2",
+      "nombreEN": "Preparatoria 2",
       "lat": 17.068366,
       "lng": -96.714039,
       "rutasQueParanAqui": [
@@ -673,8 +673,8 @@
     },
     {
       "id": "RA06_REG_14",
-      "nombre": "PANTEÓN GENERAL",
-      "nombreEN": "PANTEÓN GENERAL",
+      "nombre": "Panteón General",
+      "nombreEN": "Panteón General",
       "lat": 17.063219,
       "lng": -96.714264,
       "rutasQueParanAqui": [
@@ -685,8 +685,8 @@
     },
     {
       "id": "RA06_REG_15",
-      "nombre": "PAYNANI",
-      "nombreEN": "PAYNANI",
+      "nombre": "Paynani",
+      "nombreEN": "Paynani",
       "lat": 17.060019,
       "lng": -96.713548,
       "rutasQueParanAqui": [
@@ -697,8 +697,8 @@
     },
     {
       "id": "RA06_REG_16",
-      "nombre": "VICENTE GUERRERO",
-      "nombreEN": "VICENTE GUERRERO",
+      "nombre": "Vicente Guerrero",
+      "nombreEN": "Vicente Guerrero",
       "lat": 17.057701,
       "lng": -96.713007,
       "rutasQueParanAqui": [
@@ -709,8 +709,8 @@
     },
     {
       "id": "RA06_REG_17",
-      "nombre": "RAYÓN",
-      "nombreEN": "RAYÓN",
+      "nombre": "Rayón",
+      "nombreEN": "Rayón",
       "lat": 17.055897,
       "lng": -96.713207,
       "rutasQueParanAqui": [
@@ -721,10 +721,10 @@
     },
     {
       "id": "RA06_REG_18",
-      "nombre": "LA REPÚBLICA",
-      "nombreEN": "LA REPÚBLICA",
+      "nombre": "La República",
+      "nombreEN": "La República",
       "lat": 17.084505,
-      "lng": -96.694335,
+      "lng": -96.694353,
       "rutasQueParanAqui": [
         "RA06"
       ],
@@ -733,10 +733,10 @@
     },
     {
       "id": "RA06_REG_19",
-      "nombre": "CENTRAL NORTE SUR",
-      "nombreEN": "CENTRAL NORTE SUR",
-      "lat": 17.084081,
-      "lng": -96.696738,
+      "nombre": "Central Norte Sur",
+      "nombreEN": "Central Norte Sur",
+      "lat": 17.084051,
+      "lng": -96.696805,
       "rutasQueParanAqui": [
         "RA06"
       ],
@@ -745,8 +745,8 @@
     },
     {
       "id": "RA06_REG_20",
-      "nombre": "BASE PRIMERA ETAPA",
-      "nombreEN": "BASE PRIMERA ETAPA",
+      "nombre": "Base Primera Etapa",
+      "nombreEN": "Base Primera Etapa",
       "lat": 17.086669,
       "lng": -96.69388,
       "rutasQueParanAqui": [
@@ -757,10 +757,10 @@
     },
     {
       "id": "RA06_REG_21",
-      "nombre": "MERCADO FLORES MAGÓN",
-      "nombreEN": "MERCADO FLORES MAGÓN",
-      "lat": 17.083652,
-      "lng": -96.698426,
+      "nombre": "Mercado Flores Magón",
+      "nombreEN": "Mercado Flores Magón",
+      "lat": 17.083663,
+      "lng": -96.698424,
       "rutasQueParanAqui": [
         "RA06"
       ],
@@ -769,10 +769,10 @@
     },
     {
       "id": "RA06_REG_22",
-      "nombre": "PARLAMENTO",
-      "nombreEN": "PARLAMENTO",
-      "lat": 17.083705,
-      "lng": -96.69962,
+      "nombre": "Parlamento",
+      "nombreEN": "Parlamento",
+      "lat": 17.083713,
+      "lng": -96.699568,
       "rutasQueParanAqui": [
         "RA06"
       ],
@@ -781,10 +781,10 @@
     },
     {
       "id": "RA06_REG_23",
-      "nombre": "RÍO GRIJALVA",
-      "nombreEN": "RÍO GRIJALVA",
-      "lat": 17.082142,
-      "lng": -96.699923,
+      "nombre": "Río Grijalva",
+      "nombreEN": "Río Grijalva",
+      "lat": 17.081986,
+      "lng": -96.69992,
       "rutasQueParanAqui": [
         "RA06"
       ],
@@ -793,10 +793,10 @@
     },
     {
       "id": "RA06_REG_24",
-      "nombre": "RÍO VERDE",
-      "nombreEN": "RÍO VERDE",
-      "lat": 17.082062,
-      "lng": -96.702601,
+      "nombre": "Río Verde",
+      "nombreEN": "Río Verde",
+      "lat": 17.082054,
+      "lng": -96.702607,
       "rutasQueParanAqui": [
         "RA06"
       ],
@@ -805,8 +805,8 @@
     },
     {
       "id": "RA06_REG_25",
-      "nombre": "SAUCES",
-      "nombreEN": "SAUCES",
+      "nombre": "Sauces",
+      "nombreEN": "Sauces",
       "lat": 17.080515,
       "lng": -96.703018,
       "rutasQueParanAqui": [
@@ -817,10 +817,10 @@
     },
     {
       "id": "RA06_REG_26",
-      "nombre": "ORQUIDEAS",
-      "nombreEN": "ORQUIDEAS",
-      "lat": 17.079407,
-      "lng": -96.703207,
+      "nombre": "Orquídeas",
+      "nombreEN": "Orquídeas",
+      "lat": 17.07945,
+      "lng": -96.703182,
       "rutasQueParanAqui": [
         "RA06"
       ],
@@ -829,8 +829,8 @@
     },
     {
       "id": "RA06_REG_27",
-      "nombre": "ESCUADRÓN 201",
-      "nombreEN": "ESCUADRÓN 201",
+      "nombre": "Escuadrón 201",
+      "nombreEN": "Escuadrón 201",
       "lat": 17.079757,
       "lng": -96.706047,
       "rutasQueParanAqui": [
@@ -841,8 +841,8 @@
     },
     {
       "id": "RA06_REG_28",
-      "nombre": "VIOLETAS",
-      "nombreEN": "VIOLETAS",
+      "nombre": "Violetas",
+      "nombreEN": "Violetas",
       "lat": 17.080206,
       "lng": -96.709973,
       "rutasQueParanAqui": [
@@ -853,8 +853,8 @@
     },
     {
       "id": "RA06_REG_29",
-      "nombre": "JAZMINES",
-      "nombreEN": "JAZMINES",
+      "nombre": "Jazmines",
+      "nombreEN": "Jazmines",
       "lat": 17.079981,
       "lng": -96.712459,
       "rutasQueParanAqui": [
@@ -865,8 +865,8 @@
     },
     {
       "id": "RA06_REG_30",
-      "nombre": "CENTRAL DE ABASTOS",
-      "nombreEN": "CENTRAL DE ABASTOS",
+      "nombre": "Central de Abastos",
+      "nombreEN": "Central de Abastos",
       "lat": 17.059774,
       "lng": -96.735336,
       "rutasQueParanAqui": [
@@ -877,8 +877,8 @@
     },
     {
       "id": "RA06_REG_31",
-      "nombre": "PUENTE VALERIO TRUJANO",
-      "nombreEN": "PUENTE VALERIO TRUJANO",
+      "nombre": "Puente Valerio Trujano",
+      "nombreEN": "Puente Valerio Trujano",
       "lat": 17.061526,
       "lng": -96.737076,
       "rutasQueParanAqui": [
@@ -889,8 +889,8 @@
     },
     {
       "id": "RA06_REG_32",
-      "nombre": "SIERRA JUÁREZ",
-      "nombreEN": "SIERRA JUÁREZ",
+      "nombre": "Sierra Juárez",
+      "nombreEN": "Sierra Juárez",
       "lat": 17.061317,
       "lng": -96.740085,
       "rutasQueParanAqui": [
@@ -901,8 +901,8 @@
     },
     {
       "id": "RA06_REG_33",
-      "nombre": "AV. MEXICAPAN",
-      "nombreEN": "AV. MEXICAPAN",
+      "nombre": "Av. Mexicapan",
+      "nombreEN": "Av. Mexicapan",
       "lat": 17.058743,
       "lng": -96.742951,
       "rutasQueParanAqui": [
@@ -913,8 +913,8 @@
     },
     {
       "id": "RA06_REG_34",
-      "nombre": "MONTE ALBÁN",
-      "nombreEN": "MONTE ALBÁN",
+      "nombre": "Monte Albán",
+      "nombreEN": "Monte Albán",
       "lat": 17.059836,
       "lng": -96.744057,
       "rutasQueParanAqui": [
@@ -925,8 +925,8 @@
     },
     {
       "id": "RA06_REG_35",
-      "nombre": "BERNARDO BALBUENA",
-      "nombreEN": "BERNARDO BALBUENA",
+      "nombre": "Bernardo Balbuena",
+      "nombreEN": "Bernardo Balbuena",
       "lat": 17.061825,
       "lng": -96.74582,
       "rutasQueParanAqui": [
@@ -937,8 +937,8 @@
     },
     {
       "id": "RA06_REG_36",
-      "nombre": "JUVENTINO ROSAS",
-      "nombreEN": "JUVENTINO ROSAS",
+      "nombre": "Juventino Rosas",
+      "nombreEN": "Juventino Rosas",
       "lat": 17.064128,
       "lng": -96.7475,
       "rutasQueParanAqui": [
@@ -949,8 +949,8 @@
     },
     {
       "id": "RA06_REG_37",
-      "nombre": "ITANDEHUI",
-      "nombreEN": "ITANDEHUI",
+      "nombre": "Itandehui",
+      "nombreEN": "Itandehui",
       "lat": 17.064311,
       "lng": -96.750288,
       "rutasQueParanAqui": [
@@ -961,8 +961,8 @@
     },
     {
       "id": "RA06_REG_38",
-      "nombre": "MORELOS",
-      "nombreEN": "MORELOS",
+      "nombre": "Morelos",
+      "nombreEN": "Morelos",
       "lat": 17.063361,
       "lng": -96.751664,
       "rutasQueParanAqui": [
@@ -973,8 +973,8 @@
     },
     {
       "id": "RA06_REG_39",
-      "nombre": "ALLENDE",
-      "nombreEN": "ALLENDE",
+      "nombre": "Allende",
+      "nombreEN": "Allende",
       "lat": 17.06232,
       "lng": -96.752899,
       "rutasQueParanAqui": [
@@ -985,8 +985,8 @@
     },
     {
       "id": "RA06_REG_40",
-      "nombre": "BASE SAN MARTÍN",
-      "nombreEN": "BASE SAN MARTÍN",
+      "nombre": "Base San Martín",
+      "nombreEN": "Base San Martín",
       "lat": 17.059654,
       "lng": -96.753718,
       "rutasQueParanAqui": [
@@ -6332,170 +6332,5 @@
       ]
     ]
   },
-  "horarios": [
-    {
-      "paradaId": "RA06_IDA_01",
-      "horariosLV": [
-        "06:00",
-        "06:30",
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00",
-        "15:30",
-        "16:00",
-        "16:30",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00",
-        "20:30",
-        "21:00",
-        "21:30",
-        "22:00"
-      ],
-      "horariosSab": [],
-      "horariosDom": [],
-      "servicioGratuito": false
-    },
-    {
-      "paradaId": "RA06_IDA_42",
-      "horariosLV": [
-        "06:00",
-        "06:30",
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00",
-        "15:30",
-        "16:00",
-        "16:30",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00",
-        "20:30",
-        "21:00",
-        "21:30",
-        "22:00"
-      ],
-      "horariosSab": [],
-      "horariosDom": [],
-      "servicioGratuito": false
-    },
-    {
-      "paradaId": "RA06_REG_01",
-      "horariosLV": [
-        "06:00",
-        "06:30",
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00",
-        "15:30",
-        "16:00",
-        "16:30",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00",
-        "20:30",
-        "21:00",
-        "21:30",
-        "22:00"
-      ],
-      "horariosSab": [],
-      "horariosDom": [],
-      "servicioGratuito": false
-    },
-    {
-      "paradaId": "RA06_REG_40",
-      "horariosLV": [
-        "06:00",
-        "06:30",
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00",
-        "15:30",
-        "16:00",
-        "16:30",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00",
-        "20:30",
-        "21:00",
-        "21:30",
-        "22:00"
-      ],
-      "horariosSab": [],
-      "horariosDom": [],
-      "servicioGratuito": false
-    }
-  ]
+  "horarios": []
 }
