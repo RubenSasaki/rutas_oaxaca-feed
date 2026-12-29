@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-29-arreglo-app",
-  "generatedAt": "2026-12-29T17:20:40.871821Z",
+  "version": "2026-12-29-ra13-baja",
+  "generatedAt": "2026-12-29T17:35:37.745739Z",
   "rutas": [
     {
       "id": "RC01",
@@ -249,7 +249,7 @@
       "version": "2026-12-29-catalogo-59",
       "nombre": "WAXIN",
       "color": "#00833E",
-      "activa": true,
+      "activa": false,
       "temporal": false,
       "sha256": "1cda56ea4b20182a250bd22ba9350d96fd9384ff01cad0d1591b201529ab1f2e"
     },
