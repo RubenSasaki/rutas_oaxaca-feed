@@ -7,14 +7,14 @@
   "destino": "FRACC. EL ROSARIO",
   "destinoEN": "FRACC. EL ROSARIO",
   "color": "#06AFA5",
-  "tipo": "citibus",
+  "tipo": "binnibus",
   "esGratuita": false,
   "notaEspecial": "Ruta regenerada desde GeoJSON corregido el 2026-07-08. Horario de servicio de lunes a domingo de 06:00 a 22:00. Horarios referenciales generados para la primera y última parada de cada sentido, sujetos a validación en campo.",
   "paradas": [
     {
       "id": "RC09_IDA_01",
-      "nombre": "EX HACIENDA SANTA ROSA",
-      "nombreEN": "EX HACIENDA SANTA ROSA",
+      "nombre": "Ex Hacienda Santa Rosa",
+      "nombreEN": "Ex Hacienda Santa Rosa",
       "lat": 17.090939,
       "lng": -96.747384,
       "rutasQueParanAqui": [
@@ -25,8 +25,8 @@
     },
     {
       "id": "RC09_IDA_02",
-      "nombre": "8 NORTE",
-      "nombreEN": "8 NORTE",
+      "nombre": "8 Norte",
+      "nombreEN": "8 Norte",
       "lat": 17.087419,
       "lng": -96.745848,
       "rutasQueParanAqui": [
@@ -37,8 +37,8 @@
     },
     {
       "id": "RC09_IDA_03",
-      "nombre": "LA PEPSI",
-      "nombreEN": "LA PEPSI",
+      "nombre": "Naga'nda (La Pepsi)",
+      "nombreEN": "Naga'nda (La Pepsi)",
       "lat": 17.086054,
       "lng": -96.745275,
       "rutasQueParanAqui": [
@@ -49,8 +49,8 @@
     },
     {
       "id": "RC09_IDA_04",
-      "nombre": "CUAUHTÉMOC",
-      "nombreEN": "CUAUHTÉMOC",
+      "nombre": "Cuauhtémoc",
+      "nombreEN": "Cuauhtémoc",
       "lat": 17.082975,
       "lng": -96.743945,
       "rutasQueParanAqui": [
@@ -61,8 +61,8 @@
     },
     {
       "id": "RC09_IDA_05",
-      "nombre": "TECNOLÓGICO",
-      "nombreEN": "TECNOLÓGICO",
+      "nombre": "Tecnológico",
+      "nombreEN": "Tecnológico",
       "lat": 17.079287,
       "lng": -96.743101,
       "rutasQueParanAqui": [
@@ -73,8 +73,8 @@
     },
     {
       "id": "RC09_IDA_06",
-      "nombre": "GLORIETA DE LOS NIÑOS HÉROES",
-      "nombreEN": "GLORIETA DE LOS NIÑOS HÉROES",
+      "nombre": "Glorieta de los Niños Héroes",
+      "nombreEN": "Glorieta de los Niños Héroes",
       "lat": 17.075611,
       "lng": -96.741052,
       "rutasQueParanAqui": [
@@ -85,8 +85,8 @@
     },
     {
       "id": "RC09_IDA_07",
-      "nombre": "VICENTE SUÁREZ",
-      "nombreEN": "VICENTE SUÁREZ",
+      "nombre": "Vicente Suárez",
+      "nombreEN": "Vicente Suárez",
       "lat": 17.072201,
       "lng": -96.738566,
       "rutasQueParanAqui": [
@@ -97,8 +97,8 @@
     },
     {
       "id": "RC09_IDA_08",
-      "nombre": "MUSEO DEL FERROCARRIL",
-      "nombreEN": "MUSEO DEL FERROCARRIL",
+      "nombre": "Museo del Ferrocarril",
+      "nombreEN": "Museo del Ferrocarril",
       "lat": 17.068474,
       "lng": -96.736741,
       "rutasQueParanAqui": [
@@ -109,8 +109,8 @@
     },
     {
       "id": "RC09_IDA_09",
-      "nombre": "GUADALUPE VICTORIA",
-      "nombreEN": "GUADALUPE VICTORIA",
+      "nombre": "Guadalupe Victoria",
+      "nombreEN": "Guadalupe Victoria",
       "lat": 17.064591,
       "lng": -96.734138,
       "rutasQueParanAqui": [
@@ -121,10 +121,10 @@
     },
     {
       "id": "RC09_IDA_10",
-      "nombre": "JARDÍN MORELOS",
-      "nombreEN": "JARDÍN MORELOS",
-      "lat": 17.063307,
-      "lng": -96.731788,
+      "nombre": "Jardín Morelos",
+      "nombreEN": "Jardín Morelos",
+      "lat": 17.0633099,
+      "lng": -96.7318291,
       "rutasQueParanAqui": [
         "RC09"
       ],
@@ -133,8 +133,8 @@
     },
     {
       "id": "RC09_IDA_11",
-      "nombre": "BASE BUGAMBILIAS",
-      "nombreEN": "BASE BUGAMBILIAS",
+      "nombre": "Base Bugambilias",
+      "nombreEN": "Base Bugambilias",
       "lat": 17.100763,
       "lng": -96.743267,
       "rutasQueParanAqui": [
@@ -145,8 +145,8 @@
     },
     {
       "id": "RC09_IDA_12",
-      "nombre": "PERLA",
-      "nombreEN": "PERLA",
+      "nombre": "Perla",
+      "nombreEN": "Perla",
       "lat": 17.099212,
       "lng": -96.743396,
       "rutasQueParanAqui": [
@@ -157,8 +157,8 @@
     },
     {
       "id": "RC09_IDA_13",
-      "nombre": "AZABACHE",
-      "nombreEN": "AZABACHE",
+      "nombre": "Azabache",
+      "nombreEN": "Azabache",
       "lat": 17.097614,
       "lng": -96.742813,
       "rutasQueParanAqui": [
@@ -169,8 +169,8 @@
     },
     {
       "id": "RC09_IDA_14",
-      "nombre": "AMATISTA",
-      "nombreEN": "AMATISTA",
+      "nombre": "Amatista",
+      "nombreEN": "Amatista",
       "lat": 17.097158,
       "lng": -96.744611,
       "rutasQueParanAqui": [
@@ -181,8 +181,8 @@
     },
     {
       "id": "RC09_IDA_15",
-      "nombre": "ONIX ONICE",
-      "nombreEN": "ONIX ONICE",
+      "nombre": "Ónix Ónice",
+      "nombreEN": "Ónix Ónice",
       "lat": 17.095835,
       "lng": -96.74334,
       "rutasQueParanAqui": [
@@ -193,8 +193,8 @@
     },
     {
       "id": "RC09_IDA_16",
-      "nombre": "ZEMPOALTEPETL",
-      "nombreEN": "ZEMPOALTEPETL",
+      "nombre": "Zempoaltépetl",
+      "nombreEN": "Zempoaltépetl",
       "lat": 17.096073,
       "lng": -96.74144,
       "rutasQueParanAqui": [
@@ -205,8 +205,8 @@
     },
     {
       "id": "RC09_IDA_17",
-      "nombre": "MIRADOR",
-      "nombreEN": "MIRADOR",
+      "nombre": "Mirador",
+      "nombreEN": "Mirador",
       "lat": 17.093752,
       "lng": -96.74156,
       "rutasQueParanAqui": [
@@ -217,8 +217,8 @@
     },
     {
       "id": "RC09_IDA_18",
-      "nombre": "CIRCUITO SANTA ROSA",
-      "nombreEN": "CIRCUITO SANTA ROSA",
+      "nombre": "Circuito Santa Rosa",
+      "nombreEN": "Circuito Santa Rosa",
       "lat": 17.092201,
       "lng": -96.7434,
       "rutasQueParanAqui": [
@@ -229,8 +229,8 @@
     },
     {
       "id": "RC09_IDA_19",
-      "nombre": "NUDO MIXTECO",
-      "nombreEN": "NUDO MIXTECO",
+      "nombre": "Nudo Mixteco",
+      "nombreEN": "Nudo Mixteco",
       "lat": 17.092967,
       "lng": -96.744355,
       "rutasQueParanAqui": [
@@ -241,8 +241,8 @@
     },
     {
       "id": "RC09_IDA_20",
-      "nombre": "SANTA CAROLINA",
-      "nombreEN": "SANTA CAROLINA",
+      "nombre": "Santa Carolina",
+      "nombreEN": "Santa Carolina",
       "lat": 17.092321,
       "lng": -96.746418,
       "rutasQueParanAqui": [
@@ -253,8 +253,8 @@
     },
     {
       "id": "RC09_IDA_21",
-      "nombre": "SANTA MAGDALENA",
-      "nombreEN": "SANTA MAGDALENA",
+      "nombre": "Santa Magdalena",
+      "nombreEN": "Santa Magdalena",
       "lat": 17.091055,
       "lng": -96.746971,
       "rutasQueParanAqui": [
@@ -265,8 +265,8 @@
     },
     {
       "id": "RC09_IDA_22",
-      "nombre": "DIAZ ORDÁZ",
-      "nombreEN": "DIAZ ORDÁZ",
+      "nombre": "Díaz Ordaz",
+      "nombreEN": "Díaz Ordaz",
       "lat": 17.062661,
       "lng": -96.728562,
       "rutasQueParanAqui": [
@@ -277,8 +277,8 @@
     },
     {
       "id": "RC09_IDA_23",
-      "nombre": "VALERIO TRUJANO",
-      "nombreEN": "VALERIO TRUJANO",
+      "nombre": "Valerio Trujano",
+      "nombreEN": "Valerio Trujano",
       "lat": 17.060723,
       "lng": -96.727941,
       "rutasQueParanAqui": [
@@ -289,8 +289,8 @@
     },
     {
       "id": "RC09_IDA_24",
-      "nombre": "MINA",
-      "nombreEN": "MINA",
+      "nombre": "Mina",
+      "nombreEN": "Mina",
       "lat": 17.057979,
       "lng": -96.728515,
       "rutasQueParanAqui": [
@@ -301,8 +301,8 @@
     },
     {
       "id": "RC09_IDA_25",
-      "nombre": "J.P GARCÍA",
-      "nombreEN": "J.P GARCÍA",
+      "nombre": "J. P. García",
+      "nombreEN": "J. P. García",
       "lat": 17.055105,
       "lng": -96.729069,
       "rutasQueParanAqui": [
@@ -313,8 +313,8 @@
     },
     {
       "id": "RC09_IDA_26",
-      "nombre": "MIGUEL CABRERA",
-      "nombreEN": "MIGUEL CABRERA",
+      "nombre": "Miguel Cabrera",
+      "nombreEN": "Miguel Cabrera",
       "lat": 17.054538,
       "lng": -96.727167,
       "rutasQueParanAqui": [
@@ -325,8 +325,8 @@
     },
     {
       "id": "RC09_IDA_27",
-      "nombre": "XÓCHITL",
-      "nombreEN": "XÓCHITL",
+      "nombre": "Xóchitl",
+      "nombreEN": "Xóchitl",
       "lat": 17.054078,
       "lng": -96.724397,
       "rutasQueParanAqui": [
@@ -337,8 +337,8 @@
     },
     {
       "id": "RC09_IDA_28",
-      "nombre": "LA NORIA",
-      "nombreEN": "LA NORIA",
+      "nombre": "La Noria",
+      "nombreEN": "La Noria",
       "lat": 17.05596,
       "lng": -96.723826,
       "rutasQueParanAqui": [
@@ -349,8 +349,8 @@
     },
     {
       "id": "RC09_IDA_29",
-      "nombre": "XICOTÉNCATL",
-      "nombreEN": "XICOTÉNCATL",
+      "nombre": "Xicoténcatl",
+      "nombreEN": "Xicoténcatl",
       "lat": 17.055695,
       "lng": -96.721936,
       "rutasQueParanAqui": [
@@ -361,8 +361,8 @@
     },
     {
       "id": "RC09_IDA_30",
-      "nombre": "GONZÁLES ORTEGA",
-      "nombreEN": "GONZÁLES ORTEGA",
+      "nombre": "González Ortega",
+      "nombreEN": "González Ortega",
       "lat": 17.055165,
       "lng": -96.719206,
       "rutasQueParanAqui": [
@@ -373,8 +373,8 @@
     },
     {
       "id": "RC09_IDA_31",
-      "nombre": "SANTOS DEGOLLADO",
-      "nombreEN": "SANTOS DEGOLLADO",
+      "nombre": "Santos Degollado",
+      "nombreEN": "Santos Degollado",
       "lat": 17.056612,
       "lng": -96.717958,
       "rutasQueParanAqui": [
@@ -385,8 +385,8 @@
     },
     {
       "id": "RC09_IDA_32",
-      "nombre": "EMILIANO ZAPATA",
-      "nombreEN": "EMILIANO ZAPATA",
+      "nombre": "Emiliano Zapata",
+      "nombreEN": "Emiliano Zapata",
       "lat": 17.056274,
       "lng": -96.716032,
       "rutasQueParanAqui": [
@@ -397,8 +397,8 @@
     },
     {
       "id": "RC09_IDA_33",
-      "nombre": "RAYÓN",
-      "nombreEN": "RAYÓN",
+      "nombre": "Rayón",
+      "nombreEN": "Rayón",
       "lat": 17.055712,
       "lng": -96.713251,
       "rutasQueParanAqui": [
@@ -409,8 +409,8 @@
     },
     {
       "id": "RC09_IDA_34",
-      "nombre": "PLAN DE AYALA",
-      "nombreEN": "PLAN DE AYALA",
+      "nombre": "Plan de Ayala",
+      "nombreEN": "Plan de Ayala",
       "lat": 17.053832,
       "lng": -96.711254,
       "rutasQueParanAqui": [
@@ -421,8 +421,8 @@
     },
     {
       "id": "RC09_IDA_35",
-      "nombre": "PARQUE LOS CONOS",
-      "nombreEN": "PARQUE LOS CONOS",
+      "nombre": "Parque Los Conos",
+      "nombreEN": "Parque Los Conos",
       "lat": 17.053453,
       "lng": -96.708821,
       "rutasQueParanAqui": [
@@ -433,8 +433,8 @@
     },
     {
       "id": "RC09_IDA_36",
-      "nombre": "PROLONGACIÓN DE LA NORIA",
-      "nombreEN": "PROLONGACIÓN DE LA NORIA",
+      "nombre": "Prol. de la Noria",
+      "nombreEN": "Prol. de la Noria",
       "lat": 17.053161,
       "lng": -96.706893,
       "rutasQueParanAqui": [
@@ -445,8 +445,8 @@
     },
     {
       "id": "RC09_IDA_37",
-      "nombre": "RÍO SALADO",
-      "nombreEN": "RÍO SALADO",
+      "nombre": "Río Salado",
+      "nombreEN": "Río Salado",
       "lat": 17.05081,
       "lng": -96.704878,
       "rutasQueParanAqui": [
@@ -457,8 +457,8 @@
     },
     {
       "id": "RC09_IDA_38",
-      "nombre": "ESC. SEC. TÉC. N° 139",
-      "nombreEN": "ESC. SEC. TÉC. N° 139",
+      "nombre": "Esc. Sec. Téc. N.° 139",
+      "nombreEN": "Esc. Sec. Téc. N.° 139",
       "lat": 17.050234,
       "lng": -96.703219,
       "rutasQueParanAqui": [
@@ -469,8 +469,8 @@
     },
     {
       "id": "RC09_IDA_39",
-      "nombre": "LAURELES",
-      "nombreEN": "LAURELES",
+      "nombre": "Laureles",
+      "nombreEN": "Laureles",
       "lat": 17.049755,
       "lng": -96.700693,
       "rutasQueParanAqui": [
@@ -481,8 +481,8 @@
     },
     {
       "id": "RC09_IDA_40",
-      "nombre": "VENECIA",
-      "nombreEN": "VENECIA",
+      "nombre": "Venecia",
+      "nombreEN": "Venecia",
       "lat": 17.049195,
       "lng": -96.697931,
       "rutasQueParanAqui": [
@@ -493,8 +493,8 @@
     },
     {
       "id": "RC09_IDA_41",
-      "nombre": "CRUCERO DEL ROSARIO",
-      "nombreEN": "CRUCERO DEL ROSARIO",
+      "nombre": "Crucero del Rosario",
+      "nombreEN": "Crucero del Rosario",
       "lat": 17.048185,
       "lng": -96.695219,
       "rutasQueParanAqui": [
@@ -505,8 +505,8 @@
     },
     {
       "id": "RC09_IDA_42",
-      "nombre": "DEL ROSARIO",
-      "nombreEN": "DEL ROSARIO",
+      "nombre": "Del Rosario",
+      "nombreEN": "Del Rosario",
       "lat": 17.047916,
       "lng": -96.694006,
       "rutasQueParanAqui": [
@@ -517,8 +517,8 @@
     },
     {
       "id": "RC09_IDA_43",
-      "nombre": "CALLE CUATRO",
-      "nombreEN": "CALLE CUATRO",
+      "nombre": "Calle Cuatro",
+      "nombreEN": "Calle Cuatro",
       "lat": 17.047006,
       "lng": -96.693872,
       "rutasQueParanAqui": [
@@ -529,8 +529,8 @@
     },
     {
       "id": "RC09_IDA_44",
-      "nombre": "CIRCUITO SUR 1",
-      "nombreEN": "CIRCUITO SUR 1",
+      "nombre": "Circuito Sur 1",
+      "nombreEN": "Circuito Sur 1",
       "lat": 17.045207,
       "lng": -96.694302,
       "rutasQueParanAqui": [
@@ -541,8 +541,8 @@
     },
     {
       "id": "RC09_IDA_45",
-      "nombre": "JUCHATENGO",
-      "nombreEN": "JUCHATENGO",
+      "nombre": "Juchatengo",
+      "nombreEN": "Juchatengo",
       "lat": 17.043877,
       "lng": -96.693595,
       "rutasQueParanAqui": [
@@ -553,8 +553,8 @@
     },
     {
       "id": "RC09_IDA_46",
-      "nombre": "TEHUANTEPEC",
-      "nombreEN": "TEHUANTEPEC",
+      "nombre": "Tehuantepec",
+      "nombreEN": "Tehuantepec",
       "lat": 17.04326,
       "lng": -96.692452,
       "rutasQueParanAqui": [
@@ -565,8 +565,8 @@
     },
     {
       "id": "RC09_IDA_47",
-      "nombre": "TEJUPAN",
-      "nombreEN": "TEJUPAN",
+      "nombre": "Tejupan",
+      "nombreEN": "Tejupan",
       "lat": 17.041038,
       "lng": -96.692768,
       "rutasQueParanAqui": [
@@ -577,8 +577,8 @@
     },
     {
       "id": "RC09_IDA_48",
-      "nombre": "MERCADO MUNICIPAL LUIS DONALDO COLOSIO",
-      "nombreEN": "MERCADO MUNICIPAL LUIS DONALDO COLOSIO",
+      "nombre": "Mercado Municipal Luis Donaldo Colosio",
+      "nombreEN": "Mercado Municipal Luis Donaldo Colosio",
       "lat": 17.038959,
       "lng": -96.69257,
       "rutasQueParanAqui": [
@@ -589,8 +589,8 @@
     },
     {
       "id": "RC09_IDA_49",
-      "nombre": "BASE EL ROSARIO PUNTA VIZCAYA",
-      "nombreEN": "BASE EL ROSARIO PUNTA VIZCAYA",
+      "nombre": "Base El Rosario Punta Vizcaya",
+      "nombreEN": "Base El Rosario Punta Vizcaya",
       "lat": 17.036877,
       "lng": -96.690201,
       "rutasQueParanAqui": [
@@ -601,8 +601,8 @@
     },
     {
       "id": "RC09_REG_01",
-      "nombre": "TEHUANTEPEC",
-      "nombreEN": "TEHUANTEPEC",
+      "nombre": "Tehuantepec",
+      "nombreEN": "Tehuantepec",
       "lat": 17.043186,
       "lng": -96.692381,
       "rutasQueParanAqui": [
@@ -613,8 +613,8 @@
     },
     {
       "id": "RC09_REG_02",
-      "nombre": "JUCHATENGO",
-      "nombreEN": "JUCHATENGO",
+      "nombre": "Juchatengo",
+      "nombreEN": "Juchatengo",
       "lat": 17.043866,
       "lng": -96.693387,
       "rutasQueParanAqui": [
@@ -625,8 +625,8 @@
     },
     {
       "id": "RC09_REG_03",
-      "nombre": "CIRCUITO SUR 1",
-      "nombreEN": "CIRCUITO SUR 1",
+      "nombre": "Circuito Sur 1",
+      "nombreEN": "Circuito Sur 1",
       "lat": 17.044977,
       "lng": -96.694288,
       "rutasQueParanAqui": [
@@ -637,8 +637,8 @@
     },
     {
       "id": "RC09_REG_04",
-      "nombre": "CALLE TRES",
-      "nombreEN": "CALLE TRES",
+      "nombre": "Calle Tres",
+      "nombreEN": "Calle Tres",
       "lat": 17.0473,
       "lng": -96.693678,
       "rutasQueParanAqui": [
@@ -649,8 +649,8 @@
     },
     {
       "id": "RC09_REG_05",
-      "nombre": "CRUCERO DEL ROSARIO",
-      "nombreEN": "CRUCERO DEL ROSARIO",
+      "nombre": "Crucero del Rosario",
+      "nombreEN": "Crucero del Rosario",
       "lat": 17.048181,
       "lng": -96.694733,
       "rutasQueParanAqui": [
@@ -661,8 +661,8 @@
     },
     {
       "id": "RC09_REG_06",
-      "nombre": "ROSA MORADA",
-      "nombreEN": "ROSA MORADA",
+      "nombre": "Rosa Morada",
+      "nombreEN": "Rosa Morada",
       "lat": 17.04883,
       "lng": -96.696985,
       "rutasQueParanAqui": [
@@ -673,8 +673,8 @@
     },
     {
       "id": "RC09_REG_07",
-      "nombre": "EMILIANO ZAPATA",
-      "nombreEN": "EMILIANO ZAPATA",
+      "nombre": "Emiliano Zapata",
+      "nombreEN": "Emiliano Zapata",
       "lat": 17.049549,
       "lng": -96.699159,
       "rutasQueParanAqui": [
@@ -685,8 +685,8 @@
     },
     {
       "id": "RC09_REG_08",
-      "nombre": "ESC. SEC. TÉC. N° 139",
-      "nombreEN": "ESC. SEC. TÉC. N° 139",
+      "nombre": "Esc. Sec. Téc. N.° 139",
+      "nombreEN": "Esc. Sec. Téc. N.° 139",
       "lat": 17.050368,
       "lng": -96.703319,
       "rutasQueParanAqui": [
@@ -697,8 +697,8 @@
     },
     {
       "id": "RC09_REG_09",
-      "nombre": "REFORMA AGRARIA",
-      "nombreEN": "REFORMA AGRARIA",
+      "nombre": "Reforma Agraria",
+      "nombreEN": "Reforma Agraria",
       "lat": 17.051344,
       "lng": -96.705383,
       "rutasQueParanAqui": [
@@ -709,8 +709,8 @@
     },
     {
       "id": "RC09_REG_10",
-      "nombre": "PROL. DE LA NORIA",
-      "nombreEN": "PROL. DE LA NORIA",
+      "nombre": "Prol. de la Noria",
+      "nombreEN": "Prol. de la Noria",
       "lat": 17.052996,
       "lng": -96.70651,
       "rutasQueParanAqui": [
@@ -721,8 +721,8 @@
     },
     {
       "id": "RC09_REG_11",
-      "nombre": "COLÓN",
-      "nombreEN": "COLÓN",
+      "nombre": "Colón",
+      "nombreEN": "Colón",
       "lat": 17.056019,
       "lng": -96.708601,
       "rutasQueParanAqui": [
@@ -733,8 +733,8 @@
     },
     {
       "id": "RC09_REG_12",
-      "nombre": "16 DE SEPTIEMBRE",
-      "nombreEN": "16 DE SEPTIEMBRE",
+      "nombre": "16 de Septiembre",
+      "nombreEN": "16 de Septiembre",
       "lat": 17.057423,
       "lng": -96.709523,
       "rutasQueParanAqui": [
@@ -745,10 +745,10 @@
     },
     {
       "id": "RC09_REG_13",
-      "nombre": "MARIANO AZUELA",
-      "nombreEN": "MARIANO AZUELA",
-      "lat": 17.056268,
-      "lng": -96.710964,
+      "nombre": "Mariano Azuela",
+      "nombreEN": "Mariano Azuela",
+      "lat": 17.056237,
+      "lng": -96.710956,
       "rutasQueParanAqui": [
         "RC09"
       ],
@@ -757,8 +757,8 @@
     },
     {
       "id": "RC09_REG_14",
-      "nombre": "CRUCERO DE 5 SEÑORES",
-      "nombreEN": "CRUCERO DE 5 SEÑORES",
+      "nombre": "Crucero de 5 Señores",
+      "nombreEN": "Crucero de 5 Señores",
       "lat": 17.054634,
       "lng": -96.712721,
       "rutasQueParanAqui": [
@@ -769,8 +769,8 @@
     },
     {
       "id": "RC09_REG_15",
-      "nombre": "ECLIPSE 70",
-      "nombreEN": "ECLIPSE 70",
+      "nombre": "Eclipse 70",
+      "nombreEN": "Eclipse 70",
       "lat": 17.054314,
       "lng": -96.71388,
       "rutasQueParanAqui": [
@@ -781,8 +781,8 @@
     },
     {
       "id": "RC09_REG_16",
-      "nombre": "EMILIANO ZAPATA",
-      "nombreEN": "EMILIANO ZAPATA",
+      "nombre": "Emiliano Zapata",
+      "nombreEN": "Emiliano Zapata",
       "lat": 17.054603,
       "lng": -96.715992,
       "rutasQueParanAqui": [
@@ -793,8 +793,8 @@
     },
     {
       "id": "RC09_REG_17",
-      "nombre": "GONZÁLEZ ORTEGA",
-      "nombreEN": "GONZÁLEZ ORTEGA",
+      "nombre": "González Ortega",
+      "nombreEN": "González Ortega",
       "lat": 17.055204,
       "lng": -96.718934,
       "rutasQueParanAqui": [
@@ -805,8 +805,8 @@
     },
     {
       "id": "RC09_REG_18",
-      "nombre": "MANUEL DOBLADO",
-      "nombreEN": "MANUEL DOBLADO",
+      "nombre": "Manuel Doblado",
+      "nombreEN": "Manuel Doblado",
       "lat": 17.056346,
       "lng": -96.720603,
       "rutasQueParanAqui": [
@@ -817,8 +817,8 @@
     },
     {
       "id": "RC09_REG_19",
-      "nombre": "FIALLO",
-      "nombreEN": "FIALLO",
+      "nombre": "Fiallo",
+      "nombreEN": "Fiallo",
       "lat": 17.056912,
       "lng": -96.723531,
       "rutasQueParanAqui": [
@@ -829,8 +829,8 @@
     },
     {
       "id": "RC09_REG_20",
-      "nombre": "BUSTAMANTE",
-      "nombreEN": "BUSTAMANTE",
+      "nombre": "Bustamante",
+      "nombreEN": "Bustamante",
       "lat": 17.057295,
       "lng": -96.725423,
       "rutasQueParanAqui": [
@@ -841,8 +841,8 @@
     },
     {
       "id": "RC09_REG_21",
-      "nombre": "20 DE NOVIEMBRE",
-      "nombreEN": "20 DE NOVIEMBRE",
+      "nombre": "20 de Noviembre",
+      "nombreEN": "20 de Noviembre",
       "lat": 17.057622,
       "lng": -96.727165,
       "rutasQueParanAqui": [
@@ -853,8 +853,8 @@
     },
     {
       "id": "RC09_REG_22",
-      "nombre": "MIER Y TERÁN",
-      "nombreEN": "MIER Y TERÁN",
+      "nombre": "Mier y Terán",
+      "nombreEN": "Mier y Terán",
       "lat": 17.058176,
       "lng": -96.7302,
       "rutasQueParanAqui": [
@@ -865,8 +865,8 @@
     },
     {
       "id": "RC09_REG_23",
-      "nombre": "MINA",
-      "nombreEN": "MINA",
+      "nombre": "Mina",
+      "nombreEN": "Mina",
       "lat": 17.058315,
       "lng": -96.73117,
       "rutasQueParanAqui": [
@@ -877,8 +877,8 @@
     },
     {
       "id": "RC09_REG_24",
-      "nombre": "GUADALUPE VICTORIA",
-      "nombreEN": "GUADALUPE VICTORIA",
+      "nombre": "Guadalupe Victoria",
+      "nombreEN": "Guadalupe Victoria",
       "lat": 17.060578,
       "lng": -96.732024,
       "rutasQueParanAqui": [
@@ -889,8 +889,8 @@
     },
     {
       "id": "RC09_REG_25",
-      "nombre": "LAS CASAS",
-      "nombreEN": "LAS CASAS",
+      "nombre": "Las Casas",
+      "nombreEN": "Las Casas",
       "lat": 17.06081,
       "lng": -96.733338,
       "rutasQueParanAqui": [
@@ -901,8 +901,8 @@
     },
     {
       "id": "RC09_REG_26",
-      "nombre": "HUZARES",
-      "nombreEN": "HUZARES",
+      "nombre": "Huzares",
+      "nombreEN": "Huzares",
       "lat": 17.063477,
       "lng": -96.735363,
       "rutasQueParanAqui": [
@@ -913,8 +913,8 @@
     },
     {
       "id": "RC09_REG_27",
-      "nombre": "ESC. SEC. TEC. 248",
-      "nombreEN": "ESC. SEC. TEC. 248",
+      "nombre": "Esc. Sec. Téc. N.° 248",
+      "nombreEN": "Esc. Sec. Téc. N.° 248",
       "lat": 17.092049,
       "lng": -96.747307,
       "rutasQueParanAqui": [
@@ -925,8 +925,8 @@
     },
     {
       "id": "RC09_REG_28",
-      "nombre": "NUDO MIXTECO",
-      "nombreEN": "NUDO MIXTECO",
+      "nombre": "Nudo Mixteco",
+      "nombreEN": "Nudo Mixteco",
       "lat": 17.092966,
       "lng": -96.744356,
       "rutasQueParanAqui": [
@@ -937,8 +937,8 @@
     },
     {
       "id": "RC09_REG_29",
-      "nombre": "CERRO AZUL",
-      "nombreEN": "CERRO AZUL",
+      "nombre": "Cerro Azul",
+      "nombreEN": "Cerro Azul",
       "lat": 17.092153,
       "lng": -96.74334,
       "rutasQueParanAqui": [
@@ -949,8 +949,8 @@
     },
     {
       "id": "RC09_REG_30",
-      "nombre": "MIRADOR",
-      "nombreEN": "MIRADOR",
+      "nombre": "Mirador",
+      "nombreEN": "Mirador",
       "lat": 17.093647,
       "lng": -96.741515,
       "rutasQueParanAqui": [
@@ -961,8 +961,8 @@
     },
     {
       "id": "RC09_REG_31",
-      "nombre": "NIÑO ARTILLERO",
-      "nombreEN": "NIÑO ARTILLERO",
+      "nombre": "Niño Artillero",
+      "nombreEN": "Niño Artillero",
       "lat": 17.096162,
       "lng": -96.741407,
       "rutasQueParanAqui": [
@@ -973,8 +973,8 @@
     },
     {
       "id": "RC09_REG_32",
-      "nombre": "ONIX ONICE",
-      "nombreEN": "ONIX ONICE",
+      "nombre": "Ónix Ónice",
+      "nombreEN": "Ónix Ónice",
       "lat": 17.09593,
       "lng": -96.743425,
       "rutasQueParanAqui": [
@@ -985,8 +985,8 @@
     },
     {
       "id": "RC09_REG_33",
-      "nombre": "CORAL",
-      "nombreEN": "CORAL",
+      "nombre": "Coral",
+      "nombreEN": "Coral",
       "lat": 17.096953,
       "lng": -96.744577,
       "rutasQueParanAqui": [
@@ -997,8 +997,8 @@
     },
     {
       "id": "RC09_REG_34",
-      "nombre": "AZABACHE",
-      "nombreEN": "AZABACHE",
+      "nombre": "Azabache",
+      "nombreEN": "Azabache",
       "lat": 17.097367,
       "lng": -96.742591,
       "rutasQueParanAqui": [
@@ -1009,8 +1009,8 @@
     },
     {
       "id": "RC09_REG_35",
-      "nombre": "PERLA",
-      "nombreEN": "PERLA",
+      "nombre": "Perla",
+      "nombreEN": "Perla",
       "lat": 17.09897,
       "lng": -96.743245,
       "rutasQueParanAqui": [
@@ -1021,8 +1021,8 @@
     },
     {
       "id": "RC09_REG_36",
-      "nombre": "BASE BUGAMBILIAS",
-      "nombreEN": "BASE BUGAMBILIAS",
+      "nombre": "Base Bugambilias",
+      "nombreEN": "Base Bugambilias",
       "lat": 17.100837,
       "lng": -96.743205,
       "rutasQueParanAqui": [
@@ -1033,8 +1033,8 @@
     },
     {
       "id": "RC09_REG_37",
-      "nombre": "PARQUE FRANCISCO I. MADERO",
-      "nombreEN": "PARQUE FRANCISCO I. MADERO",
+      "nombre": "Parque Francisco I. Madero",
+      "nombreEN": "Parque Francisco I. Madero",
       "lat": 17.066232,
       "lng": -96.735412,
       "rutasQueParanAqui": [
@@ -1045,8 +1045,8 @@
     },
     {
       "id": "RC09_REG_38",
-      "nombre": "IGNACIO RAYÓN",
-      "nombreEN": "IGNACIO RAYÓN",
+      "nombre": "Ignacio Rayón",
+      "nombreEN": "Ignacio Rayón",
       "lat": 17.06815,
       "lng": -96.735457,
       "rutasQueParanAqui": [
@@ -1057,8 +1057,8 @@
     },
     {
       "id": "RC09_REG_39",
-      "nombre": "ALFONSO PÉREZ GASGA",
-      "nombreEN": "ALFONSO PÉREZ GASGA",
+      "nombre": "Alfonso Pérez Gasga",
+      "nombreEN": "Alfonso Pérez Gasga",
       "lat": 17.07091,
       "lng": -96.736608,
       "rutasQueParanAqui": [
@@ -1069,8 +1069,8 @@
     },
     {
       "id": "RC09_REG_40",
-      "nombre": "MONTES DE OCA",
-      "nombreEN": "MONTES DE OCA",
+      "nombre": "Montes de Oca",
+      "nombreEN": "Montes de Oca",
       "lat": 17.073695,
       "lng": -96.7381,
       "rutasQueParanAqui": [
@@ -1081,8 +1081,8 @@
     },
     {
       "id": "RC09_REG_41",
-      "nombre": "PANTEÓN DEL EX MARQUESADO",
-      "nombreEN": "PANTEÓN DEL EX MARQUESADO",
+      "nombre": "Panteón del Ex Marquesado",
+      "nombreEN": "Panteón del Ex Marquesado",
       "lat": 17.075167,
       "lng": -96.739058,
       "rutasQueParanAqui": [
@@ -1093,8 +1093,8 @@
     },
     {
       "id": "RC09_REG_42",
-      "nombre": "PRIV. DE MARGARITAS",
-      "nombreEN": "PRIV. DE MARGARITAS",
+      "nombre": "Priv. de Margaritas",
+      "nombreEN": "Priv. de Margaritas",
       "lat": 17.078074,
       "lng": -96.740563,
       "rutasQueParanAqui": [
@@ -1105,10 +1105,10 @@
     },
     {
       "id": "RC09_REG_43",
-      "nombre": "MONUMENTO ALA MADRE",
-      "nombreEN": "MONUMENTO ALA MADRE",
-      "lat": 17.07953,
-      "lng": -96.741328,
+      "nombre": "Monumento a la Madre",
+      "nombreEN": "Monumento a la Madre",
+      "lat": 17.0793985,
+      "lng": -96.7412397,
       "rutasQueParanAqui": [
         "RC09"
       ],
@@ -1117,10 +1117,10 @@
     },
     {
       "id": "RC09_REG_44",
-      "nombre": "CUAUHTÉMOC",
-      "nombreEN": "CUAUHTÉMOC",
-      "lat": 17.083119,
-      "lng": -96.743678,
+      "nombre": "Cuauhtémoc",
+      "nombreEN": "Cuauhtémoc",
+      "lat": 17.083023,
+      "lng": -96.7436341,
       "rutasQueParanAqui": [
         "RC09"
       ],
@@ -1129,8 +1129,8 @@
     },
     {
       "id": "RC09_REG_45",
-      "nombre": "LA PEPSI",
-      "nombreEN": "LA PEPSI",
+      "nombre": "Naga'nda (La Pepsi)",
+      "nombreEN": "Naga'nda (La Pepsi)",
       "lat": 17.086299,
       "lng": -96.745043,
       "rutasQueParanAqui": [
@@ -1141,10 +1141,10 @@
     },
     {
       "id": "RC09_REG_46",
-      "nombre": "8 NORTE",
-      "nombreEN": "8 NORTE",
-      "lat": 17.087597,
-      "lng": -96.74562,
+      "nombre": "8 Norte",
+      "nombreEN": "8 Norte",
+      "lat": 17.0873904,
+      "lng": -96.7455193,
       "rutasQueParanAqui": [
         "RC09"
       ],
@@ -1153,10 +1153,10 @@
     },
     {
       "id": "RC09_REG_47",
-      "nombre": "EX HACIENDA SANTA ROSA",
-      "nombreEN": "EX HACIENDA SANTA ROSA",
-      "lat": 17.09056,
-      "lng": -96.746838,
+      "nombre": "Niidxi",
+      "nombreEN": "Niidxi",
+      "lat": 17.0904838,
+      "lng": -96.7467746,
       "rutasQueParanAqui": [
         "RC09"
       ],
@@ -1165,8 +1165,8 @@
     },
     {
       "id": "RC09_REG_48",
-      "nombre": "BASE FRACC. PUNTA VIZCAYA",
-      "nombreEN": "BASE FRACC. PUNTA VIZCAYA",
+      "nombre": "Base El Rosario Punta Vizcaya",
+      "nombreEN": "Base El Rosario Punta Vizcaya",
       "lat": 17.036879,
       "lng": -96.6902,
       "rutasQueParanAqui": [
@@ -1177,8 +1177,8 @@
     },
     {
       "id": "RC09_REG_49",
-      "nombre": "TLAXIACO",
-      "nombreEN": "TLAXIACO",
+      "nombre": "Tlaxiaco",
+      "nombreEN": "Tlaxiaco",
       "lat": 17.039318,
       "lng": -96.69281,
       "rutasQueParanAqui": [
@@ -1189,8 +1189,8 @@
     },
     {
       "id": "RC09_REG_50",
-      "nombre": "TEJUPAN",
-      "nombreEN": "TEJUPAN",
+      "nombre": "Tejupan",
+      "nombreEN": "Tejupan",
       "lat": 17.04103,
       "lng": -96.692673,
       "rutasQueParanAqui": [
@@ -10952,314 +10952,5 @@
       ]
     ]
   },
-  "horarios": [
-    {
-      "paradaId": "RC09_IDA_01",
-      "horariosLV": [
-        "06:00",
-        "06:30",
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00",
-        "15:30",
-        "16:00",
-        "16:30",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00",
-        "20:30",
-        "21:00",
-        "21:30",
-        "22:00"
-      ],
-      "horariosSab": [
-        "06:00",
-        "07:00",
-        "08:00",
-        "09:00",
-        "10:00",
-        "11:00",
-        "12:00",
-        "13:00",
-        "14:00",
-        "15:00",
-        "16:00",
-        "17:00",
-        "18:00",
-        "19:00",
-        "20:00",
-        "21:00",
-        "22:00"
-      ],
-      "horariosDom": [
-        "06:00",
-        "07:00",
-        "08:00",
-        "09:00",
-        "10:00",
-        "11:00",
-        "12:00",
-        "13:00",
-        "14:00",
-        "15:00",
-        "16:00",
-        "17:00",
-        "18:00",
-        "19:00",
-        "20:00",
-        "21:00",
-        "22:00"
-      ],
-      "servicioGratuito": false
-    },
-    {
-      "paradaId": "RC09_IDA_49",
-      "horariosLV": [
-        "06:00",
-        "06:30",
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00",
-        "15:30",
-        "16:00",
-        "16:30",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00",
-        "20:30",
-        "21:00",
-        "21:30",
-        "22:00"
-      ],
-      "horariosSab": [
-        "06:00",
-        "07:00",
-        "08:00",
-        "09:00",
-        "10:00",
-        "11:00",
-        "12:00",
-        "13:00",
-        "14:00",
-        "15:00",
-        "16:00",
-        "17:00",
-        "18:00",
-        "19:00",
-        "20:00",
-        "21:00",
-        "22:00"
-      ],
-      "horariosDom": [
-        "06:00",
-        "07:00",
-        "08:00",
-        "09:00",
-        "10:00",
-        "11:00",
-        "12:00",
-        "13:00",
-        "14:00",
-        "15:00",
-        "16:00",
-        "17:00",
-        "18:00",
-        "19:00",
-        "20:00",
-        "21:00",
-        "22:00"
-      ],
-      "servicioGratuito": false
-    },
-    {
-      "paradaId": "RC09_REG_01",
-      "horariosLV": [
-        "06:00",
-        "06:30",
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00",
-        "15:30",
-        "16:00",
-        "16:30",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00",
-        "20:30",
-        "21:00",
-        "21:30",
-        "22:00"
-      ],
-      "horariosSab": [
-        "06:00",
-        "07:00",
-        "08:00",
-        "09:00",
-        "10:00",
-        "11:00",
-        "12:00",
-        "13:00",
-        "14:00",
-        "15:00",
-        "16:00",
-        "17:00",
-        "18:00",
-        "19:00",
-        "20:00",
-        "21:00",
-        "22:00"
-      ],
-      "horariosDom": [
-        "06:00",
-        "07:00",
-        "08:00",
-        "09:00",
-        "10:00",
-        "11:00",
-        "12:00",
-        "13:00",
-        "14:00",
-        "15:00",
-        "16:00",
-        "17:00",
-        "18:00",
-        "19:00",
-        "20:00",
-        "21:00",
-        "22:00"
-      ],
-      "servicioGratuito": false
-    },
-    {
-      "paradaId": "RC09_REG_50",
-      "horariosLV": [
-        "06:00",
-        "06:30",
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00",
-        "15:30",
-        "16:00",
-        "16:30",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00",
-        "20:30",
-        "21:00",
-        "21:30",
-        "22:00"
-      ],
-      "horariosSab": [
-        "06:00",
-        "07:00",
-        "08:00",
-        "09:00",
-        "10:00",
-        "11:00",
-        "12:00",
-        "13:00",
-        "14:00",
-        "15:00",
-        "16:00",
-        "17:00",
-        "18:00",
-        "19:00",
-        "20:00",
-        "21:00",
-        "22:00"
-      ],
-      "horariosDom": [
-        "06:00",
-        "07:00",
-        "08:00",
-        "09:00",
-        "10:00",
-        "11:00",
-        "12:00",
-        "13:00",
-        "14:00",
-        "15:00",
-        "16:00",
-        "17:00",
-        "18:00",
-        "19:00",
-        "20:00",
-        "21:00",
-        "22:00"
-      ],
-      "servicioGratuito": false
-    }
-  ]
+  "horarios": []
 }

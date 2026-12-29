@@ -13,8 +13,8 @@
       "id": "RA19_IDA_01",
       "nombre": "Yuroo Viguera",
       "nombreEN": "Yuroo Viguera",
-      "lat": 17.12633073106661,
-      "lng": -96.76818950127665,
+      "lat": 17.1263038,
+      "lng": -96.768185,
       "rutasQueParanAqui": [
         "RA19"
       ],
@@ -83,8 +83,8 @@
     },
     {
       "id": "RA19_IDA_07",
-      "nombre": "San Agustin",
-      "nombreEN": "San Agustin",
+      "nombre": "San Agustín",
+      "nombreEN": "San Agustín",
       "lat": 17.16649571757397,
       "lng": -96.78732158638084,
       "rutasQueParanAqui": [
@@ -191,8 +191,8 @@
     },
     {
       "id": "RA19_IDA_16",
-      "nombre": "PIMO",
-      "nombreEN": "PIMO",
+      "nombre": "Pimo",
+      "nombreEN": "Pimo",
       "lat": 17.239871154291293,
       "lng": -96.82569748964586,
       "rutasQueParanAqui": [
@@ -407,8 +407,8 @@
     },
     {
       "id": "RA19_REG_10",
-      "nombre": "PIMO",
-      "nombreEN": "PIMO",
+      "nombre": "Pimo",
+      "nombreEN": "Pimo",
       "lat": 17.23942049763126,
       "lng": -96.82517471437568,
       "rutasQueParanAqui": [
@@ -431,8 +431,8 @@
     },
     {
       "id": "RA19_REG_12",
-      "nombre": "APASCO",
-      "nombreEN": "APASCO",
+      "nombre": "Apasco",
+      "nombreEN": "Apasco",
       "lat": 17.237293506539604,
       "lng": -96.82134396346656,
       "rutasQueParanAqui": [
@@ -503,8 +503,8 @@
     },
     {
       "id": "RA19_REG_18",
-      "nombre": "Agustin de Iturbide",
-      "nombreEN": "Agustin de Iturbide",
+      "nombre": "Agustín de Iturbide",
+      "nombreEN": "Agustín de Iturbide",
       "lat": 17.201477983191012,
       "lng": -96.7937249062668,
       "rutasQueParanAqui": [
@@ -539,8 +539,8 @@
     },
     {
       "id": "RA19_REG_21",
-      "nombre": "La capellania",
-      "nombreEN": "La capellania",
+      "nombre": "La Capellanía",
+      "nombreEN": "La Capellanía",
       "lat": 17.18094923488976,
       "lng": -96.790242559344,
       "rutasQueParanAqui": [
@@ -563,8 +563,8 @@
     },
     {
       "id": "RA19_REG_23",
-      "nombre": "San Agustin",
-      "nombreEN": "San Agustin",
+      "nombre": "San Agustín",
+      "nombreEN": "San Agustín",
       "lat": 17.165744058845945,
       "lng": -96.78736797253063,
       "rutasQueParanAqui": [
