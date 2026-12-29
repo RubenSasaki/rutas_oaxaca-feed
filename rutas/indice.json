@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-29-ra08",
-  "generatedAt": "2026-12-29T16:32:02.454458Z",
+  "version": "2026-12-29-rc05",
+  "generatedAt": "2026-12-29T16:32:05.421379Z",
   "rutas": [
     {
       "id": "RC01",
@@ -52,11 +52,12 @@
     },
     {
       "id": "RC05",
-      "version": "2026-07-07-64",
+      "version": "2026-12-29-rc05-78",
       "nombre": "XUUJX",
       "color": "#287B71",
       "activa": true,
-      "temporal": false
+      "temporal": false,
+      "sha256": "2be2fee756f311986a1d206ecbef18a0ac16dd3fa304abb689acbc1f43fc1587"
     },
     {
       "id": "RC06",
