@@ -26,8 +26,8 @@ HEX_COLOR = re.compile(r"^#[0-9A-Fa-f]{6}$")
 TIME = re.compile(r"^(?:[01]\d|2[0-3]):[0-5]\d$")
 MAX_NEW_JUMP_METERS = 3000.0
 NEW_STOP_ID = re.compile(r"^(?P<route>[A-Z0-9]+)_(?P<direction>IDA|REG)_(?P<number>0[1-9]|[1-9]\d+)$")
-RT01_BASE_SHA256 = "c032544fa77f9e8f4fd51a74ce460ecca13c6d91407c877bc243294fb051ab45"
-RT01_EDITORIAL_SHA256 = "6b73e715b7d73a15ce03721efd09b59a4de5874067c1fb458ac59502db92db76"
+RT01_BASE_SHA256 = "6b73e715b7d73a15ce03721efd09b59a4de5874067c1fb458ac59502db92db76"
+RT01_EDITORIAL_SHA256 = "c5c1515d679a1ea8b9388f7b46aefcab53e5c8c85abc9ee3b70d96fc108ebad7"
 NEW_ROUTE_TYPES = {"binnibus", "camion", "colectivo", "foraneo", "mototaxi", "taxi"}
 ROUTE_KEYS = {
     "id", "nombre", "nombreEN", "origen", "origenEN", "destino", "destinoEN",

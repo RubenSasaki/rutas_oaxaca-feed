@@ -2,734 +2,734 @@
   "id": "RA07",
   "nombre": "UXACHA",
   "nombreEN": "UXACHA",
-  "origen": "GUADALUPE VICTORIA 2DA SECCIÓN",
-  "origenEN": "GUADALUPE VICTORIA 2DA SECCIÓN",
-  "destino": "COLONIA MOCTEZUMA",
-  "destinoEN": "COLONIA MOCTEZUMA",
+  "origen": "Colonia Moctezuma",
+  "origenEN": "Colonia Moctezuma",
+  "destino": "Guadalupe Victoria 2da Sección",
+  "destinoEN": "Guadalupe Victoria 2da Sección",
   "color": "#EF8538",
-  "tipo": "citibus",
+  "tipo": "binnibus",
   "esGratuita": false,
-  "notaEspecial": "Ruta generada desde GeoJSON actualizado. Horario de servicio de lunes a viernes de 06:00 a 22:00; sábado y domingo sin horario cargado. Horarios referenciales sujetos a validación en campo.",
+  "notaEspecial": null,
   "paradas": [
     {
       "id": "RA07_IDA_01",
-      "nombre": "CUAUHTÉMOC",
-      "nombreEN": "CUAUHTÉMOC",
-      "lat": 17.058062,
-      "lng": -96.756542,
+      "nombre": "Base Col. Moctezuma",
+      "nombreEN": "Base Col. Moctezuma",
+      "lat": 17.057896,
+      "lng": -96.75911,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_02",
-      "nombre": "BASE COLONIA MOCTEZUMA",
-      "nombreEN": "BASE COLONIA MOCTEZUMA",
-      "lat": 17.057896,
-      "lng": -96.75911,
+      "nombre": "Cuauhtémoc",
+      "nombreEN": "Cuauhtémoc",
+      "lat": 17.058062,
+      "lng": -96.756542,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_03",
-      "nombre": "ESC. SEC. TEC. 106",
-      "nombreEN": "ESC. SEC. TEC. 106",
+      "nombre": "Esc. Sec. Téc. N.° 106",
+      "nombreEN": "Esc. Sec. Téc. N.° 106",
       "lat": 17.058548,
       "lng": -96.753962,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_04",
-      "nombre": "REFORMA",
-      "nombreEN": "REFORMA",
+      "nombre": "Reforma",
+      "nombreEN": "Reforma",
       "lat": 17.059067,
       "lng": -96.750522,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_05",
-      "nombre": "ARBOLEADAS DEL VALLE",
-      "nombreEN": "ARBOLEADAS DEL VALLE",
+      "nombre": "Arboledas del Valle",
+      "nombreEN": "Arboledas del Valle",
       "lat": 17.059168,
       "lng": -96.749568,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_06",
-      "nombre": "SIDERITA",
-      "nombreEN": "SIDERITA",
+      "nombre": "Siderita",
+      "nombreEN": "Siderita",
       "lat": 17.058689,
       "lng": -96.747615,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_07",
-      "nombre": "MONTE ALBÁN",
-      "nombreEN": "MONTE ALBÁN",
-      "lat": 17.060156,
-      "lng": -96.744869,
+      "nombre": "Monte Albán",
+      "nombreEN": "Monte Albán",
+      "lat": 17.060322,
+      "lng": -96.744892,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_08",
-      "nombre": "AV. MEXICAPAN",
-      "nombreEN": "AV. MEXICAPAN",
-      "lat": 17.058644,
-      "lng": -96.743109,
+      "nombre": "Av. Mexicapan",
+      "nombreEN": "Av. Mexicapan",
+      "lat": 17.058641,
+      "lng": -96.743107,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_09",
-      "nombre": "SIERRA JUÁREZ",
-      "nombreEN": "SIERRA JUÁREZ",
+      "nombre": "Sierra Juárez",
+      "nombreEN": "Sierra Juárez",
       "lat": 17.061022,
       "lng": -96.740254,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_10",
-      "nombre": "VALERIO TRUJANO",
-      "nombreEN": "VALERIO TRUJANO",
-      "lat": 17.061338,
-      "lng": -96.737136,
+      "nombre": "Valerio Trujano",
+      "nombreEN": "Valerio Trujano",
+      "lat": 17.061339,
+      "lng": -96.737135,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_11",
-      "nombre": "DE MERCADERES",
-      "nombreEN": "DE MERCADERES",
+      "nombre": "De Mercaderes",
+      "nombreEN": "De Mercaderes",
       "lat": 17.059268,
-      "lng": -96.735817,
+      "lng": -96.735815,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_12",
-      "nombre": "CENTRAL DE ABASTOS",
-      "nombreEN": "CENTRAL DE ABASTOS",
+      "nombre": "Central de Abastos",
+      "nombreEN": "Central de Abastos",
       "lat": 17.060504,
-      "lng": -96.733936,
+      "lng": -96.733935,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_13",
-      "nombre": "GUADALUPE VICTORIA",
-      "nombreEN": "GUADALUPE VICTORIA",
-      "lat": 17.061149,
-      "lng": -96.732159,
+      "nombre": "Guadalupe Victoria",
+      "nombreEN": "Guadalupe Victoria",
+      "lat": 17.0611513,
+      "lng": -96.7321586,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_14",
-      "nombre": "MIER Y TERÁN",
-      "nombreEN": "MIER Y TERÁN",
-      "lat": 17.061025,
-      "lng": -96.729962,
+      "nombre": "Mier y Terán",
+      "nombreEN": "Mier y Terán",
+      "lat": 17.0610318,
+      "lng": -96.7299616,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_15",
-      "nombre": "MIGUEL HIDALGO",
-      "nombreEN": "MIGUEL HIDALGO",
-      "lat": 17.061633,
-      "lng": -96.728595,
+      "nombre": "Miguel Hidalgo",
+      "nombreEN": "Miguel Hidalgo",
+      "lat": 17.0616192,
+      "lng": -96.7286031,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_16",
-      "nombre": "MORELOS",
-      "nombreEN": "MORELOS",
-      "lat": 17.063472,
-      "lng": -96.728219,
+      "nombre": "Morelos",
+      "nombreEN": "Morelos",
+      "lat": 17.0634716,
+      "lng": -96.7282178,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_17",
-      "nombre": "ASILO LOS TAMAYO",
-      "nombreEN": "ASILO LOS TAMAYO",
-      "lat": 17.066604,
-      "lng": -96.72763,
+      "nombre": "Asilo los Tamayo",
+      "nombreEN": "Asilo los Tamayo",
+      "lat": 17.0666038,
+      "lng": -96.7276187,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_18",
-      "nombre": "ESCALERAS AL FORTÍN",
-      "nombreEN": "ESCALERAS AL FORTÍN",
-      "lat": 17.067951,
-      "lng": -96.727443,
+      "nombre": "Escaleras al Fortín",
+      "nombreEN": "Escaleras al Fortín",
+      "lat": 17.067952,
+      "lng": -96.727447,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_19",
-      "nombre": "FAUSTINO G. OLIVERA",
-      "nombreEN": "FAUSTINO G. OLIVERA",
-      "lat": 17.070167,
-      "lng": -96.727549,
+      "nombre": "Faustino G. Olivera",
+      "nombreEN": "Faustino G. Olivera",
+      "lat": 17.0701664,
+      "lng": -96.7275443,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_20",
-      "nombre": "NIÑOS HÉROES DE CHAPULTEPEC",
-      "nombreEN": "NIÑOS HÉROES DE CHAPULTEPEC",
-      "lat": 17.072474,
-      "lng": -96.727053,
+      "nombre": "Niños Héroes de Chapultepec",
+      "nombreEN": "Niños Héroes de Chapultepec",
+      "lat": 17.072477,
+      "lng": -96.7270547,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_21",
-      "nombre": "CENTRO DE SALUD URBANO N°2",
-      "nombreEN": "CENTRO DE SALUD URBANO N°2",
+      "nombre": "Centro de Salud Urbano N.° 2",
+      "nombreEN": "Centro de Salud Urbano N.° 2",
       "lat": 17.074095,
       "lng": -96.726346,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_22",
-      "nombre": "RIO NILO",
-      "nombreEN": "RIO NILO",
+      "nombre": "Río Nilo",
+      "nombreEN": "Río Nilo",
       "lat": 17.077485,
       "lng": -96.726035,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_23",
-      "nombre": "RIO PAPALOAPAN",
-      "nombreEN": "RIO PAPALOAPAN",
+      "nombre": "Río Papaloapan",
+      "nombreEN": "Río Papaloapan",
       "lat": 17.080079,
       "lng": -96.726869,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_24",
-      "nombre": "FRACCIONAMIENTO POZAS ARCAS",
-      "nombreEN": "FRACCIONAMIENTO POZAS ARCAS",
+      "nombre": "Fraccionamiento Pozas Arcas",
+      "nombreEN": "Fraccionamiento Pozas Arcas",
       "lat": 17.081785,
       "lng": -96.727014,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_25",
-      "nombre": "CEDROS",
-      "nombreEN": "CEDROS",
+      "nombre": "Cedros",
+      "nombreEN": "Cedros",
       "lat": 17.083456,
       "lng": -96.728765,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_26",
-      "nombre": "LAURELES",
-      "nombreEN": "LAURELES",
+      "nombre": "Laureles",
+      "nombreEN": "Laureles",
       "lat": 17.084346,
       "lng": -96.730142,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_27",
-      "nombre": "PIRINEOS",
-      "nombreEN": "PIRINEOS",
+      "nombre": "Pirineos",
+      "nombreEN": "Pirineos",
       "lat": 17.085675,
       "lng": -96.731766,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_28",
-      "nombre": "UNIDAD DEPORTIVA SABINO CRESPO",
-      "nombreEN": "UNIDAD DEPORTIVA SABINO CRESPO",
+      "nombre": "Unidad Deportiva Sabino Crespo",
+      "nombreEN": "Unidad Deportiva Sabino Crespo",
       "lat": 17.085596,
       "lng": -96.734283,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_29",
-      "nombre": "LOS ANDES",
-      "nombreEN": "LOS ANDES",
+      "nombre": "Los Andes",
+      "nombreEN": "Los Andes",
       "lat": 17.086679,
       "lng": -96.735364,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_30",
-      "nombre": "LOMA DE ENCINAL",
-      "nombreEN": "LOMA DE ENCINAL",
+      "nombre": "Loma de Encinal",
+      "nombreEN": "Loma de Encinal",
       "lat": 17.086566,
       "lng": -96.737588,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_31",
-      "nombre": "SAN MARCOS",
-      "nombreEN": "SAN MARCOS",
+      "nombre": "San Marcos",
+      "nombreEN": "San Marcos",
       "lat": 17.091645,
       "lng": -96.737748,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_IDA_32",
-      "nombre": "10 DE MARZO",
-      "nombreEN": "10 DE MARZO",
+      "nombre": "10 de Marzo",
+      "nombreEN": "10 de Marzo",
       "lat": 17.093585,
       "lng": -96.739269,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_REG_01",
-      "nombre": "SAN MARCOS",
-      "nombreEN": "SAN MARCOS",
+      "nombre": "San Marcos",
+      "nombreEN": "San Marcos",
       "lat": 17.091507,
       "lng": -96.737616,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_REG_02",
-      "nombre": "DEL FORTÍN",
-      "nombreEN": "DEL FORTÍN",
+      "nombre": "Del Fortín",
+      "nombreEN": "Del Fortín",
       "lat": 17.086955,
       "lng": -96.73776,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_REG_03",
-      "nombre": "LOS ANDES",
-      "nombreEN": "LOS ANDES",
+      "nombre": "Los Andes",
+      "nombreEN": "Los Andes",
       "lat": 17.086583,
       "lng": -96.735419,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_REG_04",
-      "nombre": "PICO DE ORIZABA",
-      "nombreEN": "PICO DE ORIZABA",
+      "nombre": "Pico de Orizaba",
+      "nombreEN": "Pico de Orizaba",
       "lat": 17.085445,
       "lng": -96.734498,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_REG_05",
-      "nombre": "PIRINEOS",
-      "nombreEN": "PIRINEOS",
+      "nombre": "Pirineos",
+      "nombreEN": "Pirineos",
       "lat": 17.085552,
       "lng": -96.731752,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_REG_06",
-      "nombre": "LAURELES",
-      "nombreEN": "LAURELES",
+      "nombre": "Laureles",
+      "nombreEN": "Laureles",
       "lat": 17.084237,
       "lng": -96.730166,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_REG_07",
-      "nombre": "CEDROS",
-      "nombreEN": "CEDROS",
+      "nombre": "Cedros",
+      "nombreEN": "Cedros",
       "lat": 17.083306,
       "lng": -96.728686,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_REG_08",
-      "nombre": "JACARANDAS",
-      "nombreEN": "JACARANDAS",
+      "nombre": "Jacarandas",
+      "nombreEN": "Jacarandas",
       "lat": 17.081665,
       "lng": -96.727111,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_REG_09",
-      "nombre": "RIO PAPALOAPAM",
-      "nombreEN": "RIO PAPALOAPAM",
+      "nombre": "Río Papaloapan",
+      "nombreEN": "Río Papaloapan",
       "lat": 17.080158,
       "lng": -96.727011,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_REG_10",
-      "nombre": "AEROLITOS",
-      "nombreEN": "AEROLITOS",
+      "nombre": "Aerolitos",
+      "nombreEN": "Aerolitos",
       "lat": 17.07788,
       "lng": -96.726199,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_REG_11",
-      "nombre": "VENUS",
-      "nombreEN": "VENUS",
+      "nombre": "Venus",
+      "nombreEN": "Venus",
       "lat": 17.074095,
       "lng": -96.726537,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_REG_12",
-      "nombre": "JOAQUÍN AMARO",
-      "nombreEN": "JOAQUÍN AMARO",
-      "lat": 17.072016,
-      "lng": -96.725882,
+      "nombre": "Joaquín Amaro",
+      "nombreEN": "Joaquín Amaro",
+      "lat": 17.072015,
+      "lng": -96.7258758,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_REG_13",
-      "nombre": "QUETZALCÓATL",
-      "nombreEN": "QUETZALCÓATL",
-      "lat": 17.068186,
-      "lng": -96.726518,
+      "nombre": "Quetzalcóatl",
+      "nombreEN": "Quetzalcóatl",
+      "lat": 17.0681844,
+      "lng": -96.7265457,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_REG_14",
-      "nombre": "MANUEL BRAVO",
-      "nombreEN": "MANUEL BRAVO",
-      "lat": 17.065382,
-      "lng": -96.726938,
+      "nombre": "Manuel Bravo",
+      "nombreEN": "Manuel Bravo",
+      "lat": 17.0653835,
+      "lng": -96.7269346,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_REG_15",
-      "nombre": "INDEPENDENCIA",
-      "nombreEN": "INDEPENDENCIA",
-      "lat": 17.062653,
-      "lng": -96.727507,
+      "nombre": "Independencia",
+      "nombreEN": "Independencia",
+      "lat": 17.0626493,
+      "lng": -96.7275048,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_REG_16",
-      "nombre": "VALERIO TRUJANO",
-      "nombreEN": "VALERIO TRUJANO",
-      "lat": 17.060723,
-      "lng": -96.727942,
+      "nombre": "Valerio Trujano",
+      "nombreEN": "Valerio Trujano",
+      "lat": 17.0607217,
+      "lng": -96.7279417,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_REG_17",
-      "nombre": "DÍAZ ORDAZ",
-      "nombreEN": "DÍAZ ORDAZ",
-      "lat": 17.059935,
-      "lng": -96.728934,
+      "nombre": "Díaz Ordaz",
+      "nombreEN": "Díaz Ordaz",
+      "lat": 17.0599377,
+      "lng": -96.7289348,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_REG_18",
-      "nombre": "GUADALUPE VICTORIA",
-      "nombreEN": "GUADALUPE VICTORIA",
-      "lat": 17.060573,
-      "lng": -96.732024,
+      "nombre": "Guadalupe Victoria",
+      "nombreEN": "Guadalupe Victoria",
+      "lat": 17.0605721,
+      "lng": -96.7320233,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_REG_19",
-      "nombre": "CENTRAL DE ABASTOS",
-      "nombreEN": "CENTRAL DE ABASTOS",
+      "nombre": "Central de Abastos",
+      "nombreEN": "Central de Abastos",
       "lat": 17.059774,
-      "lng": -96.735337,
+      "lng": -96.735336,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_REG_20",
-      "nombre": "PUENTE VALERIO TRUJANO",
-      "nombreEN": "PUENTE VALERIO TRUJANO",
+      "nombre": "Puente Valerio Trujano",
+      "nombreEN": "Puente Valerio Trujano",
       "lat": 17.061526,
       "lng": -96.737076,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_REG_21",
-      "nombre": "SIERRA JUÁREZ",
-      "nombreEN": "SIERRA JUÁREZ",
+      "nombre": "Sierra Juárez",
+      "nombreEN": "Sierra Juárez",
       "lat": 17.061316,
       "lng": -96.740085,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_REG_22",
-      "nombre": "AV. MEXICAPAN",
-      "nombreEN": "AV. MEXICAPAN",
-      "lat": 17.05874,
-      "lng": -96.74295,
+      "nombre": "Av. Mexicapan",
+      "nombreEN": "Av. Mexicapan",
+      "lat": 17.058743,
+      "lng": -96.742951,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_REG_23",
-      "nombre": "MONTE ALBÁN",
-      "nombreEN": "MONTE ALBÁN",
+      "nombre": "Monte Albán",
+      "nombreEN": "Monte Albán",
       "lat": 17.059836,
       "lng": -96.744055,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_REG_24",
-      "nombre": "GUELAGUETZA",
-      "nombreEN": "GUELAGUETZA",
+      "nombre": "Guelaguetza",
+      "nombreEN": "Guelaguetza",
       "lat": 17.058794,
       "lng": -96.747543,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_REG_25",
-      "nombre": "{ARBOLEDAS DEL VALLE",
-      "nombreEN": "{ARBOLEDAS DEL VALLE",
+      "nombre": "Arboledas del Valle",
+      "nombreEN": "Arboledas del Valle",
       "lat": 17.059254,
       "lng": -96.749794,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_REG_26",
-      "nombre": "ESC. SEC. TEC. N° 106",
-      "nombreEN": "ESC. SEC. TEC. N° 106",
+      "nombre": "Esc. Sec. Téc. N.° 106",
+      "nombreEN": "Esc. Sec. Téc. N.° 106",
       "lat": 17.05878,
       "lng": -96.753439,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_REG_27",
-      "nombre": "NETZAHUALCÓYOTL",
-      "nombreEN": "NETZAHUALCÓYOTL",
+      "nombre": "Netzahualcóyotl",
+      "nombreEN": "Netzahualcóyotl",
       "lat": 17.058118,
       "lng": -96.756368,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA07_REG_28",
-      "nombre": "BASE COLONIA MOCTEZUMA",
-      "nombreEN": "BASE COLONIA MOCTEZUMA",
+      "nombre": "Base Col. Moctezuma",
+      "nombreEN": "Base Col. Moctezuma",
       "lat": 17.057896,
       "lng": -96.75911,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA07"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     }
   ],
   "trayecto": [
@@ -1880,6 +1880,62 @@
     [
       17.093564,
       -96.739319
+    ],
+    [
+      17.093564,
+      -96.739319
+    ],
+    [
+      17.09347294,
+      -96.73924658
+    ],
+    [
+      17.09320599,
+      -96.73909383
+    ],
+    [
+      17.09306045,
+      -96.73898473
+    ],
+    [
+      17.09284248,
+      -96.73882134
+    ],
+    [
+      17.092636,
+      -96.738676
+    ],
+    [
+      17.092536,
+      -96.738625
+    ],
+    [
+      17.09238399,
+      -96.73855296
+    ],
+    [
+      17.092233,
+      -96.738498
+    ],
+    [
+      17.092115,
+      -96.738483
+    ],
+    [
+      17.0919915,
+      -96.73843383
+    ],
+    [
+      17.091876,
+      -96.738359
+    ],
+    [
+      17.09177036,
+      -96.73813463
+    ],
+    [
+      17.09165489,
+      -96.73786612
     ],
     [
       17.091601,
@@ -4239,6 +4295,62 @@
     ],
     "regreso": [
       [
+        17.093564,
+        -96.739319
+      ],
+      [
+        17.09347294,
+        -96.73924658
+      ],
+      [
+        17.09320599,
+        -96.73909383
+      ],
+      [
+        17.09306045,
+        -96.73898473
+      ],
+      [
+        17.09284248,
+        -96.73882134
+      ],
+      [
+        17.092636,
+        -96.738676
+      ],
+      [
+        17.092536,
+        -96.738625
+      ],
+      [
+        17.09238399,
+        -96.73855296
+      ],
+      [
+        17.092233,
+        -96.738498
+      ],
+      [
+        17.092115,
+        -96.738483
+      ],
+      [
+        17.0919915,
+        -96.73843383
+      ],
+      [
+        17.091876,
+        -96.738359
+      ],
+      [
+        17.09177036,
+        -96.73813463
+      ],
+      [
+        17.09165489,
+        -96.73786612
+      ],
+      [
         17.091601,
         -96.737727
       ],
@@ -5444,170 +5556,5 @@
       ]
     ]
   },
-  "horarios": [
-    {
-      "paradaId": "RA07_IDA_01",
-      "horariosLV": [
-        "06:00",
-        "06:30",
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00",
-        "15:30",
-        "16:00",
-        "16:30",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00",
-        "20:30",
-        "21:00",
-        "21:30",
-        "22:00"
-      ],
-      "horariosSab": [],
-      "horariosDom": [],
-      "servicioGratuito": false
-    },
-    {
-      "paradaId": "RA07_IDA_32",
-      "horariosLV": [
-        "06:00",
-        "06:30",
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00",
-        "15:30",
-        "16:00",
-        "16:30",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00",
-        "20:30",
-        "21:00",
-        "21:30",
-        "22:00"
-      ],
-      "horariosSab": [],
-      "horariosDom": [],
-      "servicioGratuito": false
-    },
-    {
-      "paradaId": "RA07_REG_01",
-      "horariosLV": [
-        "06:00",
-        "06:30",
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00",
-        "15:30",
-        "16:00",
-        "16:30",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00",
-        "20:30",
-        "21:00",
-        "21:30",
-        "22:00"
-      ],
-      "horariosSab": [],
-      "horariosDom": [],
-      "servicioGratuito": false
-    },
-    {
-      "paradaId": "RA07_REG_28",
-      "horariosLV": [
-        "06:00",
-        "06:30",
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00",
-        "15:30",
-        "16:00",
-        "16:30",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00",
-        "20:30",
-        "21:00",
-        "21:30",
-        "22:00"
-      ],
-      "horariosSab": [],
-      "horariosDom": [],
-      "servicioGratuito": false
-    }
-  ]
+  "horarios": []
 }

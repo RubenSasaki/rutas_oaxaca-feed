@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-29-catalogo-paradas",
-  "generatedAt": "2026-12-29T16:32:17.003947Z",
+  "version": "2026-12-29-arreglo-app",
+  "generatedAt": "2026-12-29T17:20:40.871821Z",
   "rutas": [
     {
       "id": "RC01",
@@ -31,12 +31,12 @@
     },
     {
       "id": "RT01",
-      "version": "2026-12-29-rt01-70",
+      "version": "2026-12-29-rt01-b-70",
       "nombre": "KAYAAL",
       "color": "#9D2449",
       "activa": true,
       "temporal": false,
-      "sha256": "6b73e715b7d73a15ce03721efd09b59a4de5874067c1fb458ac59502db92db76"
+      "sha256": "c5c1515d679a1ea8b9388f7b46aefcab53e5c8c85abc9ee3b70d96fc108ebad7"
     },
     {
       "id": "RT05",
@@ -57,21 +57,21 @@
     },
     {
       "id": "RC05",
-      "version": "2026-12-29-rc05-78",
+      "version": "2026-12-29-rc05-b-78",
       "nombre": "XUUJX",
       "color": "#287B71",
       "activa": true,
       "temporal": false,
-      "sha256": "2be2fee756f311986a1d206ecbef18a0ac16dd3fa304abb689acbc1f43fc1587"
+      "sha256": "9f9f103eb00caf707774da746f85fb595313f6ddecd0cc2a527ad9698046ff77"
     },
     {
       "id": "RC06",
-      "version": "2026-12-29-rc06-114",
+      "version": "2026-12-29-rc06-b-114",
       "nombre": "MONDOK",
       "color": "#5184C3",
       "activa": true,
       "temporal": false,
-      "sha256": "c2f6d0c23ec37c7895644e19fc620bc4f59ce554b3a292c378bdbdcee0e62a29"
+      "sha256": "4f2a1e4122ea7f0f398a25eff59787d7639a045d6d27420ed8a76ee4e4ff6be8"
     },
     {
       "id": "RC07",
@@ -84,12 +84,12 @@
     },
     {
       "id": "RC08",
-      "version": "2026-12-29-rc08-107",
+      "version": "2026-12-29-rc08-b-107",
       "nombre": "RUJA",
       "color": "#BB5817",
       "activa": true,
       "temporal": false,
-      "sha256": "40349374bfb2eaef405cfc8ff8fe69bb1f2ce265457f51d2d1bcebb2f276a125"
+      "sha256": "d87fc2c05556bb3a334b16ffc33b13f7532bc8d548dc518ba5bc2fb1b75622f5"
     },
     {
       "id": "RC09",
@@ -165,12 +165,12 @@
     },
     {
       "id": "RA03",
-      "version": "2026-12-29-ra03-64",
+      "version": "2026-12-29-ra03-b-64",
       "nombre": "LADXIDÓ",
       "color": "#F8A71F",
       "activa": true,
       "temporal": false,
-      "sha256": "259b85233abe6b68dd6ebd5d5718311075f5b92202820225ae12cc3b05052c21"
+      "sha256": "5991ba1ba6b35e830ea4550f82fcabc51753a38165ca1fda6ad282836f401e83"
     },
     {
       "id": "RA04",
@@ -201,20 +201,21 @@
     },
     {
       "id": "RA07",
-      "version": "2026-07-08-60",
+      "version": "2026-12-29-ra07-b-60",
       "nombre": "UXACHA",
       "color": "#EF8538",
       "activa": true,
-      "temporal": false
+      "temporal": false,
+      "sha256": "492f310c8adb758f1e0c4ba307f506c52a39fe1290102acb296e044d41039d5c"
     },
     {
       "id": "RA08",
-      "version": "2026-12-29-ra08-112",
+      "version": "2026-12-29-ra08-b-112",
       "nombre": "KOO",
       "color": "#016069",
       "activa": true,
       "temporal": false,
-      "sha256": "6ed1e9f253e25a4ca78f7105ea465860e4cd43dd8bee1105b123385bf427fd38"
+      "sha256": "b0fa1dfb5bd1fa42feb7b8581595c46cf1e7c214dd56e3c75cc151f788490408"
     },
     {
       "id": "RA10",
@@ -337,12 +338,12 @@
     },
     {
       "id": "RA01",
-      "version": "2026-12-29-ra01-66",
+      "version": "2026-12-29-ra01-b-66",
       "nombre": "JNÒN",
       "color": "#B52A4E",
       "activa": true,
       "temporal": false,
-      "sha256": "896b119d0b049ff20113012f3f73fd9da391c3b88c252a8e602dca46f0211c7c"
+      "sha256": "176c27431a19938c9c658f63424f2c2fa645f1eff2268cec17daf1ce8da16aeb"
     }
   ]
 }
