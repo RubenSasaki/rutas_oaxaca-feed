@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-27-nombre-rc14",
-  "generatedAt": "2026-12-28T05:54:07.534140Z",
+  "version": "2026-12-29-ra01",
+  "generatedAt": "2026-12-29T16:31:56.558934Z",
   "rutas": [
     {
       "id": "RC01",
@@ -305,6 +305,15 @@
       "color": "#59b038",
       "activa": true,
       "temporal": false
+    },
+    {
+      "id": "RA01",
+      "version": "2026-12-29-ra01-66",
+      "nombre": "JNÒN",
+      "color": "#B52A4E",
+      "activa": true,
+      "temporal": false,
+      "sha256": "896b119d0b049ff20113012f3f73fd9da391c3b88c252a8e602dca46f0211c7c"
     }
   ]
 }
