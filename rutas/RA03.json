@@ -1,4449 +1,4848 @@
 {
   "id": "RA03",
   "nombre": "LADXIDÓ",
-  "nombreEN": "LADXIDÓ",
-  "origen": "YUROO PARQUE DEL AMOR",
-  "origenEN": "YUROO PARQUE DEL AMOR",
-  "destino": "DE AZUCENA CAMINO A HUAYÁPAM",
-  "destinoEN": "DE AZUCENA CAMINO A HUAYÁPAM",
+  "nombreEN": null,
+  "origen": "Yuroo Parque del Amor Ladxidó",
+  "origenEN": null,
+  "destino": "Huayápam",
+  "destinoEN": null,
   "color": "#F8A71F",
-  "tipo": "citibus",
+  "tipo": "binnibus",
   "esGratuita": false,
-  "notaEspecial": "Ruta generada desde GeoJSON actualizado. Horario de servicio de lunes a viernes de 06:00 a 22:00; sábado y domingo sin horario cargado. Horarios referenciales sujetos a validación en campo.",
+  "notaEspecial": null,
   "paradas": [
     {
       "id": "RA03_IDA_01",
-      "nombre": "CFE PERIFÉRICO",
-      "nombreEN": "CFE PERIFÉRICO",
-      "lat": 17.050993,
-      "lng": -96.72508,
+      "nombre": "Yuroo Parque del Amor Ladxidó",
+      "nombreEN": "Yuroo Parque del Amor Ladxidó",
+      "lat": 17.0505459,
+      "lng": -96.7291035,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_IDA_02",
-      "nombre": "XICOTÉNCATL",
-      "nombreEN": "XICOTÉNCATL",
-      "lat": 17.05156,
-      "lng": -96.722757,
+      "nombre": "CFE Periférico",
+      "nombreEN": "CFE Periférico",
+      "lat": 17.0509732,
+      "lng": -96.7251125,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_IDA_03",
-      "nombre": "EDUARDO MATA",
-      "nombreEN": "EDUARDO MATA",
-      "lat": 17.052248,
-      "lng": -96.720017,
+      "nombre": "Xicoténcatl",
+      "nombreEN": "Xicoténcatl",
+      "lat": 17.0515573,
+      "lng": -96.7227606,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_IDA_04",
-      "nombre": "CHEDRAUI PERIFÉRICO",
-      "nombreEN": "CHEDRAUI PERIFÉRICO",
-      "lat": 17.052998,
-      "lng": -96.717001,
+      "nombre": "Eduardo Mata",
+      "nombreEN": "Eduardo Mata",
+      "lat": 17.0522474,
+      "lng": -96.7200164,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_IDA_05",
-      "nombre": "LUIS G. URBINA",
-      "nombreEN": "LUIS G. URBINA",
-      "lat": 17.055592,
-      "lng": -96.712857,
+      "nombre": "Chedraui Periférico",
+      "nombreEN": "Chedraui Periférico",
+      "lat": 17.0530087,
+      "lng": -96.7170033,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_IDA_06",
-      "nombre": "MIGUEL HIDALGO",
-      "nombreEN": "MIGUEL HIDALGO",
-      "lat": 17.058275,
-      "lng": -96.712656,
+      "nombre": "Luis G. Urbina",
+      "nombreEN": "Luis G. Urbina",
+      "lat": 17.0555905,
+      "lng": -96.7128598,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_IDA_07",
-      "nombre": "PROL. CALZADA DE LA REPÚBLICA",
-      "nombreEN": "PROL. CALZADA DE LA REPÚBLICA",
-      "lat": 17.059735,
-      "lng": -96.713087,
+      "nombre": "Miguel Hidalgo",
+      "nombreEN": "Miguel Hidalgo",
+      "lat": 17.0582716,
+      "lng": -96.7126568,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_IDA_08",
-      "nombre": "PANTEÓN GENERAL",
-      "nombreEN": "PANTEÓN GENERAL",
-      "lat": 17.062814,
-      "lng": -96.713983,
+      "nombre": "Prol. Calzada de la República",
+      "nombreEN": "Prol. Calzada de la República",
+      "lat": 17.0597353,
+      "lng": -96.7130888,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_IDA_09",
-      "nombre": "ESC. SEC. TEC. N° 6",
-      "nombreEN": "ESC. SEC. TEC. N° 6",
-      "lat": 17.066459,
-      "lng": -96.714023,
+      "nombre": "Panteón General",
+      "nombreEN": "Panteón General",
+      "lat": 17.0628124,
+      "lng": -96.7139888,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_IDA_10",
-      "nombre": "PRIV. ALIANZA",
-      "nombreEN": "PRIV. ALIANZA",
-      "lat": 17.067974,
-      "lng": -96.713833,
+      "nombre": "Esc. Sec. Téc. N.° 6",
+      "nombreEN": "Esc. Sec. Téc. N.° 6",
+      "lat": 17.0664657,
+      "lng": -96.7140732,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_IDA_11",
-      "nombre": "YUROO PARQUE DEL AMOR",
-      "nombreEN": "YUROO PARQUE DEL AMOR",
-      "lat": 17.050548,
-      "lng": -96.729103,
+      "nombre": "Priv. Alianza",
+      "nombreEN": "Priv. Alianza",
+      "lat": 17.0679738,
+      "lng": -96.7138343,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_IDA_12",
-      "nombre": "MANUEL RUIZ",
-      "nombreEN": "MANUEL RUIZ",
-      "lat": 17.070136,
-      "lng": -96.711683,
+      "nombre": "Manuel Ruiz",
+      "nombreEN": "Manuel Ruiz",
+      "lat": 17.0701365,
+      "lng": -96.7116851,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_IDA_13",
-      "nombre": "PERÚ",
-      "nombreEN": "PERÚ",
-      "lat": 17.069758,
-      "lng": -96.707911,
+      "nombre": "Perú",
+      "nombreEN": "Perú",
+      "lat": 17.0697583,
+      "lng": -96.7079082,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_IDA_14",
-      "nombre": "CD. DE LAS CANTERAS",
-      "nombreEN": "CD. DE LAS CANTERAS",
-      "lat": 17.069534,
-      "lng": -96.705169,
+      "nombre": "Cd. de las Canteras",
+      "nombreEN": "Cd. de las Canteras",
+      "lat": 17.0695332,
+      "lng": -96.7051668,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_IDA_15",
-      "nombre": "16 DE SEPTIEMBRE",
-      "nombreEN": "16 DE SEPTIEMBRE",
-      "lat": 17.06935,
-      "lng": -96.702344,
+      "nombre": "16 de Septiembre",
+      "nombreEN": "16 de Septiembre",
+      "lat": 17.0693406,
+      "lng": -96.7023454,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_IDA_16",
-      "nombre": "28° ZONA MILITAR",
-      "nombreEN": "28° ZONA MILITAR",
-      "lat": 17.069122,
-      "lng": -96.700162,
+      "nombre": "28° Zona Militar",
+      "nombreEN": "28° Zona Militar",
+      "lat": 17.0691214,
+      "lng": -96.7001605,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_IDA_17",
-      "nombre": "MACROPLAZA OAXACA",
-      "nombreEN": "MACROPLAZA OAXACA",
-      "lat": 17.068655,
-      "lng": -96.694637,
+      "nombre": "Macroplaza Oaxaca",
+      "nombreEN": "Macroplaza Oaxaca",
+      "lat": 17.0686524,
+      "lng": -96.6946367,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_IDA_18",
-      "nombre": "SIRACUZA",
-      "nombreEN": "SIRACUZA",
-      "lat": 17.068339,
-      "lng": -96.690922,
+      "nombre": "Siracuza",
+      "nombreEN": "Siracuza",
+      "lat": 17.0683414,
+      "lng": -96.6909203,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_IDA_19",
-      "nombre": "SAN DIEGO DE LOS HORNOS LA RAYA",
-      "nombreEN": "SAN DIEGO DE LOS HORNOS LA RAYA",
-      "lat": 17.066998,
-      "lng": -96.685459,
+      "nombre": "Niños Héroes",
+      "nombreEN": "Niños Héroes",
+      "lat": 17.065913,
+      "lng": -96.6819058,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_IDA_20",
-      "nombre": "NIÑOS HÉROES",
-      "nombreEN": "NIÑOS HÉROES",
-      "lat": 17.065915,
-      "lng": -96.681907,
+      "nombre": "Monumento a Juárez",
+      "nombreEN": "Monumento a Juárez",
+      "lat": 17.0654079,
+      "lng": -96.6801451,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_IDA_21",
-      "nombre": "SURCOS LARGOS",
-      "nombreEN": "SURCOS LARGOS",
-      "lat": 17.067057,
-      "lng": -96.677464,
+      "nombre": "Carretera a Ixtlán",
+      "nombreEN": "Carretera a Ixtlán",
+      "lat": 17.0658394,
+      "lng": -96.6788643,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_IDA_22",
-      "nombre": "ANTEQUERA",
-      "nombreEN": "ANTEQUERA",
-      "lat": 17.06949,
-      "lng": -96.674489,
+      "nombre": "Surcos Largos",
+      "nombreEN": "Surcos Largos",
+      "lat": 17.067056,
+      "lng": -96.6773614,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_IDA_23",
-      "nombre": "CAMINO REAL",
-      "nombreEN": "CAMINO REAL",
-      "lat": 17.072994,
-      "lng": -96.670198,
+      "nombre": "Antequera",
+      "nombreEN": "Antequera",
+      "lat": 17.069488,
+      "lng": -96.6744889,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_IDA_24",
-      "nombre": "ANTIGUO CAMINO A TLALIXTAC",
-      "nombreEN": "ANTIGUO CAMINO A TLALIXTAC",
-      "lat": 17.07874,
-      "lng": -96.663219,
+      "nombre": "Camino Real",
+      "nombreEN": "Camino Real",
+      "lat": 17.0729973,
+      "lng": -96.6701961,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_IDA_25",
-      "nombre": "CAMINO AL TABAÁ",
-      "nombreEN": "CAMINO AL TABAÁ",
-      "lat": 17.08363,
-      "lng": -96.657651,
+      "nombre": "Antiguo Camino a Tlalixtac",
+      "nombreEN": "Antiguo Camino a Tlalixtac",
+      "lat": 17.0787389,
+      "lng": -96.6632187,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_IDA_26",
-      "nombre": "DE AZUCENA",
-      "nombreEN": "DE AZUCENA",
-      "lat": 17.084272,
-      "lng": -96.65796,
+      "nombre": "Camino al Tabaá",
+      "nombreEN": "Camino al Tabaá",
+      "lat": 17.083302,
+      "lng": -96.6576533,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
+      ]
+    },
+    {
+      "id": "RA03_IDA_27",
+      "nombre": "Camino Antiguo a Huayápam",
+      "nombreEN": "Camino Antiguo a Huayápam",
+      "lat": 17.0880041,
+      "lng": -96.6551382,
       "esTianguis": false,
-      "esEventoCultural": false
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "RA03"
+      ]
+    },
+    {
+      "id": "RA03_IDA_28",
+      "nombre": "Siempre Viva",
+      "nombreEN": "Siempre Viva",
+      "lat": 17.0928183,
+      "lng": -96.6544492,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "RA03"
+      ]
+    },
+    {
+      "id": "RA03_IDA_29",
+      "nombre": "Encantada",
+      "nombreEN": "Encantada",
+      "lat": 17.099202,
+      "lng": -96.657736,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "RA03"
+      ]
+    },
+    {
+      "id": "RA03_IDA_30",
+      "nombre": "Huajal",
+      "nombreEN": "Huajal",
+      "lat": 17.1009336,
+      "lng": -96.6599195,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "RA03"
+      ]
+    },
+    {
+      "id": "RA03_IDA_31",
+      "nombre": "La Paz",
+      "nombreEN": "La Paz",
+      "lat": 17.1022369,
+      "lng": -96.6624067,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "RA03"
+      ]
+    },
+    {
+      "id": "RA03_IDA_32",
+      "nombre": "Base Huayápam",
+      "nombreEN": "Base Huayápam",
+      "lat": 17.1024962,
+      "lng": -96.6650573,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "RA03"
+      ]
     },
     {
       "id": "RA03_REG_01",
-      "nombre": "DE AZUCENA",
-      "nombreEN": "DE AZUCENA",
-      "lat": 17.084272,
-      "lng": -96.657961,
+      "nombre": "Base Huayápam",
+      "nombreEN": "Base Huayápam",
+      "lat": 17.1024962,
+      "lng": -96.6650573,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_REG_02",
-      "nombre": "CAMINO AL TABAÁ",
-      "nombreEN": "CAMINO AL TABAÁ",
-      "lat": 17.083464,
-      "lng": -96.657873,
+      "nombre": "La Paz",
+      "nombreEN": "La Paz",
+      "lat": 17.1021418,
+      "lng": -96.6625716,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_REG_03",
-      "nombre": "CONSTITUCIÓN",
-      "nombreEN": "CONSTITUCIÓN",
-      "lat": 17.078825,
-      "lng": -96.663464,
+      "nombre": "Huajal",
+      "nombreEN": "Huajal",
+      "lat": 17.1007034,
+      "lng": -96.6598741,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_REG_04",
-      "nombre": "LIBERTAD",
-      "nombreEN": "LIBERTAD",
-      "lat": 17.075746,
-      "lng": -96.667263,
+      "nombre": "San Fernando",
+      "nombreEN": "San Fernando",
+      "lat": 17.096085,
+      "lng": -96.655814,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_REG_05",
-      "nombre": "CAMINO REAL A SAN FRANCISCO TUTLA",
-      "nombreEN": "CAMINO REAL A SAN FRANCISCO TUTLA",
-      "lat": 17.073106,
-      "lng": -96.670453,
+      "nombre": "Siempre Viva",
+      "nombreEN": "Siempre Viva",
+      "lat": 17.0929651,
+      "lng": -96.6547157,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_REG_06",
-      "nombre": "16 DE SEPTIEMBRE",
-      "nombreEN": "16 DE SEPTIEMBRE",
-      "lat": 17.069995,
-      "lng": -96.674208,
+      "nombre": "Camino Antiguo a Huayápam",
+      "nombreEN": "Camino Antiguo a Huayápam",
+      "lat": 17.0876978,
+      "lng": -96.6553489,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_REG_07",
-      "nombre": "SURCOS LARGOS",
-      "nombreEN": "SURCOS LARGOS",
-      "lat": 17.067278,
-      "lng": -96.67756,
+      "nombre": "Camino al Tabaá",
+      "nombreEN": "Camino al Tabaá",
+      "lat": 17.0836251,
+      "lng": -96.6576461,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_REG_08",
-      "nombre": "MONUMENTO A JUÁREZ",
-      "nombreEN": "MONUMENTO A JUÁREZ",
-      "lat": 17.065713,
-      "lng": -96.680096,
+      "nombre": "Constitución",
+      "nombreEN": "Constitución",
+      "lat": 17.0788275,
+      "lng": -96.6634635,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_REG_09",
-      "nombre": "ARROYO SECO",
-      "nombreEN": "ARROYO SECO",
-      "lat": 17.067052,
-      "lng": -96.684584,
+      "nombre": "Libertad",
+      "nombreEN": "Libertad",
+      "lat": 17.0757464,
+      "lng": -96.6672672,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_REG_10",
-      "nombre": "CARRETERA A SAN AGUSTIN YATERENI",
-      "nombreEN": "CARRETERA A SAN AGUSTIN YATERENI",
-      "lat": 17.068625,
-      "lng": -96.690704,
+      "nombre": "Camino Real a San Francisco Tutla",
+      "nombreEN": "Camino Real a San Francisco Tutla",
+      "lat": 17.0731096,
+      "lng": -96.6704548,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_REG_11",
-      "nombre": "MACROPLAZA OAXACA",
-      "nombreEN": "MACROPLAZA OAXACA",
-      "lat": 17.068907,
-      "lng": -96.694574,
+      "nombre": "16 de Septiembre",
+      "nombreEN": "16 de Septiembre",
+      "lat": 17.0699953,
+      "lng": -96.6742059,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_REG_12",
-      "nombre": "28° ZONA MILITAR",
-      "nombreEN": "28° ZONA MILITAR",
-      "lat": 17.069363,
-      "lng": -96.699728,
+      "nombre": "Surcos Largos",
+      "nombreEN": "Surcos Largos",
+      "lat": 17.0672651,
+      "lng": -96.6775406,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_REG_13",
-      "nombre": "MERCADO ZONAL LAS FLORES",
-      "nombreEN": "MERCADO ZONAL LAS FLORES",
-      "lat": 17.069778,
-      "lng": -96.704589,
+      "nombre": "Monumento a Juárez",
+      "nombreEN": "Monumento a Juárez",
+      "lat": 17.0657133,
+      "lng": -96.6800963,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_REG_14",
-      "nombre": "EL COLUMPIO",
-      "nombreEN": "EL COLUMPIO",
-      "lat": 17.070025,
-      "lng": -96.707676,
+      "nombre": "Arroyo Seco",
+      "nombreEN": "Arroyo Seco",
+      "lat": 17.0670498,
+      "lng": -96.6845839,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_REG_15",
-      "nombre": "MANUEL RUIZ",
-      "nombreEN": "MANUEL RUIZ",
-      "lat": 17.070343,
-      "lng": -96.711164,
+      "nombre": "Carretera a San Agustín Yatareni",
+      "nombreEN": "Carretera a San Agustín Yatareni",
+      "lat": 17.0686198,
+      "lng": -96.6907029,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_REG_16",
-      "nombre": "PREPARATORIA 2",
-      "nombreEN": "PREPARATORIA 2",
-      "lat": 17.068369,
-      "lng": -96.71404,
+      "nombre": "Macroplaza Oaxaca",
+      "nombreEN": "Macroplaza Oaxaca",
+      "lat": 17.0689086,
+      "lng": -96.6945722,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_REG_17",
-      "nombre": "ISSSTE",
-      "nombreEN": "ISSSTE",
-      "lat": 17.066467,
-      "lng": -96.714302,
+      "nombre": "28° Zona Militar",
+      "nombreEN": "28° Zona Militar",
+      "lat": 17.0693653,
+      "lng": -96.6997285,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_REG_18",
-      "nombre": "PANTEÓN GENERAL",
-      "nombreEN": "PANTEÓN GENERAL",
-      "lat": 17.063218,
-      "lng": -96.714264,
+      "nombre": "Mercado Zonal Las Flores",
+      "nombreEN": "Mercado Zonal Las Flores",
+      "lat": 17.069779,
+      "lng": -96.7045863,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_REG_19",
-      "nombre": "PAYNANI",
-      "nombreEN": "PAYNANI",
-      "lat": 17.060018,
-      "lng": -96.713548,
+      "nombre": "El Columpio",
+      "nombreEN": "El Columpio",
+      "lat": 17.0700511,
+      "lng": -96.7076789,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_REG_20",
-      "nombre": "VICENTE GUERRERO",
-      "nombreEN": "VICENTE GUERRERO",
-      "lat": 17.057703,
-      "lng": -96.713008,
+      "nombre": "Manuel Ruiz",
+      "nombreEN": "Manuel Ruiz",
+      "lat": 17.0703429,
+      "lng": -96.7111697,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_REG_21",
-      "nombre": "RAYÓN",
-      "nombreEN": "RAYÓN",
-      "lat": 17.055898,
-      "lng": -96.713206,
+      "nombre": "Preparatoria 2",
+      "nombreEN": "Preparatoria 2",
+      "lat": 17.0683673,
+      "lng": -96.7140376,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_REG_22",
-      "nombre": "EMILIANO ZAPATA",
-      "nombreEN": "EMILIANO ZAPATA",
-      "lat": 17.053534,
-      "lng": -96.715988,
+      "nombre": "ISSSTE",
+      "nombreEN": "ISSSTE",
+      "lat": 17.0664665,
+      "lng": -96.7143046,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_REG_23",
-      "nombre": "GONZÁLEZ ORTEGA",
-      "nombreEN": "GONZÁLEZ ORTEGA",
-      "lat": 17.052668,
-      "lng": -96.719392,
+      "nombre": "Panteón General",
+      "nombreEN": "Panteón General",
+      "lat": 17.0632168,
+      "lng": -96.7142632,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_REG_24",
-      "nombre": "XICOTÉNCATL",
-      "nombreEN": "XICOTÉNCATL",
-      "lat": 17.051957,
-      "lng": -96.722459,
+      "nombre": "Paynani",
+      "nombreEN": "Paynani",
+      "lat": 17.0600204,
+      "lng": -96.71355,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_REG_25",
-      "nombre": "CFE PERIFÉRICO",
-      "nombreEN": "CFE PERIFÉRICO",
-      "lat": 17.051261,
-      "lng": -96.725034,
+      "nombre": "Vicente Guerrero",
+      "nombreEN": "Vicente Guerrero",
+      "lat": 17.0576983,
+      "lng": -96.7130083,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_REG_26",
-      "nombre": "MIGUEL CABRERA",
-      "nombreEN": "MIGUEL CABRERA",
-      "lat": 17.050733,
-      "lng": -96.727679,
+      "nombre": "Rayón",
+      "nombreEN": "Rayón",
+      "lat": 17.0558947,
+      "lng": -96.7132086,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
-      "esTianguis": false,
-      "esEventoCultural": false
+      ]
     },
     {
       "id": "RA03_REG_27",
-      "nombre": "YUROO PARQUE DEL AMOR",
-      "nombreEN": "YUROO PARQUE DEL AMOR",
-      "lat": 17.050548,
-      "lng": -96.729105,
+      "nombre": "Emiliano Zapata",
+      "nombreEN": "Emiliano Zapata",
+      "lat": 17.0535395,
+      "lng": -96.7159882,
+      "esTianguis": false,
+      "esEventoCultural": false,
       "rutasQueParanAqui": [
         "RA03"
-      ],
+      ]
+    },
+    {
+      "id": "RA03_REG_28",
+      "nombre": "González Ortega",
+      "nombreEN": "González Ortega",
+      "lat": 17.052669,
+      "lng": -96.7193922,
       "esTianguis": false,
-      "esEventoCultural": false
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "RA03"
+      ]
+    },
+    {
+      "id": "RA03_REG_29",
+      "nombre": "Xicoténcatl",
+      "nombreEN": "Xicoténcatl",
+      "lat": 17.051956,
+      "lng": -96.7224558,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "RA03"
+      ]
+    },
+    {
+      "id": "RA03_REG_30",
+      "nombre": "CFE Periférico",
+      "nombreEN": "CFE Periférico",
+      "lat": 17.0512682,
+      "lng": -96.725034,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "RA03"
+      ]
+    },
+    {
+      "id": "RA03_REG_31",
+      "nombre": "Miguel Cabrera",
+      "nombreEN": "Miguel Cabrera",
+      "lat": 17.050735,
+      "lng": -96.7276798,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "RA03"
+      ]
+    },
+    {
+      "id": "RA03_REG_32",
+      "nombre": "Yuroo Parque del Amor Ladxidó",
+      "nombreEN": "Yuroo Parque del Amor Ladxidó",
+      "lat": 17.0505459,
+      "lng": -96.7291035,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "RA03"
+      ]
     }
   ],
   "trayecto": [
     [
-      17.050542,
-      -96.729055
+      17.05053871530297,
+      -96.72905594708405
     ],
     [
-      17.050437,
-      -96.729087
+      17.050420212982136,
+      -96.72909519802353
     ],
     [
-      17.050393,
-      -96.729105
+      17.050357011713633,
+      -96.72912515268787
     ],
     [
-      17.050343,
-      -96.729138
+      17.05031059826845,
+      -96.72916233778842
     ],
     [
-      17.050321,
-      -96.729158
+      17.050260234729798,
+      -96.72922018127821
     ],
     [
-      17.050261,
-      -96.729217
+      17.050231596633132,
+      -96.72925736637879
     ],
     [
-      17.050208,
-      -96.729287
+      17.05019950220924,
+      -96.72929765023774
     ],
     [
-      17.050183,
-      -96.729312
+      17.050158026330188,
+      -96.72933070366044
     ],
     [
-      17.050156,
-      -96.729335
+      17.050112600356858,
+      -96.72934516453292
     ],
     [
-      17.050104,
-      -96.729351
+      17.050079024630335,
+      -96.72934413161344
     ],
     [
-      17.050088,
-      -96.729349
+      17.050040511289552,
+      -96.72931727570749
     ],
     [
-      17.050073,
-      -96.729343
+      17.050005948028232,
+      -96.72924187258688
     ],
     [
-      17.050064,
-      -96.729338
+      17.049994097765737,
+      -96.72913238312408
     ],
     [
-      17.05005,
-      -96.729326
+      17.050019773333524,
+      -96.72902289366132
     ],
     [
-      17.050028,
-      -96.729298
+      17.05021629006242,
+      -96.72829365252245
     ],
     [
-      17.050011,
-      -96.72925
+      17.050425644340162,
+      -96.72749417286025
     ],
     [
-      17.049996,
-      -96.729191
+      17.05057179718744,
+      -96.72695292306308
     ],
     [
-      17.049991,
-      -96.729106
+      17.050662648899742,
+      -96.72654801863472
     ],
     [
-      17.050047,
-      -96.728905
+      17.050891753021535,
+      -96.72565970789896
     ],
     [
-      17.050147,
-      -96.728527
+      17.051037905504163,
+      -96.72510606306828
     ],
     [
-      17.050341,
-      -96.727832
+      17.05125713401371,
+      -96.72419915978223
     ],
     [
-      17.050416,
-      -96.727504
+      17.051458587011876,
+      -96.72353189381094
     ],
     [
-      17.050525,
-      -96.727169
+      17.051644239582533,
+      -96.72260433213569
     ],
     [
-      17.050645,
-      -96.726736
+      17.051762741126907,
+      -96.72210439911694
     ],
     [
-      17.050779,
-      -96.72611
+      17.05201554417031,
+      -96.72116857408602
     ],
     [
-      17.050915,
-      -96.725545
+      17.052248596672868,
+      -96.72020795898801
     ],
     [
-      17.051097,
-      -96.72487
+      17.052505349093313,
+      -96.71928866066844
     ],
     [
-      17.051281,
-      -96.72413
+      17.052738400984783,
+      -96.71835283563752
     ],
     [
-      17.051434,
-      -96.723589
+      17.05291022719312,
+      -96.71748311745205
     ],
     [
-      17.051573,
-      -96.722956
+      17.053068228164733,
+      -96.71685097074239
     ],
     [
-      17.051705,
-      -96.722335
+      17.053409904808838,
+      -96.71551230712198
     ],
     [
-      17.051903,
-      -96.721616
+      17.053496805127292,
+      -96.71515491698877
     ],
     [
-      17.05211,
-      -96.720774
+      17.05360345546287,
+      -96.71471695913765
     ],
     [
-      17.052266,
-      -96.720137
+      17.053812805944503,
+      -96.71388855773056
     ],
     [
-      17.052422,
-      -96.719649
+      17.053903656080504,
+      -96.71359520860388
     ],
     [
-      17.052514,
-      -96.719229
+      17.054065606213335,
+      -96.71318204081979
     ],
     [
-      17.052668,
-      -96.718606
+      17.05415448122656,
+      -96.7130601563235
     ],
     [
-      17.052742,
-      -96.718314
+      17.05429668115974,
+      -96.71300644451155
     ],
     [
-      17.052759,
-      -96.718114
+      17.05450208087212,
+      -96.71300231283372
     ],
     [
-      17.052908,
-      -96.71755
+      17.05472723029731,
+      -96.71301883954509
     ],
     [
-      17.053079,
-      -96.716891
+      17.05565350007728,
+      -96.71291141592123
     ],
     [
-      17.053226,
-      -96.716316
+      17.056354618071353,
+      -96.7128700991428
     ],
     [
-      17.053338,
-      -96.715791
+      17.056585690185646,
+      -96.71288249417631
     ],
     [
-      17.053488,
-      -96.715189
+      17.05709918274929,
+      -96.71284530907575
     ],
     [
-      17.05365,
-      -96.714559
+      17.058007666133697,
+      -96.71275028048542
     ],
     [
-      17.053775,
-      -96.714054
+      17.058351308696526,
+      -96.71274201712973
     ],
     [
-      17.053826,
-      -96.713864
+      17.058653476634404,
+      -96.71278333390815
     ],
     [
-      17.053863,
-      -96.713726
+      17.058882570954207,
+      -96.71282878236441
     ],
     [
-      17.053984,
-      -96.713416
+      17.05921831212195,
+      -96.7129609960553
     ],
     [
-      17.054097,
-      -96.713146
+      17.06022158213165,
+      -96.71336590048371
     ],
     [
-      17.054161,
-      -96.713035
+      17.061139924953945,
+      -96.71363859122118
     ],
     [
-      17.054204,
-      -96.713011
+      17.061323592976347,
+      -96.71375427820072
     ],
     [
-      17.054269,
-      -96.713008
+      17.061623781183073,
+      -96.71394846705925
     ],
     [
-      17.054363,
-      -96.713014
+      17.061773875105434,
+      -96.71402696893823
     ],
     [
-      17.054561,
-      -96.713021
+      17.062360425197397,
+      -96.71408274658909
     ],
     [
-      17.055049,
-      -96.712989
+      17.063454523810854,
+      -96.71414059007883
     ],
     [
-      17.055583,
-      -96.712934
+      17.064368900945848,
+      -96.71419430189077
     ],
     [
-      17.056068,
-      -96.712895
+      17.064750054670753,
+      -96.71418603853508
     ],
     [
-      17.056548,
-      -96.712881
+      17.06515688110387,
+      -96.71416538014589
     ],
     [
-      17.056627,
-      -96.712885
+      17.065538033219653,
+      -96.71415298511238
     ],
     [
-      17.057106,
-      -96.71284
+      17.065747370319972,
+      -96.71417777517942
     ],
     [
-      17.057496,
-      -96.712795
+      17.065865862914208,
+      -96.71417777517942
     ],
     [
-      17.057983,
-      -96.712753
+      17.06607717452055,
+      -96.71416538014589
     ],
     [
-      17.058335,
-      -96.712737
+      17.066653836752284,
+      -96.71410753665613
     ],
     [
-      17.05874,
-      -96.7128
+      17.067374662036286,
+      -96.71401250806578
     ],
     [
-      17.05904,
-      -96.71288
+      17.068516127612526,
+      -96.71382658256293
     ],
     [
-      17.05952,
-      -96.713095
+      17.069390983180657,
+      -96.71371502726126
     ],
     [
-      17.060018,
-      -96.713278
+      17.0700407039619,
+      -96.71363239370444
     ],
     [
-      17.060555,
-      -96.713476
+      17.070325079519087,
+      -96.71359107692602
     ],
     [
-      17.060824,
-      -96.713556
+      17.07037839988781,
+      -96.71359107692602
     ],
     [
-      17.060997,
-      -96.713594
+      17.070409997136153,
+      -96.7135786818925
     ],
     [
-      17.061097,
-      -96.713617
+      17.070406047480407,
+      -96.71348778498003
     ],
     [
-      17.061203,
-      -96.713647
+      17.070360626433256,
+      -96.71307978179323
     ],
     [
-      17.061337,
-      -96.713711
+      17.070350752291112,
+      -96.71286286870658
     ],
     [
-      17.061417,
-      -96.713761
+      17.070293482256357,
+      -96.71239908786896
     ],
     [
-      17.061495,
-      -96.713841
+      17.070230287714846,
+      -96.71200967723249
     ],
     [
-      17.061548,
-      -96.71389
+      17.070200665266146,
+      -96.71174731568959
     ],
     [
-      17.061574,
-      -96.713907
+      17.07012364687752,
+      -96.71114615656377
     ],
     [
-      17.061676,
-      -96.713942
+      17.070101923736512,
+      -96.7108052931419
     ],
     [
-      17.06184,
-      -96.714004
+      17.07005452778373,
+      -96.71036010485457
     ],
     [
-      17.061892,
-      -96.714018
+      17.070007131818905,
+      -96.70984054636612
     ],
     [
-      17.062342,
-      -96.714047
+      17.069951836511397,
+      -96.70930239532736
     ],
     [
-      17.062891,
-      -96.714065
+      17.06991036502001,
+      -96.70878077099997
     ],
     [
-      17.063402,
-      -96.714101
+      17.069872843186527,
+      -96.70827773922286
     ],
     [
-      17.063841,
-      -96.714135
+      17.06983334651155,
+      -96.70774165402302
     ],
     [
-      17.064396,
-      -96.714168
+      17.069799774331248,
+      -96.70727374150758
     ],
     [
-      17.064598,
-      -96.714176
+      17.06975830280607,
+      -96.70677897308614
     ],
     [
-      17.065142,
-      -96.714163
+      17.06972473061227,
+      -96.7062532170809
     ],
     [
-      17.06566,
-      -96.714171
+      17.069708931930734,
+      -96.70607968661162
     ],
     [
-      17.065856,
-      -96.714189
+      17.069673384892408,
+      -96.70570680268648
     ],
     [
-      17.066144,
-      -96.714152
+      17.06960722788638,
+      -96.70507878765468
     ],
     [
-      17.066643,
-      -96.714099
+      17.069553907297287,
+      -96.70459951302517
     ],
     [
-      17.067198,
-      -96.714024
+      17.069528234415625,
+      -96.70436090862985
     ],
     [
-      17.06768,
-      -96.713954
+      17.069510460880096,
+      -96.70398699178529
     ],
     [
-      17.068128,
-      -96.713885
+      17.0694828131548,
+      -96.70359138363203
     ],
     [
-      17.068768,
-      -96.713803
+      17.06944726607339,
+      -96.70314206366685
     ],
     [
-      17.069301,
-      -96.713727
+      17.069397895115767,
+      -96.70260804430595
     ],
     [
-      17.069764,
-      -96.713673
+      17.069344574466854,
+      -96.70202237897202
     ],
     [
-      17.070226,
-      -96.713604
+      17.069270517984755,
+      -96.70110927816923
     ],
     [
-      17.070341,
-      -96.713591
+      17.069221146980368,
+      -96.70057732464724
     ],
     [
-      17.070367,
-      -96.713585
+      17.069183625008293,
+      -96.70010321461501
     ],
     [
-      17.070386,
-      -96.71357
+      17.069126354615314,
+      -96.6994473107578
     ],
     [
-      17.070399,
-      -96.713533
+      17.06908883262418,
+      -96.69891122555796
     ],
     [
-      17.070395,
-      -96.713468
+      17.069052298046614,
+      -96.69845467515657
     ],
     [
-      17.070372,
-      -96.713165
+      17.069014776040586,
+      -96.6979795322049
     ],
     [
-      17.070316,
-      -96.712567
+      17.06895158106601,
+      -96.69750955385051
     ],
     [
-      17.070301,
-      -96.712381
+      17.06889233575791,
+      -96.6969858636842
     ],
     [
-      17.070238,
-      -96.712057
+      17.068854813719714,
+      -96.69639606667243
     ],
     [
-      17.070187,
-      -96.711608
+      17.068825191052657,
+      -96.69591162744562
     ],
     [
-      17.070152,
-      -96.711127
+      17.068777794775578,
+      -96.69543338573554
     ],
     [
-      17.07011,
-      -96.710571
+      17.06873434817768,
+      -96.6949262222806
     ],
     [
-      17.07007,
-      -96.710054
+      17.068698800953698,
+      -96.69437980788616
     ],
     [
-      17.070013,
-      -96.709546
+      17.068661278876586,
+      -96.69386438107553
     ],
     [
-      17.069956,
-      -96.709027
+      17.06862770648541,
+      -96.69336341513736
     ],
     [
-      17.069906,
-      -96.708615
+      17.068586234699737,
+      -96.69278807899802
     ],
     [
-      17.069839,
-      -96.707926
+      17.068524027003946,
+      -96.69198446765802
     ],
     [
-      17.069783,
-      -96.707142
+      17.06849835398059,
+      -96.69170557940377
     ],
     [
-      17.069731,
-      -96.706411
+      17.068401586399265,
+      -96.69080487363449
     ],
     [
-      17.069651,
-      -96.705651
+      17.068340366066803,
+      -96.69029977601846
     ],
     [
-      17.069554,
-      -96.704851
+      17.068314693018177,
+      -96.69003638155613
     ],
     [
-      17.069495,
-      -96.703903
+      17.068243598403555,
+      -96.68967692558397
     ],
     [
-      17.069452,
-      -96.702985
+      17.06812609474501,
+      -96.68909849068628
     ],
     [
-      17.069387,
-      -96.702216
+      17.06801550299879,
+      -96.68868532290222
     ],
     [
-      17.069293,
-      -96.70131
+      17.06782295471282,
+      -96.68798706934713
     ],
     [
-      17.069224,
-      -96.700467
+      17.067636330799903,
+      -96.68738177854347
     ],
     [
-      17.069149,
-      -96.699596
+      17.067482291874043,
+      -96.68687977968582
     ],
     [
-      17.069076,
-      -96.698755
+      17.067350963715047,
+      -96.68643252555955
     ],
     [
-      17.068997,
-      -96.697867
+      17.06713767868847,
+      -96.6857415024407
     ],
     [
-      17.068904,
-      -96.697139
+      17.06698462678308,
+      -96.68520128556302
     ],
     [
-      17.068842,
-      -96.696194
+      17.066722957105686,
+      -96.68435015992785
     ],
     [
-      17.068746,
-      -96.695134
+      17.066570892294415,
+      -96.68382027224477
     ],
     [
-      17.068699,
-      -96.694287
+      17.06640500326809,
+      -96.6832511336222
     ],
     [
-      17.068626,
-      -96.693346
+      17.066243063838265,
+      -96.68271091674454
     ],
     [
-      17.068541,
-      -96.692279
+      17.06594782024787,
+      -96.68167799728437
     ],
     [
-      17.068474,
-      -96.691483
+      17.065664425459254,
+      -96.68070705299179
     ],
     [
-      17.068389,
-      -96.69064
+      17.065404728811707,
+      -96.67981667641713
     ],
     [
-      17.068323,
-      -96.690107
+      17.0653079596263,
+      -96.6794644508812
     ],
     [
-      17.068311,
-      -96.690018
+      17.065311909389955,
+      -96.6794231341028
     ],
     [
-      17.068097,
-      -96.688997
+      17.06540077905002,
+      -96.67933636886814
     ],
     [
-      17.067916,
-      -96.68831
+      17.06545607570604,
+      -96.67928678873406
     ],
     [
-      17.067671,
-      -96.687494
+      17.065661463142117,
+      -96.67922481356645
     ],
     [
-      17.067418,
-      -96.68668
+      17.06573848337237,
+      -96.6791504433653
     ],
     [
-      17.067221,
-      -96.685991
+      17.065854013658168,
+      -96.6790264930301
     ],
     [
-      17.066996,
-      -96.685269
+      17.065990280057182,
+      -96.67885089672185
     ],
     [
-      17.066693,
-      -96.684229
+      17.066396116351807,
+      -96.6783726550118
     ],
     [
-      17.066489,
-      -96.683524
+      17.06680985122792,
+      -96.67786549155683
     ],
     [
-      17.06627,
-      -96.682784
+      17.067267032136453,
+      -96.67732527467918
     ],
     [
-      17.066074,
-      -96.682098
+      17.06785257753898,
+      -96.67661049441274
     ],
     [
-      17.065879,
-      -96.681464
+      17.068506253372764,
+      -96.67579345511973
     ],
     [
-      17.065774,
-      -96.681117
+      17.069046373519846,
+      -96.67512412330954
     ],
     [
-      17.065592,
-      -96.680511
+      17.06960525305002,
+      -96.67444136354635
     ],
     [
-      17.065467,
-      -96.680043
+      17.070215476491082,
+      -96.67369456277663
     ],
     [
-      17.06536,
-      -96.679637
+      17.071090324091735,
+      -96.67265028120242
     ],
     [
-      17.065316,
-      -96.679531
+      17.07137173582268,
+      -96.67231045070001
     ],
     [
-      17.065318,
-      -96.679445
+      17.07154650710508,
+      -96.67209250469392
     ],
     [
-      17.065337,
-      -96.679402
+      17.07178940929347,
+      -96.67180535308398
     ],
     [
-      17.065376,
-      -96.679336
+      17.072072794780237,
+      -96.67144693003132
     ],
     [
-      17.065653,
-      -96.67922
+      17.072336431762956,
+      -96.67113498835434
     ],
     [
-      17.065736,
-      -96.679165
+      17.07268695975852,
+      -96.67069393174482
     ],
     [
-      17.066136,
-      -96.678684
+      17.073110554682756,
+      -96.67016610990068
     ],
     [
-      17.066624,
-      -96.67809
+      17.073389988570124,
+      -96.66983454275396
     ],
     [
-      17.067027,
-      -96.677615
+      17.073521312478622,
+      -96.66967444023764
     ],
     [
-      17.067431,
-      -96.67712
+      17.073795808770743,
+      -96.66935010352715
     ],
     [
-      17.06789,
-      -96.676545
+      17.074055493740044,
+      -96.66904952396425
     ],
     [
-      17.068312,
-      -96.676031
+      17.074137447476602,
+      -96.6689544953739
     ],
     [
-      17.068796,
-      -96.675428
+      17.074556102147387,
+      -96.66841117973783
     ],
     [
-      17.069397,
-      -96.674693
+      17.075028074918382,
+      -96.66784617279312
     ],
     [
-      17.069912,
-      -96.674068
+      17.075455614075477,
+      -96.66733694349925
     ],
     [
-      17.070497,
-      -96.673373
+      17.075699498559867,
+      -96.66704462729203
     ],
     [
-      17.071034,
-      -96.672712
+      17.075924622416267,
+      -96.6667388831318
     ],
     [
-      17.07155,
-      -96.67211
+      17.076227749284897,
+      -96.66637632840128
     ],
     [
-      17.071992,
-      -96.671563
+      17.076536799949974,
+      -96.66600137863725
     ],
     [
-      17.072182,
-      -96.67132
+      17.076893244330336,
+      -96.66556651954451
     ],
     [
-      17.072731,
-      -96.670635
+      17.077231915229607,
+      -96.66515851635774
     ],
     [
-      17.073132,
-      -96.670155
+      17.07751924195349,
+      -96.6648248833721
     ],
     [
-      17.073774,
-      -96.669373
+      17.07795072489635,
+      -96.66428673233335
     ],
     [
-      17.074262,
-      -96.668788
+      17.07833481299193,
+      -96.66382295149575
     ],
     [
-      17.074647,
-      -96.668294
+      17.078687304455528,
+      -96.66339428991978
     ],
     [
-      17.074944,
-      -96.667949
+      17.078968704725522,
+      -96.66306065693414
     ],
     [
-      17.075459,
-      -96.667316
+      17.07915729203725,
+      -96.6628282500556
     ],
     [
-      17.075961,
-      -96.666722
+      17.079342917058355,
+      -96.66258861274082
     ],
     [
-      17.076423,
-      -96.666131
+      17.07962826579962,
+      -96.66226117727196
     ],
     [
-      17.07701,
-      -96.665449
+      17.07986424591669,
+      -96.66197195982309
     ],
     [
-      17.077543,
-      -96.664788
+      17.080198961972226,
+      -96.66155775911957
     ],
     [
-      17.078043,
-      -96.664188
+      17.080577121276725,
+      -96.66108364908735
     ],
     [
-      17.078364,
-      -96.663786
+      17.080742997700952,
+      -96.66088946022884
     ],
     [
-      17.078746,
-      -96.663322
+      17.08103624316133,
+      -96.66053723469291
     ],
     [
-      17.079161,
-      -96.662815
+      17.08133541229717,
+      -96.66017881164022
     ],
     [
-      17.07958,
-      -96.662307
+      17.081852786171524,
+      -96.6595415003333
     ],
     [
-      17.079934,
-      -96.661876
+      17.08252221054257,
+      -96.65873788899327
     ],
     [
-      17.080325,
-      -96.661397
+      17.082996137847687,
+      -96.65815119073989
     ],
     [
-      17.080661,
-      -96.660982
+      17.083199531280016,
+      -96.65789296087482
     ],
     [
-      17.080886,
-      -96.660729
+      17.08328641772715,
+      -96.65775248382823
     ],
     [
-      17.081207,
-      -96.660333
+      17.08347203863765,
+      -96.65755003161405
     ],
     [
-      17.081595,
-      -96.659848
+      17.08407036861245,
+      -96.65689516067629
     ],
     [
-      17.081886,
-      -96.659508
+      17.08435867213916,
+      -96.6566224699388
     ],
     [
-      17.082261,
-      -96.659049
+      17.08459760828575,
+      -96.65642621524135
     ],
     [
-      17.082558,
-      -96.658689
+      17.084913556439126,
+      -96.65621136799363
     ],
     [
-      17.082903,
-      -96.658266
+      17.085551375142103,
+      -96.65583745114904
     ],
     [
-      17.08318,
-      -96.657896
+      17.085784385764875,
+      -96.65573829088086
     ],
     [
-      17.083211,
-      -96.657842
+      17.086094407921568,
+      -96.65564326229052
     ],
     [
-      17.083276,
-      -96.657833
+      17.08622078623241,
+      -96.65562260390132
     ],
     [
-      17.083401,
-      -96.65783
+      17.086983003602885,
+      -96.65542841504279
     ],
     [
-      17.08346,
-      -96.657818
+      17.08776496429827,
+      -96.65525075289563
     ],
     [
-      17.083554,
-      -96.657792
+      17.088592338330752,
+      -96.65505656403712
     ],
     [
-      17.083583,
-      -96.657764
+      17.08974157253943,
+      -96.65480453168882
     ],
     [
-      17.083771,
-      -96.657555
+      17.090209557635117,
+      -96.65465579128656
     ],
     [
-      17.08402,
-      -96.657253
+      17.090264846935884,
+      -96.65462273786382
     ],
     [
-      17.084058,
-      -96.657219
+      17.090430714739774,
+      -96.65465165960872
     ],
     [
-      17.084103,
-      -96.657194
+      17.09054721703757,
+      -96.65464752793089
     ],
     [
-      17.084138,
-      -96.657186
+      17.091273873793483,
+      -96.65447812913942
     ],
     [
-      17.084176,
-      -96.657199
+      17.091820839101974,
+      -96.65436244215988
     ],
     [
-      17.084207,
-      -96.657218
+      17.09212295282593,
+      -96.65437070551556
     ],
     [
-      17.084212,
-      -96.657243
+      17.092300666552383,
+      -96.65440375893829
     ],
     [
-      17.084211,
-      -96.657889
+      17.092833806714783,
+      -96.65458555276327
     ],
     [
-      17.084218,
-      -96.657964
+      17.09380925180376,
+      -96.6549429428965
     ],
     [
-      17.08422,
-      -96.65797
+      17.09544419689611,
+      -96.65551311443853
     ],
     [
-      17.084212,
-      -96.657974
+      17.096664472650165,
+      -96.6559469406118
     ],
     [
-      17.084207,
-      -96.657917
+      17.09750167987091,
+      -96.6562506189331
     ],
     [
-      17.084213,
-      -96.657507
+      17.09775047185749,
+      -96.65637456926832
     ],
     [
-      17.084215,
-      -96.657286
+      17.097987416297673,
+      -96.65654809973765
     ],
     [
-      17.084213,
-      -96.657232
+      17.098204615103057,
+      -96.65672989356263
     ],
     [
-      17.084199,
-      -96.657208
+      17.098342832392802,
+      -96.65689102899842
     ],
     [
-      17.084182,
-      -96.657196
+      17.099373535233482,
+      -96.65814912490094
     ],
     [
-      17.084143,
-      -96.657178
+      17.100846522112935,
+      -96.65993194388923
     ],
     [
-      17.084116,
-      -96.657186
+      17.101679761542396,
+      -96.66096692918835
     ],
     [
-      17.084051,
-      -96.657219
+      17.10179823130074,
+      -96.66123135657017
     ],
     [
-      17.083756,
-      -96.657567
+      17.10198383377061,
+      -96.661702367844
     ],
     [
-      17.083555,
-      -96.657781
+      17.10212007376374,
+      -96.66211346978916
     ],
     [
-      17.083379,
-      -96.657848
+      17.102206951388474,
+      -96.66264232455279
     ],
     [
-      17.08326,
-      -96.657912
+      17.10228987999246,
+      -96.66335090730246
     ],
     [
-      17.083114,
-      -96.658099
+      17.102471532995935,
+      -96.66442720938
     ],
     [
-      17.08278,
-      -96.658541
+      17.102558410456698,
+      -96.66510273870696
     ],
     [
-      17.082451,
-      -96.658941
+      17.10255421467116,
+      -96.6651019640168
     ],
     [
-      17.082032,
-      -96.659427
+      17.102435745393763,
+      -96.66425703589836
     ],
     [
-      17.081634,
-      -96.659926
+      17.102333071959055,
+      -96.66358047365195
     ],
     [
-      17.081146,
-      -96.660512
+      17.102225462240767,
+      -96.66289874680824
     ],
     [
-      17.080692,
-      -96.661064
+      17.102183997929043,
+      -96.66244736100411
     ],
     [
-      17.080326,
-      -96.661503
+      17.102105018262137,
+      -96.6620641478844
     ],
     [
-      17.07984,
-      -96.662105
+      17.101980625218836,
+      -96.66165304593925
     ],
     [
-      17.079294,
-      -96.662758
+      17.101791073754963,
+      -96.66119546261838
     ],
     [
-      17.078758,
-      -96.663428
+      17.101608432839036,
+      -96.66090004765277
     ],
     [
-      17.078207,
-      -96.664105
+      17.10127869148854,
+      -96.66045382644599
     ],
     [
-      17.077701,
-      -96.664717
+      17.100593538432253,
+      -96.6596419517503
     ],
     [
-      17.077178,
-      -96.66537
+      17.099916280916656,
+      -96.65881664910158
     ],
     [
-      17.076548,
-      -96.66614
+      17.099152141929,
+      -96.65787875823175
     ],
     [
-      17.076087,
-      -96.666701
+      17.098405770588958,
+      -96.65697185494571
     ],
     [
-      17.075669,
-      -96.667217
+      17.09814908134168,
+      -96.65669606544984
     ],
     [
-      17.075232,
-      -96.667752
+      17.097935831544163,
+      -96.65651840330271
     ],
     [
-      17.074884,
-      -96.668193
+      17.097746275963637,
+      -96.65638412377288
     ],
     [
-      17.074598,
-      -96.668525
+      17.09746984039625,
+      -96.65624261380682
     ],
     [
-      17.07425,
-      -96.668957
+      17.097076906276605,
+      -96.65610007092134
     ],
     [
-      17.073608,
-      -96.669739
+      17.09642727970813,
+      -96.65586456528442
     ],
     [
-      17.07309,
-      -96.670387
+      17.09597115757227,
+      -96.6557044627681
     ],
     [
-      17.072646,
-      -96.670921
+      17.095659177286386,
+      -96.65559703914424
     ],
     [
-      17.072209,
-      -96.671459
+      17.095139867170857,
+      -96.65541214656085
     ],
     [
-      17.071818,
-      -96.671916
+      17.09461364460761,
+      -96.65521795770235
     ],
     [
-      17.071391,
-      -96.672433
+      17.09408840784657,
+      -96.65504132847467
     ],
     [
-      17.070901,
-      -96.673012
+      17.093660911419825,
+      -96.65487812719995
     ],
     [
-      17.070464,
-      -96.673555
+      17.093009298351184,
+      -96.65465501659655
     ],
     [
-      17.069896,
-      -96.674252
+      17.092635113452936,
+      -96.65453313210023
     ],
     [
-      17.069471,
-      -96.674747
+      17.09231819109122,
+      -96.65441951095963
     ],
     [
-      17.068996,
-      -96.675334
+      17.092159236058848,
+      -96.65437199666447
     ],
     [
-      17.068634,
-      -96.675778
+      17.091954865103677,
+      -96.654357535792
     ],
     [
-      17.068133,
-      -96.676391
+      17.09166262412136,
+      -96.65438852337581
     ],
     [
-      17.067636,
-      -96.677
+      17.090920171996867,
+      -96.6545475929727
     ],
     [
-      17.067154,
-      -96.677593
+      17.09050254137689,
+      -96.65464262156303
     ],
     [
-      17.066824,
-      -96.677987
+      17.09043342983651,
+      -96.65464881907977
     ],
     [
-      17.066221,
-      -96.678704
+      17.090250777785002,
+      -96.65465088491868
     ],
     [
-      17.065862,
-      -96.679131
+      17.090145135705924,
+      -96.65466741163007
     ],
     [
-      17.065706,
-      -96.679323
+      17.089726516037395,
+      -96.65481202035448
     ],
     [
-      17.065679,
-      -96.679363
+      17.089177569952696,
+      -96.65494113528702
     ],
     [
-      17.065647,
-      -96.679401
+      17.088360071707356,
+      -96.65512706078985
     ],
     [
-      17.06563,
-      -96.679443
+      17.087595885322354,
+      -96.65530059125916
     ],
     [
-      17.065611,
-      -96.679488
+      17.086652989534596,
+      -96.65552266894309
     ],
     [
-      17.065599,
-      -96.679537
+      17.086149451610446,
+      -96.6556445534394
     ],
     [
-      17.065592,
-      -96.679599
+      17.086094161088834,
+      -96.65568587021781
     ],
     [
-      17.065585,
-      -96.679665
+      17.086048743862378,
+      -96.65572512115727
     ],
     [
-      17.065577,
-      -96.679805
+      17.085674544988503,
+      -96.65586559820389
     ],
     [
-      17.06564,
-      -96.680086
+      17.085259864620216,
+      -96.6560587541429
     ],
     [
-      17.06586,
-      -96.680807
+      17.085086093524936,
+      -96.65616617776679
     ],
     [
-      17.066193,
-      -96.681928
+      17.08456675394519,
+      -96.65653699585299
     ],
     [
-      17.066539,
-      -96.683067
+      17.084313994995114,
+      -96.65676836981207
     ],
     [
-      17.066862,
-      -96.684174
+      17.08409085594969,
+      -96.65697598662358
     ],
     [
-      17.067119,
-      -96.68501
+      17.083705792367084,
+      -96.65740774695793
     ],
     [
-      17.067535,
-      -96.686406
+      17.08330986718747,
+      -96.65786326443984
     ],
     [
-      17.067916,
-      -96.687727
+      17.08300477713633,
+      -96.65827126762665
     ],
     [
-      17.068131,
-      -96.688426
+      17.08274312993104,
+      -96.65857597886738
     ],
     [
-      17.068179,
-      -96.688668
+      17.082545660098997,
+      -96.65882801121566
     ],
     [
-      17.068351,
-      -96.689403
+      17.082185277116402,
+      -96.65925254111382
     ],
     [
-      17.068525,
-      -96.690267
+      17.081812057841276,
+      -96.65970186107897
     ],
     [
-      17.068573,
-      -96.690909
+      17.08160471347675,
+      -96.65996215678294
     ],
     [
-      17.068662,
-      -96.692127
+      17.08122260682953,
+      -96.66042180594272
     ],
     [
-      17.068769,
-      -96.693471
+      17.080804954482257,
+      -96.66093310107551
     ],
     [
-      17.068837,
-      -96.694282
+      17.08025400740169,
+      -96.66159107077165
     ],
     [
-      17.068908,
-      -96.695314
+      17.08010590307017,
+      -96.66178319379122
     ],
     [
-      17.068902,
-      -96.695637
+      17.07964974098998,
+      -96.66232754234674
     ],
     [
-      17.068917,
-      -96.695828
+      17.079121499957388,
+      -96.6629896437207
     ],
     [
-      17.068943,
-      -96.696366
+      17.07889736732882,
+      -96.66326749905552
     ],
     [
-      17.068974,
-      -96.696899
+      17.078600169022657,
+      -96.6636155929136
     ],
     [
-      17.06898,
-      -96.696992
+      17.078255576373724,
+      -96.66404218865065
     ],
     [
-      17.069015,
-      -96.697186
+      17.077871488114955,
+      -96.66452456203855
     ],
     [
-      17.069104,
-      -96.697373
+      17.07754861639602,
+      -96.66491603851397
     ],
     [
-      17.06917,
-      -96.697787
+      17.07738668663844,
+      -96.66511435905032
     ],
     [
-      17.069241,
-      -96.698864
+      17.07719316064619,
+      -96.66535089760667
     ],
     [
-      17.069322,
-      -96.699821
+      17.076845603257986,
+      -96.66577646042428
     ],
     [
-      17.0694,
-      -96.700477
+      17.076603695034493,
+      -96.66607497414827
     ],
     [
-      17.069494,
-      -96.701538
+      17.076191956642823,
+      -96.66658420344216
     ],
     [
-      17.069557,
-      -96.702256
+      17.075890804485873,
+      -96.66694262649482
     ],
     [
-      17.069625,
-      -96.703271
+      17.075759482245513,
+      -96.66710479485008
     ],
     [
-      17.06969,
-      -96.704073
+      17.07546326632628,
+      -96.66746011914438
     ],
     [
-      17.06976,
-      -96.704971
+      17.07520160853967,
+      -96.66778962045215
     ],
     [
-      17.069866,
-      -96.706371
+      17.07497450903111,
+      -96.66807264038427
     ],
     [
-      17.069973,
-      -96.707628
+      17.074466989999582,
+      -96.66869755665765
     ],
     [
-      17.070025,
-      -96.708275
+      17.074043398155382,
+      -96.66920265427368
     ],
     [
-      17.070121,
-      -96.709307
+      17.073704721466775,
+      -96.6696251183329
     ],
     [
-      17.070204,
-      -96.710059
+      17.073326548227822,
+      -96.67009303084838
     ],
     [
-      17.070263,
-      -96.710892
+      17.073088585039585,
+      -96.6703853470556
     ],
     [
-      17.070324,
-      -96.711673
+      17.0728614829586,
+      -96.67066216947093
     ],
     [
-      17.070343,
-      -96.711974
+      17.072659065653404,
+      -96.67090490554408
     ],
     [
-      17.070336,
-      -96.71205
+      17.07228089029475,
+      -96.67137075222058
     ],
     [
-      17.070316,
-      -96.712146
+      17.071981706634997,
+      -96.67174157030682
     ],
     [
-      17.070283,
-      -96.712236
+      17.071613403979157,
+      -96.67215577101032
     ],
     [
-      17.070251,
-      -96.712345
+      17.07127669769784,
+      -96.67255034624411
     ],
     [
-      17.07023,
-      -96.712439
+      17.07086790978302,
+      -96.67307403641045
     ],
     [
-      17.07023,
-      -96.712501
+      17.070544038528627,
+      -96.67345621661069
     ],
     [
-      17.070273,
-      -96.712985
+      17.07004835643481,
+      -96.67406460617276
     ],
     [
-      17.070308,
-      -96.713337
+      17.069745219525366,
+      -96.67441476586974
     ],
     [
-      17.070308,
-      -96.71344
+      17.06934926470971,
+      -96.67490127093548
     ],
     [
-      17.070298,
-      -96.71352
+      17.06898490654354,
+      -96.67534232754498
     ],
     [
-      17.070269,
-      -96.713592
+      17.068614623125445,
+      -96.67580197670479
     ],
     [
-      17.070241,
-      -96.713665
+      17.068212741357513,
+      -96.67629261344837
     ],
     [
-      17.070218,
-      -96.713704
+      17.068076476581258,
+      -96.67645581472307
     ],
     [
-      17.070145,
-      -96.713721
+      17.067610410797222,
+      -96.67703528254022
     ],
     [
-      17.069346,
-      -96.713834
+      17.067504755891974,
+      -96.67715406827814
     ],
     [
-      17.068483,
-      -96.713936
+      17.067240124651782,
+      -96.67746600995513
     ],
     [
-      17.067673,
-      -96.714043
+      17.067166067334536,
+      -96.67756826898164
     ],
     [
-      17.067015,
-      -96.714137
+      17.067108796322373,
+      -96.67765296837739
     ],
     [
-      17.066195,
-      -96.71424
+      17.0667947928744,
+      -96.6780165560274
     ],
     [
-      17.065801,
-      -96.714311
+      17.066618042273497,
+      -96.6782262386778
     ],
     [
-      17.065646,
-      -96.71433
+      17.06630798774239,
+      -96.67859189216672
     ],
     [
-      17.065574,
-      -96.714344
+      17.066119387441265,
+      -96.67881396985064
     ],
     [
-      17.065521,
-      -96.714352
+      17.065983121136508,
+      -96.67898750031996
     ],
     [
-      17.06549,
-      -96.714354
+      17.06578069636969,
+      -96.67923436807095
     ],
     [
-      17.06527,
-      -96.714365
+      17.065697751523782,
+      -96.67933766001694
     ],
     [
-      17.065115,
-      -96.714336
+      17.065660228843285,
+      -96.67937897679536
     ],
     [
-      17.0645,
-      -96.714275
+      17.065638505182708,
+      -96.67943062276835
     ],
     [
-      17.063861,
-      -96.714219
+      17.06559505785396,
+      -96.67952358551977
     ],
     [
-      17.063151,
-      -96.714178
+      17.06558518345966,
+      -96.67958762652633
     ],
     [
-      17.062259,
-      -96.714131
+      17.06557530906483,
+      -96.67978388122377
     ],
     [
-      17.061835,
-      -96.714115
+      17.06558123370179,
+      -96.67988510733083
     ],
     [
-      17.06142,
-      -96.714049
+      17.065725399809846,
+      -96.68040466581931
     ],
     [
-      17.061338,
-      -96.71401
+      17.066074952787602,
+      -96.68152021883633
     ],
     [
-      17.061092,
-      -96.713909
+      17.066433392025605,
+      -96.68271220789337
     ],
     [
-      17.060571,
-      -96.713688
+      17.06685897601207,
+      -96.68416759141276
     ],
     [
-      17.059863,
-      -96.713395
+      17.06716804219671,
+      -96.68516539161128
     ],
     [
-      17.059095,
-      -96.713075
+      17.067467233574778,
+      -96.68621690362174
     ],
     [
-      17.058693,
-      -96.712942
+      17.0678523306821,
+      -96.68747190076587
     ],
     [
-      17.058634,
-      -96.712919
+      17.06814065927812,
+      -96.68849862270929
     ],
     [
-      17.058558,
-      -96.712901
+      17.068351968308754,
+      -96.68936627505583
     ],
     [
-      17.058481,
-      -96.712892
+      17.06845466046155,
+      -96.68994677579246
     ],
     [
-      17.058191,
-      -96.712882
+      17.068541553777465,
+      -96.69033308767057
     ],
     [
-      17.057726,
-      -96.712923
+      17.06856327710012,
+      -96.69082062565577
     ],
     [
-      17.057132,
-      -96.712978
+      17.06862647220619,
+      -96.69165109290172
     ],
     [
-      17.056731,
-      -96.71302
+      17.068703491212798,
+      -96.69264062974459
     ],
     [
-      17.056621,
-      -96.713011
+      17.068729164207927,
+      -96.69300834907243
     ],
     [
-      17.056483,
-      -96.713028
+      17.068815069973652,
+      -96.69397516168715
     ],
     [
-      17.056348,
-      -96.713067
+      17.06887629015039,
+      -96.69475811463795
     ],
     [
-      17.056213,
-      -96.713097
+      17.06888813921453,
+      -96.69500188363057
     ],
     [
-      17.055748,
-      -96.713134
+      17.068921711558847,
+      -96.69530969362968
     ],
     [
-      17.055176,
-      -96.713194
+      17.068905912809335,
+      -96.69555966013905
     ],
     [
-      17.054768,
-      -96.713223
+      17.068896038590204,
+      -96.69566088624613
     ],
     [
-      17.054633,
-      -96.713251
+      17.068931585776618,
+      -96.69605546147993
     ],
     [
-      17.054578,
-      -96.713288
+      17.068965158113123,
+      -96.69676404422962
     ],
     [
-      17.054531,
-      -96.713321
+      17.06896713295626,
+      -96.69696856228273
     ],
     [
-      17.05446,
-      -96.713391
+      17.069030327925564,
+      -96.69717514617479
     ],
     [
-      17.054398,
-      -96.713438
+      17.069119195814945,
+      -96.69745403442901
     ],
     [
-      17.054335,
-      -96.713495
+      17.069134994546403,
+      -96.69767301335459
     ],
     [
-      17.054227,
-      -96.713575
+      17.069236698848144,
+      -96.69877823717697
     ],
     [
-      17.054131,
-      -96.713664
+      17.069317667281748,
+      -96.69980495912039
     ],
     [
-      17.054125,
-      -96.713665
+      17.06940258535729,
+      -96.70078210092973
     ],
     [
-      17.054075,
-      -96.713747
+      17.069457880827557,
+      -96.70137602961933
     ],
     [
-      17.053927,
-      -96.714293
+      17.069575383647493,
+      -96.70259694042124
     ],
     [
-      17.053782,
-      -96.714851
+      17.06964450291877,
+      -96.70356168719707
     ],
     [
-      17.053666,
-      -96.715311
+      17.06972349634031,
+      -96.70453676316745
     ],
     [
-      17.053585,
-      -96.715637
+      17.069780766550004,
+      -96.70520299621928
     ],
     [
-      17.053425,
-      -96.716247
+      17.069849885745207,
+      -96.70596322494197
     ],
     [
-      17.053259,
-      -96.716873
+      17.069908143332693,
+      -96.70668730148354
     ],
     [
-      17.053085,
-      -96.71754
+      17.06998516181028,
+      -96.70754049295765
     ],
     [
-      17.052919,
-      -96.718195
+      17.070020708789215,
+      -96.70798051664771
     ],
     [
-      17.052768,
-      -96.71878
+      17.070081928570392,
+      -96.70869736275306
     ],
     [
-      17.052647,
-      -96.719244
+      17.07013722383935,
+      -96.70927269889239
     ],
     [
-      17.052513,
-      -96.719772
+      17.070184619771126,
+      -96.7098790226155
     ],
     [
-      17.052355,
-      -96.720461
+      17.070233003105734,
+      -96.71041407489588
     ],
     [
-      17.052191,
-      -96.721082
+      17.07028434867159,
+      -96.71108547254497
     ],
     [
-      17.052035,
-      -96.721731
+      17.07032779490859,
+      -96.71168663167082
     ],
     [
-      17.051909,
-      -96.722193
+      17.070343593537718,
+      -96.71199340875049
     ],
     [
-      17.051791,
-      -96.722689
+      17.070315945935867,
+      -96.7121328528776
     ],
     [
-      17.051683,
-      -96.723186
+      17.07027052486679,
+      -96.71228159327988
     ],
     [
-      17.051548,
-      -96.723708
+      17.07023892759482,
+      -96.71241174113186
     ],
     [
-      17.051455,
-      -96.724104
+      17.07023892759482,
+      -96.71247991381624
     ],
     [
-      17.051327,
-      -96.724628
+      17.070282373842396,
+      -96.713069710828
     ],
     [
-      17.051266,
-      -96.724875
+      17.07030409696239,
+      -96.71334653324334
     ],
     [
-      17.05124,
-      -96.724984
+      17.070296197646318,
+      -96.71345498978663
     ],
     [
-      17.051221,
-      -96.72506
+      17.070280399013182,
+      -96.71351696495425
     ],
     [
-      17.05121,
-      -96.725086
+      17.07025670106096,
+      -96.71362025690024
     ],
     [
-      17.051192,
-      -96.725166
+      17.070233003105734,
+      -96.71367603455111
     ],
     [
-      17.051179,
-      -96.725215
+      17.07020338065746,
+      -96.71370702213493
     ],
     [
-      17.05116,
-      -96.725305
+      17.069646477754713,
+      -96.71378552401389
     ],
     [
-      17.051144,
-      -96.725564
+      17.06899083107226,
+      -96.7138784867653
     ],
     [
-      17.051078,
-      -96.725855
+      17.06812782274051,
+      -96.71397971287242
     ],
     [
-      17.050956,
-      -96.726378
+      17.06709595971379,
+      -96.71411915699952
     ],
     [
-      17.050867,
-      -96.726609
+      17.066402781539054,
+      -96.71421418558988
     ],
     [
-      17.050753,
-      -96.726893
+      17.06581821902597,
+      -96.71430095082452
     ],
     [
-      17.05068,
-      -96.727136
+      17.065582221141266,
+      -96.71434433344186
     ],
     [
-      17.050686,
-      -96.727261
+      17.065453853965707,
+      -96.71437118934782
     ],
     [
-      17.050657,
-      -96.727578
+      17.065364984330905,
+      -96.71436705766999
     ],
     [
-      17.050658,
-      -96.727716
+      17.06470734771826,
+      -96.71429062162991
     ],
     [
-      17.050742,
-      -96.728003
+      17.064344955381443,
+      -96.71425343652936
     ],
     [
-      17.050855,
-      -96.728253
+      17.063990461924345,
+      -96.71422038310662
     ],
     [
-      17.050965,
-      -96.728415
+      17.063332820468883,
+      -96.71419352720066
     ],
     [
-      17.051099,
-      -96.728577
+      17.062659377418218,
+      -96.7141460129055
     ],
     [
-      17.051287,
-      -96.728729
+      17.062005681106953,
+      -96.71411709116059
     ],
     [
-      17.051446,
-      -96.728816
+      17.06185459991178,
+      -96.71411295948278
     ],
     [
-      17.051646,
-      -96.728906
+      17.0617617787247,
+      -96.71409643277138
     ],
     [
-      17.051805,
-      -96.728964
+      17.061476402658332,
+      -96.71405305015409
     ],
     [
-      17.051989,
-      -96.729036
+      17.06131347149055,
+      -96.71400347001997
     ],
     [
-      17.052025,
-      -96.72907
+      17.060963909596257,
+      -96.7138423345842
     ],
     [
-      17.052026,
-      -96.72914
+      17.060399079389498,
+      -96.71360476310834
     ],
     [
-      17.052026,
-      -96.729226
+      17.060083089717264,
+      -96.71348701028988
     ],
     [
-      17.052009,
-      -96.729296
+      17.059603179379657,
+      -96.71329075559244
     ],
     [
-      17.051985,
-      -96.729326
+      17.059103518334716,
+      -96.71308004002256
     ],
     [
-      17.051885,
-      -96.729292
+      17.05884085013456,
+      -96.7129839785128
     ],
     [
-      17.051829,
-      -96.729278
+      17.058552507173594,
+      -96.71291167415059
     ],
     [
-      17.051777,
-      -96.729275
+      17.058366861469956,
+      -96.71289101576137
     ],
     [
-      17.051737,
-      -96.729296
+      17.058201952631606,
+      -96.71288275240569
     ],
     [
-      17.051688,
-      -96.729313
+      17.05789780900282,
+      -96.71291580582842
     ],
     [
-      17.051653,
-      -96.72932
+      17.05757589020673,
+      -96.71293853005653
     ],
     [
-      17.051603,
-      -96.72932
+      17.05712954789031,
+      -96.71297984683494
     ],
     [
-      17.051566,
-      -96.729314
+      17.056780965649043,
+      -96.71300463690197
     ],
     [
-      17.051437,
-      -96.729285
+      17.05666147980187,
+      -96.71301290025765
     ],
     [
-      17.051389,
-      -96.729258
+      17.05647681970586,
+      -96.7130376903247
     ],
     [
-      17.051361,
-      -96.729248
+      17.05638794579778,
+      -96.71307280958635
     ],
     [
-      17.051246,
-      -96.729185
+      17.055828039204254,
+      -96.7131182580426
     ],
     [
-      17.05114,
-      -96.729077
+      17.055406380044246,
+      -96.71316577233776
     ],
     [
-      17.051078,
-      -96.729012
+      17.054859307958786,
+      -96.71322568166646
     ],
     [
-      17.051027,
-      -96.72899
+      17.054674646080834,
+      -96.71323807669997
     ],
     [
-      17.05099,
-      -96.728976
+      17.054631196200667,
+      -96.71324840589459
     ],
     [
-      17.050907,
-      -96.728954
+      17.05460354627165,
+      -96.71326286676705
     ],
     [
-      17.05083,
-      -96.728958
+      17.054524546451937,
+      -96.71332071025681
     ],
     [
-      17.050733,
-      -96.728989
+      17.054358646721756,
+      -96.71346531898124
     ],
     [
-      17.050548,
-      -96.729052
+      17.054154234351564,
+      -96.71363471777269
     ],
     [
-      17.050421,
-      -96.729091
+      17.05408313434428,
+      -96.71371631841006
+    ],
+    [
+      17.053962659270145,
+      -96.71415427626116
+    ],
+    [
+      17.053695046327444,
+      -96.71516653733215
+    ],
+    [
+      17.053562720966873,
+      -96.71571914924336
+    ],
+    [
+      17.053378057807,
+      -96.71639364565084
+    ],
+    [
+      17.05315488176584,
+      -96.71726956135306
+    ],
+    [
+      17.052908992809986,
+      -96.71821158390077
+    ],
+    [
+      17.05267890365453,
+      -96.71911228967004
+    ],
+    [
+      17.052522877370674,
+      -96.71971654755424
+    ],
+    [
+      17.05230266283688,
+      -96.72062345084025
+    ],
+    [
+      17.05210812332424,
+      -96.72147044479762
+    ],
+    [
+      17.051934321354782,
+      -96.72210982194346
+    ],
+    [
+      17.051810882357817,
+      -96.72261078788164
+    ],
+    [
+      17.051741756483878,
+      -96.72292272955862
+    ],
+    [
+      17.051692380843985,
+      -96.72318199234313
+    ],
+    [
+      17.051631155032386,
+      -96.72338031287948
+    ],
+    [
+      17.051387239099856,
+      -96.72435538884989
+    ],
+    [
+      17.051268737317287,
+      -96.72485015727132
+    ],
+    [
+      17.05119961124274,
+      -96.72515280267312
+    ],
+    [
+      17.051164060680158,
+      -96.72532839898136
+    ],
+    [
+      17.051124560047125,
+      -96.72562897854431
+    ],
+    [
+      17.051067284114392,
+      -96.7259140643153
+    ],
+    [
+      17.050969519981756,
+      -96.72633549545505
+    ],
+    [
+      17.05091619406965,
+      -96.72647390666272
+    ],
+    [
+      17.050719678077005,
+      -96.7270058601847
+    ],
+    [
+      17.050674252240245,
+      -96.72742935716337
+    ],
+    [
+      17.050652526836153,
+      -96.72763387521648
+    ],
+    [
+      17.050804604611752,
+      -96.72815549954389
+    ],
+    [
+      17.051081109341137,
+      -96.72857383192526
+    ],
+    [
+      17.051270712347616,
+      -96.72871947356914
+    ],
+    [
+      17.051591654498118,
+      -96.72888164192437
+    ],
+    [
+      17.05173188135694,
+      -96.72893122205849
+    ],
+    [
+      17.05200443466874,
+      -96.72901385561526
+    ],
+    [
+      17.052191074207194,
+      -96.72917912272892
+    ],
+    [
+      17.052390551179705,
+      -96.7292369662187
+    ],
+    [
+      17.052513002285032,
+      -96.72928654635278
+    ],
+    [
+      17.052597928004488,
+      -96.72935265319825
+    ],
+    [
+      17.052607803085635,
+      -96.72938777245989
+    ],
+    [
+      17.052453751760222,
+      -96.7293898382988
+    ],
+    [
+      17.05211009834569,
+      -96.72935058735929
+    ],
+    [
+      17.05201035973632,
+      -96.72935265319825
+    ],
+    [
+      17.051821744992818,
+      -96.72926278920521
+    ],
+    [
+      17.05178224449886,
+      -96.72925452584953
+    ],
+    [
+      17.051750644097677,
+      -96.72929584262792
+    ],
+    [
+      17.051677568149472,
+      -96.72932063269496
+    ],
+    [
+      17.051578816822687,
+      -96.7293123693393
+    ],
+    [
+      17.051389214128932,
+      -96.72926898672198
+    ],
+    [
+      17.051260837195777,
+      -96.72918635316515
+    ],
+    [
+      17.051143322848855,
+      -96.72908099538022
+    ],
+    [
+      17.051067284114392,
+      -96.72899836182339
+    ],
+    [
+      17.051006058097922,
+      -96.72897976927311
+    ],
+    [
+      17.050913231518535,
+      -96.72895704504498
+    ],
+    [
+      17.05083916772531,
+      -96.7289591108839
+    ],
+    [
+      17.050665858334416,
+      -96.72901178977637
+    ],
+    [
+      17.050501436455963,
+      -96.72907169910506
     ]
   ],
   "trayectosPorSegmento": {
     "ida": [
       [
-        17.050542,
-        -96.729055
+        17.05053871530297,
+        -96.72905594708405
       ],
       [
-        17.050437,
-        -96.729087
+        17.050420212982136,
+        -96.72909519802353
       ],
       [
-        17.050393,
-        -96.729105
+        17.050357011713633,
+        -96.72912515268787
       ],
       [
-        17.050343,
-        -96.729138
+        17.05031059826845,
+        -96.72916233778842
       ],
       [
-        17.050321,
-        -96.729158
+        17.050260234729798,
+        -96.72922018127821
       ],
       [
-        17.050261,
-        -96.729217
+        17.050231596633132,
+        -96.72925736637879
       ],
       [
-        17.050208,
-        -96.729287
+        17.05019950220924,
+        -96.72929765023774
       ],
       [
-        17.050183,
-        -96.729312
+        17.050158026330188,
+        -96.72933070366044
       ],
       [
-        17.050156,
-        -96.729335
+        17.050112600356858,
+        -96.72934516453292
       ],
       [
-        17.050104,
-        -96.729351
+        17.050079024630335,
+        -96.72934413161344
       ],
       [
-        17.050088,
-        -96.729349
+        17.050040511289552,
+        -96.72931727570749
       ],
       [
-        17.050073,
-        -96.729343
+        17.050005948028232,
+        -96.72924187258688
       ],
       [
-        17.050064,
-        -96.729338
+        17.049994097765737,
+        -96.72913238312408
       ],
       [
-        17.05005,
-        -96.729326
+        17.050019773333524,
+        -96.72902289366132
       ],
       [
-        17.050028,
-        -96.729298
+        17.05021629006242,
+        -96.72829365252245
       ],
       [
-        17.050011,
-        -96.72925
+        17.050425644340162,
+        -96.72749417286025
       ],
       [
-        17.049996,
-        -96.729191
+        17.05057179718744,
+        -96.72695292306308
       ],
       [
-        17.049991,
-        -96.729106
+        17.050662648899742,
+        -96.72654801863472
       ],
       [
-        17.050047,
-        -96.728905
+        17.050891753021535,
+        -96.72565970789896
       ],
       [
-        17.050147,
-        -96.728527
+        17.051037905504163,
+        -96.72510606306828
       ],
       [
-        17.050341,
-        -96.727832
+        17.05125713401371,
+        -96.72419915978223
       ],
       [
-        17.050416,
-        -96.727504
+        17.051458587011876,
+        -96.72353189381094
       ],
       [
-        17.050525,
-        -96.727169
+        17.051644239582533,
+        -96.72260433213569
       ],
       [
-        17.050645,
-        -96.726736
+        17.051762741126907,
+        -96.72210439911694
       ],
       [
-        17.050779,
-        -96.72611
+        17.05201554417031,
+        -96.72116857408602
       ],
       [
-        17.050915,
-        -96.725545
+        17.052248596672868,
+        -96.72020795898801
       ],
       [
-        17.051097,
-        -96.72487
+        17.052505349093313,
+        -96.71928866066844
       ],
       [
-        17.051281,
-        -96.72413
+        17.052738400984783,
+        -96.71835283563752
       ],
       [
-        17.051434,
-        -96.723589
+        17.05291022719312,
+        -96.71748311745205
       ],
       [
-        17.051573,
-        -96.722956
+        17.053068228164733,
+        -96.71685097074239
       ],
       [
-        17.051705,
-        -96.722335
+        17.053409904808838,
+        -96.71551230712198
       ],
       [
-        17.051903,
-        -96.721616
+        17.053496805127292,
+        -96.71515491698877
       ],
       [
-        17.05211,
-        -96.720774
+        17.05360345546287,
+        -96.71471695913765
       ],
       [
-        17.052266,
-        -96.720137
+        17.053812805944503,
+        -96.71388855773056
       ],
       [
-        17.052422,
-        -96.719649
+        17.053903656080504,
+        -96.71359520860388
       ],
       [
-        17.052514,
-        -96.719229
+        17.054065606213335,
+        -96.71318204081979
       ],
       [
-        17.052668,
-        -96.718606
+        17.05415448122656,
+        -96.7130601563235
       ],
       [
-        17.052742,
-        -96.718314
+        17.05429668115974,
+        -96.71300644451155
       ],
       [
-        17.052759,
-        -96.718114
+        17.05450208087212,
+        -96.71300231283372
       ],
       [
-        17.052908,
-        -96.71755
+        17.05472723029731,
+        -96.71301883954509
       ],
       [
-        17.053079,
-        -96.716891
+        17.05565350007728,
+        -96.71291141592123
       ],
       [
-        17.053226,
-        -96.716316
+        17.056354618071353,
+        -96.7128700991428
       ],
       [
-        17.053338,
-        -96.715791
+        17.056585690185646,
+        -96.71288249417631
       ],
       [
-        17.053488,
-        -96.715189
+        17.05709918274929,
+        -96.71284530907575
       ],
       [
-        17.05365,
-        -96.714559
+        17.058007666133697,
+        -96.71275028048542
       ],
       [
-        17.053775,
-        -96.714054
+        17.058351308696526,
+        -96.71274201712973
       ],
       [
-        17.053826,
-        -96.713864
+        17.058653476634404,
+        -96.71278333390815
       ],
       [
-        17.053863,
-        -96.713726
+        17.058882570954207,
+        -96.71282878236441
       ],
       [
-        17.053984,
-        -96.713416
+        17.05921831212195,
+        -96.7129609960553
       ],
       [
-        17.054097,
-        -96.713146
+        17.06022158213165,
+        -96.71336590048371
       ],
       [
-        17.054161,
-        -96.713035
+        17.061139924953945,
+        -96.71363859122118
       ],
       [
-        17.054204,
-        -96.713011
+        17.061323592976347,
+        -96.71375427820072
       ],
       [
-        17.054269,
-        -96.713008
+        17.061623781183073,
+        -96.71394846705925
       ],
       [
-        17.054363,
-        -96.713014
+        17.061773875105434,
+        -96.71402696893823
       ],
       [
-        17.054561,
-        -96.713021
+        17.062360425197397,
+        -96.71408274658909
       ],
       [
-        17.055049,
-        -96.712989
+        17.063454523810854,
+        -96.71414059007883
       ],
       [
-        17.055583,
-        -96.712934
+        17.064368900945848,
+        -96.71419430189077
       ],
       [
-        17.056068,
-        -96.712895
+        17.064750054670753,
+        -96.71418603853508
       ],
       [
-        17.056548,
-        -96.712881
+        17.06515688110387,
+        -96.71416538014589
       ],
       [
-        17.056627,
-        -96.712885
+        17.065538033219653,
+        -96.71415298511238
       ],
       [
-        17.057106,
-        -96.71284
+        17.065747370319972,
+        -96.71417777517942
       ],
       [
-        17.057496,
-        -96.712795
+        17.065865862914208,
+        -96.71417777517942
       ],
       [
-        17.057983,
-        -96.712753
+        17.06607717452055,
+        -96.71416538014589
       ],
       [
-        17.058335,
-        -96.712737
+        17.066653836752284,
+        -96.71410753665613
       ],
       [
-        17.05874,
-        -96.7128
+        17.067374662036286,
+        -96.71401250806578
       ],
       [
-        17.05904,
-        -96.71288
+        17.068516127612526,
+        -96.71382658256293
       ],
       [
-        17.05952,
-        -96.713095
+        17.069390983180657,
+        -96.71371502726126
       ],
       [
-        17.060018,
-        -96.713278
+        17.0700407039619,
+        -96.71363239370444
       ],
       [
-        17.060555,
-        -96.713476
+        17.070325079519087,
+        -96.71359107692602
       ],
       [
-        17.060824,
-        -96.713556
+        17.07037839988781,
+        -96.71359107692602
       ],
       [
-        17.060997,
-        -96.713594
+        17.070409997136153,
+        -96.7135786818925
       ],
       [
-        17.061097,
-        -96.713617
+        17.070406047480407,
+        -96.71348778498003
       ],
       [
-        17.061203,
-        -96.713647
+        17.070360626433256,
+        -96.71307978179323
       ],
       [
-        17.061337,
-        -96.713711
+        17.070350752291112,
+        -96.71286286870658
       ],
       [
-        17.061417,
-        -96.713761
+        17.070293482256357,
+        -96.71239908786896
       ],
       [
-        17.061495,
-        -96.713841
+        17.070230287714846,
+        -96.71200967723249
       ],
       [
-        17.061548,
-        -96.71389
+        17.070200665266146,
+        -96.71174731568959
       ],
       [
-        17.061574,
-        -96.713907
+        17.07012364687752,
+        -96.71114615656377
       ],
       [
-        17.061676,
-        -96.713942
+        17.070101923736512,
+        -96.7108052931419
       ],
       [
-        17.06184,
-        -96.714004
+        17.07005452778373,
+        -96.71036010485457
       ],
       [
-        17.061892,
-        -96.714018
+        17.070007131818905,
+        -96.70984054636612
       ],
       [
-        17.062342,
-        -96.714047
+        17.069951836511397,
+        -96.70930239532736
       ],
       [
-        17.062891,
-        -96.714065
+        17.06991036502001,
+        -96.70878077099997
       ],
       [
-        17.063402,
-        -96.714101
+        17.069872843186527,
+        -96.70827773922286
       ],
       [
-        17.063841,
-        -96.714135
+        17.06983334651155,
+        -96.70774165402302
       ],
       [
-        17.064396,
-        -96.714168
+        17.069799774331248,
+        -96.70727374150758
       ],
       [
-        17.064598,
-        -96.714176
+        17.06975830280607,
+        -96.70677897308614
       ],
       [
-        17.065142,
-        -96.714163
+        17.06972473061227,
+        -96.7062532170809
       ],
       [
-        17.06566,
-        -96.714171
+        17.069708931930734,
+        -96.70607968661162
       ],
       [
-        17.065856,
-        -96.714189
+        17.069673384892408,
+        -96.70570680268648
       ],
       [
-        17.066144,
-        -96.714152
+        17.06960722788638,
+        -96.70507878765468
       ],
       [
-        17.066643,
-        -96.714099
+        17.069553907297287,
+        -96.70459951302517
       ],
       [
-        17.067198,
-        -96.714024
+        17.069528234415625,
+        -96.70436090862985
       ],
       [
-        17.06768,
-        -96.713954
+        17.069510460880096,
+        -96.70398699178529
       ],
       [
-        17.068128,
-        -96.713885
+        17.0694828131548,
+        -96.70359138363203
       ],
       [
-        17.068768,
-        -96.713803
+        17.06944726607339,
+        -96.70314206366685
       ],
       [
-        17.069301,
-        -96.713727
+        17.069397895115767,
+        -96.70260804430595
       ],
       [
-        17.069764,
-        -96.713673
+        17.069344574466854,
+        -96.70202237897202
       ],
       [
-        17.070226,
-        -96.713604
+        17.069270517984755,
+        -96.70110927816923
       ],
       [
-        17.070341,
-        -96.713591
+        17.069221146980368,
+        -96.70057732464724
       ],
       [
-        17.070367,
-        -96.713585
+        17.069183625008293,
+        -96.70010321461501
       ],
       [
-        17.070386,
-        -96.71357
+        17.069126354615314,
+        -96.6994473107578
       ],
       [
-        17.070399,
-        -96.713533
+        17.06908883262418,
+        -96.69891122555796
       ],
       [
-        17.070395,
-        -96.713468
+        17.069052298046614,
+        -96.69845467515657
       ],
       [
-        17.070372,
-        -96.713165
+        17.069014776040586,
+        -96.6979795322049
       ],
       [
-        17.070316,
-        -96.712567
+        17.06895158106601,
+        -96.69750955385051
       ],
       [
-        17.070301,
-        -96.712381
+        17.06889233575791,
+        -96.6969858636842
       ],
       [
-        17.070238,
-        -96.712057
+        17.068854813719714,
+        -96.69639606667243
       ],
       [
-        17.070187,
-        -96.711608
+        17.068825191052657,
+        -96.69591162744562
       ],
       [
-        17.070152,
-        -96.711127
+        17.068777794775578,
+        -96.69543338573554
       ],
       [
-        17.07011,
-        -96.710571
+        17.06873434817768,
+        -96.6949262222806
       ],
       [
-        17.07007,
-        -96.710054
+        17.068698800953698,
+        -96.69437980788616
       ],
       [
-        17.070013,
-        -96.709546
+        17.068661278876586,
+        -96.69386438107553
       ],
       [
-        17.069956,
-        -96.709027
+        17.06862770648541,
+        -96.69336341513736
       ],
       [
-        17.069906,
-        -96.708615
+        17.068586234699737,
+        -96.69278807899802
       ],
       [
-        17.069839,
-        -96.707926
+        17.068524027003946,
+        -96.69198446765802
       ],
       [
-        17.069783,
-        -96.707142
+        17.06849835398059,
+        -96.69170557940377
       ],
       [
-        17.069731,
-        -96.706411
+        17.068401586399265,
+        -96.69080487363449
       ],
       [
-        17.069651,
-        -96.705651
+        17.068340366066803,
+        -96.69029977601846
       ],
       [
-        17.069554,
-        -96.704851
+        17.068314693018177,
+        -96.69003638155613
       ],
       [
-        17.069495,
-        -96.703903
+        17.068243598403555,
+        -96.68967692558397
       ],
       [
-        17.069452,
-        -96.702985
+        17.06812609474501,
+        -96.68909849068628
       ],
       [
-        17.069387,
-        -96.702216
+        17.06801550299879,
+        -96.68868532290222
       ],
       [
-        17.069293,
-        -96.70131
+        17.06782295471282,
+        -96.68798706934713
       ],
       [
-        17.069224,
-        -96.700467
+        17.067636330799903,
+        -96.68738177854347
       ],
       [
-        17.069149,
-        -96.699596
+        17.067482291874043,
+        -96.68687977968582
       ],
       [
-        17.069076,
-        -96.698755
+        17.067350963715047,
+        -96.68643252555955
       ],
       [
-        17.068997,
-        -96.697867
+        17.06713767868847,
+        -96.6857415024407
       ],
       [
-        17.068904,
-        -96.697139
+        17.06698462678308,
+        -96.68520128556302
       ],
       [
-        17.068842,
-        -96.696194
+        17.066722957105686,
+        -96.68435015992785
       ],
       [
-        17.068746,
-        -96.695134
+        17.066570892294415,
+        -96.68382027224477
       ],
       [
-        17.068699,
-        -96.694287
+        17.06640500326809,
+        -96.6832511336222
       ],
       [
-        17.068626,
-        -96.693346
+        17.066243063838265,
+        -96.68271091674454
       ],
       [
-        17.068541,
-        -96.692279
+        17.06594782024787,
+        -96.68167799728437
       ],
       [
-        17.068474,
-        -96.691483
+        17.065664425459254,
+        -96.68070705299179
       ],
       [
-        17.068389,
-        -96.69064
+        17.065404728811707,
+        -96.67981667641713
       ],
       [
-        17.068323,
-        -96.690107
+        17.0653079596263,
+        -96.6794644508812
       ],
       [
-        17.068311,
-        -96.690018
+        17.065311909389955,
+        -96.6794231341028
       ],
       [
-        17.068097,
-        -96.688997
+        17.06540077905002,
+        -96.67933636886814
       ],
       [
-        17.067916,
-        -96.68831
+        17.06545607570604,
+        -96.67928678873406
       ],
       [
-        17.067671,
-        -96.687494
+        17.065661463142117,
+        -96.67922481356645
       ],
       [
-        17.067418,
-        -96.68668
+        17.06573848337237,
+        -96.6791504433653
       ],
       [
-        17.067221,
-        -96.685991
+        17.065854013658168,
+        -96.6790264930301
       ],
       [
-        17.066996,
-        -96.685269
+        17.065990280057182,
+        -96.67885089672185
       ],
       [
-        17.066693,
-        -96.684229
+        17.066396116351807,
+        -96.6783726550118
       ],
       [
-        17.066489,
-        -96.683524
+        17.06680985122792,
+        -96.67786549155683
       ],
       [
-        17.06627,
-        -96.682784
+        17.067267032136453,
+        -96.67732527467918
       ],
       [
-        17.066074,
-        -96.682098
+        17.06785257753898,
+        -96.67661049441274
       ],
       [
-        17.065879,
-        -96.681464
+        17.068506253372764,
+        -96.67579345511973
       ],
       [
-        17.065774,
-        -96.681117
+        17.069046373519846,
+        -96.67512412330954
       ],
       [
-        17.065592,
-        -96.680511
+        17.06960525305002,
+        -96.67444136354635
       ],
       [
-        17.065467,
-        -96.680043
+        17.070215476491082,
+        -96.67369456277663
       ],
       [
-        17.06536,
-        -96.679637
+        17.071090324091735,
+        -96.67265028120242
       ],
       [
-        17.065316,
-        -96.679531
+        17.07137173582268,
+        -96.67231045070001
       ],
       [
-        17.065318,
-        -96.679445
+        17.07154650710508,
+        -96.67209250469392
       ],
       [
-        17.065337,
-        -96.679402
+        17.07178940929347,
+        -96.67180535308398
       ],
       [
-        17.065376,
-        -96.679336
+        17.072072794780237,
+        -96.67144693003132
       ],
       [
-        17.065653,
-        -96.67922
+        17.072336431762956,
+        -96.67113498835434
       ],
       [
-        17.065736,
-        -96.679165
+        17.07268695975852,
+        -96.67069393174482
       ],
       [
-        17.066136,
-        -96.678684
+        17.073110554682756,
+        -96.67016610990068
       ],
       [
-        17.066624,
-        -96.67809
+        17.073389988570124,
+        -96.66983454275396
       ],
       [
-        17.067027,
-        -96.677615
+        17.073521312478622,
+        -96.66967444023764
       ],
       [
-        17.067431,
-        -96.67712
+        17.073795808770743,
+        -96.66935010352715
       ],
       [
-        17.06789,
-        -96.676545
+        17.074055493740044,
+        -96.66904952396425
       ],
       [
-        17.068312,
-        -96.676031
+        17.074137447476602,
+        -96.6689544953739
       ],
       [
-        17.068796,
-        -96.675428
+        17.074556102147387,
+        -96.66841117973783
       ],
       [
-        17.069397,
-        -96.674693
+        17.075028074918382,
+        -96.66784617279312
       ],
       [
-        17.069912,
-        -96.674068
+        17.075455614075477,
+        -96.66733694349925
       ],
       [
-        17.070497,
-        -96.673373
+        17.075699498559867,
+        -96.66704462729203
       ],
       [
-        17.071034,
-        -96.672712
+        17.075924622416267,
+        -96.6667388831318
       ],
       [
-        17.07155,
-        -96.67211
+        17.076227749284897,
+        -96.66637632840128
       ],
       [
-        17.071992,
-        -96.671563
+        17.076536799949974,
+        -96.66600137863725
       ],
       [
-        17.072182,
-        -96.67132
+        17.076893244330336,
+        -96.66556651954451
       ],
       [
-        17.072731,
-        -96.670635
+        17.077231915229607,
+        -96.66515851635774
       ],
       [
-        17.073132,
-        -96.670155
+        17.07751924195349,
+        -96.6648248833721
       ],
       [
-        17.073774,
-        -96.669373
+        17.07795072489635,
+        -96.66428673233335
       ],
       [
-        17.074262,
-        -96.668788
+        17.07833481299193,
+        -96.66382295149575
       ],
       [
-        17.074647,
-        -96.668294
+        17.078687304455528,
+        -96.66339428991978
       ],
       [
-        17.074944,
-        -96.667949
+        17.078968704725522,
+        -96.66306065693414
       ],
       [
-        17.075459,
-        -96.667316
+        17.07915729203725,
+        -96.6628282500556
       ],
       [
-        17.075961,
-        -96.666722
+        17.079342917058355,
+        -96.66258861274082
       ],
       [
-        17.076423,
-        -96.666131
+        17.07962826579962,
+        -96.66226117727196
       ],
       [
-        17.07701,
-        -96.665449
+        17.07986424591669,
+        -96.66197195982309
       ],
       [
-        17.077543,
-        -96.664788
+        17.080198961972226,
+        -96.66155775911957
       ],
       [
-        17.078043,
-        -96.664188
+        17.080577121276725,
+        -96.66108364908735
       ],
       [
-        17.078364,
-        -96.663786
+        17.080742997700952,
+        -96.66088946022884
       ],
       [
-        17.078746,
-        -96.663322
+        17.08103624316133,
+        -96.66053723469291
       ],
       [
-        17.079161,
-        -96.662815
+        17.08133541229717,
+        -96.66017881164022
       ],
       [
-        17.07958,
-        -96.662307
+        17.081852786171524,
+        -96.6595415003333
       ],
       [
-        17.079934,
-        -96.661876
+        17.08252221054257,
+        -96.65873788899327
       ],
       [
-        17.080325,
-        -96.661397
+        17.082996137847687,
+        -96.65815119073989
       ],
       [
-        17.080661,
-        -96.660982
+        17.083199531280016,
+        -96.65789296087482
       ],
       [
-        17.080886,
-        -96.660729
+        17.08328641772715,
+        -96.65775248382823
       ],
       [
-        17.081207,
-        -96.660333
+        17.08347203863765,
+        -96.65755003161405
       ],
       [
-        17.081595,
-        -96.659848
+        17.08407036861245,
+        -96.65689516067629
       ],
       [
-        17.081886,
-        -96.659508
+        17.08435867213916,
+        -96.6566224699388
       ],
       [
-        17.082261,
-        -96.659049
+        17.08459760828575,
+        -96.65642621524135
       ],
       [
-        17.082558,
-        -96.658689
+        17.084913556439126,
+        -96.65621136799363
       ],
       [
-        17.082903,
-        -96.658266
+        17.085551375142103,
+        -96.65583745114904
       ],
       [
-        17.08318,
-        -96.657896
+        17.085784385764875,
+        -96.65573829088086
       ],
       [
-        17.083211,
-        -96.657842
+        17.086094407921568,
+        -96.65564326229052
       ],
       [
-        17.083276,
-        -96.657833
+        17.08622078623241,
+        -96.65562260390132
       ],
       [
-        17.083401,
-        -96.65783
+        17.086983003602885,
+        -96.65542841504279
       ],
       [
-        17.08346,
-        -96.657818
+        17.08776496429827,
+        -96.65525075289563
       ],
       [
-        17.083554,
-        -96.657792
+        17.088592338330752,
+        -96.65505656403712
       ],
       [
-        17.083583,
-        -96.657764
+        17.08974157253943,
+        -96.65480453168882
       ],
       [
-        17.083771,
-        -96.657555
+        17.090209557635117,
+        -96.65465579128656
       ],
       [
-        17.08402,
-        -96.657253
+        17.090264846935884,
+        -96.65462273786382
       ],
       [
-        17.084058,
-        -96.657219
+        17.090430714739774,
+        -96.65465165960872
       ],
       [
-        17.084103,
-        -96.657194
+        17.09054721703757,
+        -96.65464752793089
       ],
       [
-        17.084138,
-        -96.657186
+        17.091273873793483,
+        -96.65447812913942
       ],
       [
-        17.084176,
-        -96.657199
+        17.091820839101974,
+        -96.65436244215988
       ],
       [
-        17.084207,
-        -96.657218
+        17.09212295282593,
+        -96.65437070551556
       ],
       [
-        17.084212,
-        -96.657243
+        17.092300666552383,
+        -96.65440375893829
       ],
       [
-        17.084211,
-        -96.657889
+        17.092833806714783,
+        -96.65458555276327
       ],
       [
-        17.084218,
-        -96.657964
+        17.09380925180376,
+        -96.6549429428965
       ],
       [
-        17.08422,
-        -96.65797
+        17.09544419689611,
+        -96.65551311443853
+      ],
+      [
+        17.096664472650165,
+        -96.6559469406118
+      ],
+      [
+        17.09750167987091,
+        -96.6562506189331
+      ],
+      [
+        17.09775047185749,
+        -96.65637456926832
+      ],
+      [
+        17.097987416297673,
+        -96.65654809973765
+      ],
+      [
+        17.098204615103057,
+        -96.65672989356263
+      ],
+      [
+        17.098342832392802,
+        -96.65689102899842
+      ],
+      [
+        17.099373535233482,
+        -96.65814912490094
+      ],
+      [
+        17.100846522112935,
+        -96.65993194388923
+      ],
+      [
+        17.101679761542396,
+        -96.66096692918835
+      ],
+      [
+        17.10179823130074,
+        -96.66123135657017
+      ],
+      [
+        17.10198383377061,
+        -96.661702367844
+      ],
+      [
+        17.10212007376374,
+        -96.66211346978916
+      ],
+      [
+        17.102206951388474,
+        -96.66264232455279
+      ],
+      [
+        17.10228987999246,
+        -96.66335090730246
+      ],
+      [
+        17.102471532995935,
+        -96.66442720938
+      ],
+      [
+        17.102558410456698,
+        -96.66510273870696
       ]
     ],
     "regreso": [
       [
-        17.084212,
-        -96.657974
+        17.10255421467116,
+        -96.6651019640168
       ],
       [
-        17.084207,
-        -96.657917
+        17.102435745393763,
+        -96.66425703589836
       ],
       [
-        17.084213,
-        -96.657507
+        17.102333071959055,
+        -96.66358047365195
       ],
       [
-        17.084215,
-        -96.657286
+        17.102225462240767,
+        -96.66289874680824
       ],
       [
-        17.084213,
-        -96.657232
+        17.102183997929043,
+        -96.66244736100411
       ],
       [
-        17.084199,
-        -96.657208
+        17.102105018262137,
+        -96.6620641478844
       ],
       [
-        17.084182,
-        -96.657196
+        17.101980625218836,
+        -96.66165304593925
       ],
       [
-        17.084143,
-        -96.657178
+        17.101791073754963,
+        -96.66119546261838
       ],
       [
-        17.084116,
-        -96.657186
+        17.101608432839036,
+        -96.66090004765277
       ],
       [
-        17.084051,
-        -96.657219
+        17.10127869148854,
+        -96.66045382644599
       ],
       [
-        17.083756,
-        -96.657567
+        17.100593538432253,
+        -96.6596419517503
       ],
       [
-        17.083555,
-        -96.657781
+        17.099916280916656,
+        -96.65881664910158
       ],
       [
-        17.083379,
-        -96.657848
+        17.099152141929,
+        -96.65787875823175
       ],
       [
-        17.08326,
-        -96.657912
+        17.098405770588958,
+        -96.65697185494571
       ],
       [
-        17.083114,
-        -96.658099
+        17.09814908134168,
+        -96.65669606544984
       ],
       [
-        17.08278,
-        -96.658541
+        17.097935831544163,
+        -96.65651840330271
       ],
       [
-        17.082451,
-        -96.658941
+        17.097746275963637,
+        -96.65638412377288
       ],
       [
-        17.082032,
-        -96.659427
+        17.09746984039625,
+        -96.65624261380682
       ],
       [
-        17.081634,
-        -96.659926
+        17.097076906276605,
+        -96.65610007092134
       ],
       [
-        17.081146,
-        -96.660512
+        17.09642727970813,
+        -96.65586456528442
       ],
       [
-        17.080692,
-        -96.661064
+        17.09597115757227,
+        -96.6557044627681
       ],
       [
-        17.080326,
-        -96.661503
+        17.095659177286386,
+        -96.65559703914424
       ],
       [
-        17.07984,
-        -96.662105
+        17.095139867170857,
+        -96.65541214656085
       ],
       [
-        17.079294,
-        -96.662758
+        17.09461364460761,
+        -96.65521795770235
       ],
       [
-        17.078758,
-        -96.663428
+        17.09408840784657,
+        -96.65504132847467
       ],
       [
-        17.078207,
-        -96.664105
+        17.093660911419825,
+        -96.65487812719995
       ],
       [
-        17.077701,
-        -96.664717
+        17.093009298351184,
+        -96.65465501659655
       ],
       [
-        17.077178,
-        -96.66537
+        17.092635113452936,
+        -96.65453313210023
       ],
       [
-        17.076548,
-        -96.66614
+        17.09231819109122,
+        -96.65441951095963
       ],
       [
-        17.076087,
-        -96.666701
+        17.092159236058848,
+        -96.65437199666447
       ],
       [
-        17.075669,
-        -96.667217
+        17.091954865103677,
+        -96.654357535792
       ],
       [
-        17.075232,
-        -96.667752
+        17.09166262412136,
+        -96.65438852337581
       ],
       [
-        17.074884,
-        -96.668193
+        17.090920171996867,
+        -96.6545475929727
       ],
       [
-        17.074598,
-        -96.668525
+        17.09050254137689,
+        -96.65464262156303
       ],
       [
-        17.07425,
-        -96.668957
+        17.09043342983651,
+        -96.65464881907977
       ],
       [
-        17.073608,
-        -96.669739
+        17.090250777785002,
+        -96.65465088491868
       ],
       [
-        17.07309,
-        -96.670387
+        17.090145135705924,
+        -96.65466741163007
       ],
       [
-        17.072646,
-        -96.670921
+        17.089726516037395,
+        -96.65481202035448
       ],
       [
-        17.072209,
-        -96.671459
+        17.089177569952696,
+        -96.65494113528702
       ],
       [
-        17.071818,
-        -96.671916
+        17.088360071707356,
+        -96.65512706078985
       ],
       [
-        17.071391,
-        -96.672433
+        17.087595885322354,
+        -96.65530059125916
       ],
       [
-        17.070901,
-        -96.673012
+        17.086652989534596,
+        -96.65552266894309
       ],
       [
-        17.070464,
-        -96.673555
+        17.086149451610446,
+        -96.6556445534394
       ],
       [
-        17.069896,
-        -96.674252
+        17.086094161088834,
+        -96.65568587021781
       ],
       [
-        17.069471,
-        -96.674747
+        17.086048743862378,
+        -96.65572512115727
       ],
       [
-        17.068996,
-        -96.675334
+        17.085674544988503,
+        -96.65586559820389
       ],
       [
-        17.068634,
-        -96.675778
+        17.085259864620216,
+        -96.6560587541429
       ],
       [
-        17.068133,
-        -96.676391
+        17.085086093524936,
+        -96.65616617776679
       ],
       [
-        17.067636,
-        -96.677
+        17.08456675394519,
+        -96.65653699585299
       ],
       [
-        17.067154,
-        -96.677593
+        17.084313994995114,
+        -96.65676836981207
       ],
       [
-        17.066824,
-        -96.677987
+        17.08409085594969,
+        -96.65697598662358
       ],
       [
-        17.066221,
-        -96.678704
+        17.083705792367084,
+        -96.65740774695793
       ],
       [
-        17.065862,
-        -96.679131
+        17.08330986718747,
+        -96.65786326443984
       ],
       [
-        17.065706,
-        -96.679323
+        17.08300477713633,
+        -96.65827126762665
       ],
       [
-        17.065679,
-        -96.679363
+        17.08274312993104,
+        -96.65857597886738
       ],
       [
-        17.065647,
-        -96.679401
+        17.082545660098997,
+        -96.65882801121566
       ],
       [
-        17.06563,
-        -96.679443
+        17.082185277116402,
+        -96.65925254111382
       ],
       [
-        17.065611,
-        -96.679488
+        17.081812057841276,
+        -96.65970186107897
       ],
       [
-        17.065599,
-        -96.679537
+        17.08160471347675,
+        -96.65996215678294
       ],
       [
-        17.065592,
-        -96.679599
+        17.08122260682953,
+        -96.66042180594272
       ],
       [
-        17.065585,
-        -96.679665
+        17.080804954482257,
+        -96.66093310107551
       ],
       [
-        17.065577,
-        -96.679805
+        17.08025400740169,
+        -96.66159107077165
       ],
       [
-        17.06564,
-        -96.680086
+        17.08010590307017,
+        -96.66178319379122
       ],
       [
-        17.06586,
-        -96.680807
+        17.07964974098998,
+        -96.66232754234674
       ],
       [
-        17.066193,
-        -96.681928
+        17.079121499957388,
+        -96.6629896437207
       ],
       [
-        17.066539,
-        -96.683067
+        17.07889736732882,
+        -96.66326749905552
       ],
       [
-        17.066862,
-        -96.684174
+        17.078600169022657,
+        -96.6636155929136
       ],
       [
-        17.067119,
-        -96.68501
+        17.078255576373724,
+        -96.66404218865065
       ],
       [
-        17.067535,
-        -96.686406
+        17.077871488114955,
+        -96.66452456203855
       ],
       [
-        17.067916,
-        -96.687727
+        17.07754861639602,
+        -96.66491603851397
       ],
       [
-        17.068131,
-        -96.688426
+        17.07738668663844,
+        -96.66511435905032
       ],
       [
-        17.068179,
-        -96.688668
+        17.07719316064619,
+        -96.66535089760667
       ],
       [
-        17.068351,
-        -96.689403
+        17.076845603257986,
+        -96.66577646042428
       ],
       [
-        17.068525,
-        -96.690267
+        17.076603695034493,
+        -96.66607497414827
       ],
       [
-        17.068573,
-        -96.690909
+        17.076191956642823,
+        -96.66658420344216
       ],
       [
-        17.068662,
-        -96.692127
+        17.075890804485873,
+        -96.66694262649482
       ],
       [
-        17.068769,
-        -96.693471
+        17.075759482245513,
+        -96.66710479485008
       ],
       [
-        17.068837,
-        -96.694282
+        17.07546326632628,
+        -96.66746011914438
       ],
       [
-        17.068908,
-        -96.695314
+        17.07520160853967,
+        -96.66778962045215
       ],
       [
-        17.068902,
-        -96.695637
+        17.07497450903111,
+        -96.66807264038427
       ],
       [
-        17.068917,
-        -96.695828
+        17.074466989999582,
+        -96.66869755665765
       ],
       [
-        17.068943,
-        -96.696366
+        17.074043398155382,
+        -96.66920265427368
       ],
       [
-        17.068974,
-        -96.696899
+        17.073704721466775,
+        -96.6696251183329
       ],
       [
-        17.06898,
-        -96.696992
+        17.073326548227822,
+        -96.67009303084838
       ],
       [
-        17.069015,
-        -96.697186
+        17.073088585039585,
+        -96.6703853470556
       ],
       [
-        17.069104,
-        -96.697373
+        17.0728614829586,
+        -96.67066216947093
       ],
       [
-        17.06917,
-        -96.697787
+        17.072659065653404,
+        -96.67090490554408
       ],
       [
-        17.069241,
-        -96.698864
+        17.07228089029475,
+        -96.67137075222058
       ],
       [
-        17.069322,
-        -96.699821
+        17.071981706634997,
+        -96.67174157030682
       ],
       [
-        17.0694,
-        -96.700477
+        17.071613403979157,
+        -96.67215577101032
       ],
       [
-        17.069494,
-        -96.701538
+        17.07127669769784,
+        -96.67255034624411
       ],
       [
-        17.069557,
-        -96.702256
+        17.07086790978302,
+        -96.67307403641045
       ],
       [
-        17.069625,
-        -96.703271
+        17.070544038528627,
+        -96.67345621661069
       ],
       [
-        17.06969,
-        -96.704073
+        17.07004835643481,
+        -96.67406460617276
       ],
       [
-        17.06976,
-        -96.704971
+        17.069745219525366,
+        -96.67441476586974
       ],
       [
-        17.069866,
-        -96.706371
+        17.06934926470971,
+        -96.67490127093548
       ],
       [
-        17.069973,
-        -96.707628
+        17.06898490654354,
+        -96.67534232754498
       ],
       [
-        17.070025,
-        -96.708275
+        17.068614623125445,
+        -96.67580197670479
       ],
       [
-        17.070121,
-        -96.709307
+        17.068212741357513,
+        -96.67629261344837
       ],
       [
-        17.070204,
-        -96.710059
+        17.068076476581258,
+        -96.67645581472307
       ],
       [
-        17.070263,
-        -96.710892
+        17.067610410797222,
+        -96.67703528254022
       ],
       [
-        17.070324,
-        -96.711673
+        17.067504755891974,
+        -96.67715406827814
       ],
       [
-        17.070343,
-        -96.711974
+        17.067240124651782,
+        -96.67746600995513
       ],
       [
-        17.070336,
-        -96.71205
+        17.067166067334536,
+        -96.67756826898164
       ],
       [
-        17.070316,
-        -96.712146
+        17.067108796322373,
+        -96.67765296837739
       ],
       [
-        17.070283,
-        -96.712236
+        17.0667947928744,
+        -96.6780165560274
       ],
       [
-        17.070251,
-        -96.712345
+        17.066618042273497,
+        -96.6782262386778
       ],
       [
-        17.07023,
-        -96.712439
+        17.06630798774239,
+        -96.67859189216672
       ],
       [
-        17.07023,
-        -96.712501
+        17.066119387441265,
+        -96.67881396985064
       ],
       [
-        17.070273,
-        -96.712985
+        17.065983121136508,
+        -96.67898750031996
       ],
       [
-        17.070308,
-        -96.713337
+        17.06578069636969,
+        -96.67923436807095
       ],
       [
-        17.070308,
-        -96.71344
+        17.065697751523782,
+        -96.67933766001694
       ],
       [
-        17.070298,
-        -96.71352
+        17.065660228843285,
+        -96.67937897679536
       ],
       [
-        17.070269,
-        -96.713592
+        17.065638505182708,
+        -96.67943062276835
       ],
       [
-        17.070241,
-        -96.713665
+        17.06559505785396,
+        -96.67952358551977
       ],
       [
-        17.070218,
-        -96.713704
+        17.06558518345966,
+        -96.67958762652633
       ],
       [
-        17.070145,
-        -96.713721
+        17.06557530906483,
+        -96.67978388122377
       ],
       [
-        17.069346,
-        -96.713834
+        17.06558123370179,
+        -96.67988510733083
       ],
       [
-        17.068483,
-        -96.713936
+        17.065725399809846,
+        -96.68040466581931
       ],
       [
-        17.067673,
-        -96.714043
+        17.066074952787602,
+        -96.68152021883633
       ],
       [
-        17.067015,
-        -96.714137
+        17.066433392025605,
+        -96.68271220789337
       ],
       [
-        17.066195,
-        -96.71424
+        17.06685897601207,
+        -96.68416759141276
       ],
       [
-        17.065801,
-        -96.714311
+        17.06716804219671,
+        -96.68516539161128
       ],
       [
-        17.065646,
-        -96.71433
+        17.067467233574778,
+        -96.68621690362174
       ],
       [
-        17.065574,
-        -96.714344
+        17.0678523306821,
+        -96.68747190076587
       ],
       [
-        17.065521,
-        -96.714352
+        17.06814065927812,
+        -96.68849862270929
       ],
       [
-        17.06549,
-        -96.714354
+        17.068351968308754,
+        -96.68936627505583
       ],
       [
-        17.06527,
-        -96.714365
+        17.06845466046155,
+        -96.68994677579246
       ],
       [
-        17.065115,
-        -96.714336
+        17.068541553777465,
+        -96.69033308767057
       ],
       [
-        17.0645,
-        -96.714275
+        17.06856327710012,
+        -96.69082062565577
       ],
       [
-        17.063861,
-        -96.714219
+        17.06862647220619,
+        -96.69165109290172
       ],
       [
-        17.063151,
-        -96.714178
+        17.068703491212798,
+        -96.69264062974459
       ],
       [
-        17.062259,
-        -96.714131
+        17.068729164207927,
+        -96.69300834907243
       ],
       [
-        17.061835,
-        -96.714115
+        17.068815069973652,
+        -96.69397516168715
       ],
       [
-        17.06142,
-        -96.714049
+        17.06887629015039,
+        -96.69475811463795
       ],
       [
-        17.061338,
-        -96.71401
+        17.06888813921453,
+        -96.69500188363057
       ],
       [
-        17.061092,
-        -96.713909
+        17.068921711558847,
+        -96.69530969362968
       ],
       [
-        17.060571,
-        -96.713688
+        17.068905912809335,
+        -96.69555966013905
       ],
       [
-        17.059863,
-        -96.713395
+        17.068896038590204,
+        -96.69566088624613
       ],
       [
-        17.059095,
-        -96.713075
+        17.068931585776618,
+        -96.69605546147993
       ],
       [
-        17.058693,
-        -96.712942
+        17.068965158113123,
+        -96.69676404422962
       ],
       [
-        17.058634,
-        -96.712919
+        17.06896713295626,
+        -96.69696856228273
       ],
       [
-        17.058558,
-        -96.712901
+        17.069030327925564,
+        -96.69717514617479
       ],
       [
-        17.058481,
-        -96.712892
+        17.069119195814945,
+        -96.69745403442901
       ],
       [
-        17.058191,
-        -96.712882
+        17.069134994546403,
+        -96.69767301335459
       ],
       [
-        17.057726,
-        -96.712923
+        17.069236698848144,
+        -96.69877823717697
       ],
       [
-        17.057132,
-        -96.712978
+        17.069317667281748,
+        -96.69980495912039
       ],
       [
-        17.056731,
-        -96.71302
+        17.06940258535729,
+        -96.70078210092973
       ],
       [
-        17.056621,
-        -96.713011
+        17.069457880827557,
+        -96.70137602961933
       ],
       [
-        17.056483,
-        -96.713028
+        17.069575383647493,
+        -96.70259694042124
       ],
       [
-        17.056348,
-        -96.713067
+        17.06964450291877,
+        -96.70356168719707
       ],
       [
-        17.056213,
-        -96.713097
+        17.06972349634031,
+        -96.70453676316745
       ],
       [
-        17.055748,
-        -96.713134
+        17.069780766550004,
+        -96.70520299621928
       ],
       [
-        17.055176,
-        -96.713194
+        17.069849885745207,
+        -96.70596322494197
       ],
       [
-        17.054768,
-        -96.713223
+        17.069908143332693,
+        -96.70668730148354
       ],
       [
-        17.054633,
-        -96.713251
+        17.06998516181028,
+        -96.70754049295765
       ],
       [
-        17.054578,
-        -96.713288
+        17.070020708789215,
+        -96.70798051664771
       ],
       [
-        17.054531,
-        -96.713321
+        17.070081928570392,
+        -96.70869736275306
       ],
       [
-        17.05446,
-        -96.713391
+        17.07013722383935,
+        -96.70927269889239
       ],
       [
-        17.054398,
-        -96.713438
+        17.070184619771126,
+        -96.7098790226155
       ],
       [
-        17.054335,
-        -96.713495
+        17.070233003105734,
+        -96.71041407489588
       ],
       [
-        17.054227,
-        -96.713575
+        17.07028434867159,
+        -96.71108547254497
       ],
       [
-        17.054131,
-        -96.713664
+        17.07032779490859,
+        -96.71168663167082
       ],
       [
-        17.054125,
-        -96.713665
+        17.070343593537718,
+        -96.71199340875049
       ],
       [
-        17.054075,
-        -96.713747
+        17.070315945935867,
+        -96.7121328528776
       ],
       [
-        17.053927,
-        -96.714293
+        17.07027052486679,
+        -96.71228159327988
       ],
       [
-        17.053782,
-        -96.714851
+        17.07023892759482,
+        -96.71241174113186
       ],
       [
-        17.053666,
-        -96.715311
+        17.07023892759482,
+        -96.71247991381624
       ],
       [
-        17.053585,
-        -96.715637
+        17.070282373842396,
+        -96.713069710828
       ],
       [
-        17.053425,
-        -96.716247
+        17.07030409696239,
+        -96.71334653324334
       ],
       [
-        17.053259,
-        -96.716873
+        17.070296197646318,
+        -96.71345498978663
       ],
       [
-        17.053085,
-        -96.71754
+        17.070280399013182,
+        -96.71351696495425
       ],
       [
-        17.052919,
-        -96.718195
+        17.07025670106096,
+        -96.71362025690024
       ],
       [
-        17.052768,
-        -96.71878
+        17.070233003105734,
+        -96.71367603455111
       ],
       [
-        17.052647,
-        -96.719244
+        17.07020338065746,
+        -96.71370702213493
       ],
       [
-        17.052513,
-        -96.719772
+        17.069646477754713,
+        -96.71378552401389
       ],
       [
-        17.052355,
-        -96.720461
+        17.06899083107226,
+        -96.7138784867653
       ],
       [
-        17.052191,
-        -96.721082
+        17.06812782274051,
+        -96.71397971287242
       ],
       [
-        17.052035,
-        -96.721731
+        17.06709595971379,
+        -96.71411915699952
       ],
       [
-        17.051909,
-        -96.722193
+        17.066402781539054,
+        -96.71421418558988
       ],
       [
-        17.051791,
-        -96.722689
+        17.06581821902597,
+        -96.71430095082452
       ],
       [
-        17.051683,
-        -96.723186
+        17.065582221141266,
+        -96.71434433344186
       ],
       [
-        17.051548,
-        -96.723708
+        17.065453853965707,
+        -96.71437118934782
       ],
       [
-        17.051455,
-        -96.724104
+        17.065364984330905,
+        -96.71436705766999
       ],
       [
-        17.051327,
-        -96.724628
+        17.06470734771826,
+        -96.71429062162991
       ],
       [
-        17.051266,
-        -96.724875
+        17.064344955381443,
+        -96.71425343652936
       ],
       [
-        17.05124,
-        -96.724984
+        17.063990461924345,
+        -96.71422038310662
       ],
       [
-        17.051221,
-        -96.72506
+        17.063332820468883,
+        -96.71419352720066
       ],
       [
-        17.05121,
-        -96.725086
+        17.062659377418218,
+        -96.7141460129055
       ],
       [
-        17.051192,
-        -96.725166
+        17.062005681106953,
+        -96.71411709116059
       ],
       [
-        17.051179,
-        -96.725215
+        17.06185459991178,
+        -96.71411295948278
       ],
       [
-        17.05116,
-        -96.725305
+        17.0617617787247,
+        -96.71409643277138
       ],
       [
-        17.051144,
-        -96.725564
+        17.061476402658332,
+        -96.71405305015409
       ],
       [
-        17.051078,
-        -96.725855
+        17.06131347149055,
+        -96.71400347001997
       ],
       [
-        17.050956,
-        -96.726378
+        17.060963909596257,
+        -96.7138423345842
       ],
       [
-        17.050867,
-        -96.726609
+        17.060399079389498,
+        -96.71360476310834
       ],
       [
-        17.050753,
-        -96.726893
+        17.060083089717264,
+        -96.71348701028988
       ],
       [
-        17.05068,
-        -96.727136
+        17.059603179379657,
+        -96.71329075559244
       ],
       [
-        17.050686,
-        -96.727261
+        17.059103518334716,
+        -96.71308004002256
       ],
       [
-        17.050657,
-        -96.727578
+        17.05884085013456,
+        -96.7129839785128
       ],
       [
-        17.050658,
-        -96.727716
+        17.058552507173594,
+        -96.71291167415059
       ],
       [
-        17.050742,
-        -96.728003
+        17.058366861469956,
+        -96.71289101576137
       ],
       [
-        17.050855,
-        -96.728253
+        17.058201952631606,
+        -96.71288275240569
       ],
       [
-        17.050965,
-        -96.728415
+        17.05789780900282,
+        -96.71291580582842
       ],
       [
-        17.051099,
-        -96.728577
+        17.05757589020673,
+        -96.71293853005653
       ],
       [
-        17.051287,
-        -96.728729
+        17.05712954789031,
+        -96.71297984683494
       ],
       [
-        17.051446,
-        -96.728816
+        17.056780965649043,
+        -96.71300463690197
       ],
       [
-        17.051646,
-        -96.728906
+        17.05666147980187,
+        -96.71301290025765
       ],
       [
-        17.051805,
-        -96.728964
+        17.05647681970586,
+        -96.7130376903247
       ],
       [
-        17.051989,
-        -96.729036
+        17.05638794579778,
+        -96.71307280958635
       ],
       [
-        17.052025,
-        -96.72907
+        17.055828039204254,
+        -96.7131182580426
       ],
       [
-        17.052026,
-        -96.72914
+        17.055406380044246,
+        -96.71316577233776
       ],
       [
-        17.052026,
-        -96.729226
+        17.054859307958786,
+        -96.71322568166646
       ],
       [
-        17.052009,
-        -96.729296
+        17.054674646080834,
+        -96.71323807669997
       ],
       [
-        17.051985,
-        -96.729326
+        17.054631196200667,
+        -96.71324840589459
       ],
       [
-        17.051885,
-        -96.729292
+        17.05460354627165,
+        -96.71326286676705
       ],
       [
-        17.051829,
-        -96.729278
+        17.054524546451937,
+        -96.71332071025681
       ],
       [
-        17.051777,
-        -96.729275
+        17.054358646721756,
+        -96.71346531898124
       ],
       [
-        17.051737,
-        -96.729296
+        17.054154234351564,
+        -96.71363471777269
       ],
       [
-        17.051688,
-        -96.729313
+        17.05408313434428,
+        -96.71371631841006
       ],
       [
-        17.051653,
-        -96.72932
+        17.053962659270145,
+        -96.71415427626116
       ],
       [
-        17.051603,
-        -96.72932
+        17.053695046327444,
+        -96.71516653733215
       ],
       [
-        17.051566,
-        -96.729314
+        17.053562720966873,
+        -96.71571914924336
       ],
       [
-        17.051437,
-        -96.729285
+        17.053378057807,
+        -96.71639364565084
       ],
       [
-        17.051389,
-        -96.729258
+        17.05315488176584,
+        -96.71726956135306
       ],
       [
-        17.051361,
-        -96.729248
+        17.052908992809986,
+        -96.71821158390077
       ],
       [
-        17.051246,
-        -96.729185
+        17.05267890365453,
+        -96.71911228967004
       ],
       [
-        17.05114,
-        -96.729077
+        17.052522877370674,
+        -96.71971654755424
       ],
       [
-        17.051078,
-        -96.729012
+        17.05230266283688,
+        -96.72062345084025
       ],
       [
-        17.051027,
-        -96.72899
+        17.05210812332424,
+        -96.72147044479762
       ],
       [
-        17.05099,
-        -96.728976
+        17.051934321354782,
+        -96.72210982194346
       ],
       [
-        17.050907,
-        -96.728954
+        17.051810882357817,
+        -96.72261078788164
       ],
       [
-        17.05083,
-        -96.728958
+        17.051741756483878,
+        -96.72292272955862
       ],
       [
-        17.050733,
-        -96.728989
+        17.051692380843985,
+        -96.72318199234313
       ],
       [
-        17.050548,
-        -96.729052
+        17.051631155032386,
+        -96.72338031287948
       ],
       [
-        17.050421,
-        -96.729091
+        17.051387239099856,
+        -96.72435538884989
+      ],
+      [
+        17.051268737317287,
+        -96.72485015727132
+      ],
+      [
+        17.05119961124274,
+        -96.72515280267312
+      ],
+      [
+        17.051164060680158,
+        -96.72532839898136
+      ],
+      [
+        17.051124560047125,
+        -96.72562897854431
+      ],
+      [
+        17.051067284114392,
+        -96.7259140643153
+      ],
+      [
+        17.050969519981756,
+        -96.72633549545505
+      ],
+      [
+        17.05091619406965,
+        -96.72647390666272
+      ],
+      [
+        17.050719678077005,
+        -96.7270058601847
+      ],
+      [
+        17.050674252240245,
+        -96.72742935716337
+      ],
+      [
+        17.050652526836153,
+        -96.72763387521648
+      ],
+      [
+        17.050804604611752,
+        -96.72815549954389
+      ],
+      [
+        17.051081109341137,
+        -96.72857383192526
+      ],
+      [
+        17.051270712347616,
+        -96.72871947356914
+      ],
+      [
+        17.051591654498118,
+        -96.72888164192437
+      ],
+      [
+        17.05173188135694,
+        -96.72893122205849
+      ],
+      [
+        17.05200443466874,
+        -96.72901385561526
+      ],
+      [
+        17.052191074207194,
+        -96.72917912272892
+      ],
+      [
+        17.052390551179705,
+        -96.7292369662187
+      ],
+      [
+        17.052513002285032,
+        -96.72928654635278
+      ],
+      [
+        17.052597928004488,
+        -96.72935265319825
+      ],
+      [
+        17.052607803085635,
+        -96.72938777245989
+      ],
+      [
+        17.052453751760222,
+        -96.7293898382988
+      ],
+      [
+        17.05211009834569,
+        -96.72935058735929
+      ],
+      [
+        17.05201035973632,
+        -96.72935265319825
+      ],
+      [
+        17.051821744992818,
+        -96.72926278920521
+      ],
+      [
+        17.05178224449886,
+        -96.72925452584953
+      ],
+      [
+        17.051750644097677,
+        -96.72929584262792
+      ],
+      [
+        17.051677568149472,
+        -96.72932063269496
+      ],
+      [
+        17.051578816822687,
+        -96.7293123693393
+      ],
+      [
+        17.051389214128932,
+        -96.72926898672198
+      ],
+      [
+        17.051260837195777,
+        -96.72918635316515
+      ],
+      [
+        17.051143322848855,
+        -96.72908099538022
+      ],
+      [
+        17.051067284114392,
+        -96.72899836182339
+      ],
+      [
+        17.051006058097922,
+        -96.72897976927311
+      ],
+      [
+        17.050913231518535,
+        -96.72895704504498
+      ],
+      [
+        17.05083916772531,
+        -96.7289591108839
+      ],
+      [
+        17.050665858334416,
+        -96.72901178977637
+      ],
+      [
+        17.050501436455963,
+        -96.72907169910506
       ]
     ]
   },
-  "horarios": [
-    {
-      "paradaId": "RA03_IDA_01",
-      "horariosLV": [
-        "06:00",
-        "06:30",
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00",
-        "15:30",
-        "16:00",
-        "16:30",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00",
-        "20:30",
-        "21:00",
-        "21:30",
-        "22:00"
-      ],
-      "horariosSab": [],
-      "horariosDom": [],
-      "servicioGratuito": false
-    },
-    {
-      "paradaId": "RA03_IDA_26",
-      "horariosLV": [
-        "06:00",
-        "06:30",
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00",
-        "15:30",
-        "16:00",
-        "16:30",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00",
-        "20:30",
-        "21:00",
-        "21:30",
-        "22:00"
-      ],
-      "horariosSab": [],
-      "horariosDom": [],
-      "servicioGratuito": false
-    },
-    {
-      "paradaId": "RA03_REG_01",
-      "horariosLV": [
-        "06:00",
-        "06:30",
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00",
-        "15:30",
-        "16:00",
-        "16:30",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00",
-        "20:30",
-        "21:00",
-        "21:30",
-        "22:00"
-      ],
-      "horariosSab": [],
-      "horariosDom": [],
-      "servicioGratuito": false
-    },
-    {
-      "paradaId": "RA03_REG_27",
-      "horariosLV": [
-        "06:00",
-        "06:30",
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00",
-        "15:30",
-        "16:00",
-        "16:30",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00",
-        "20:30",
-        "21:00",
-        "21:30",
-        "22:00"
-      ],
-      "horariosSab": [],
-      "horariosDom": [],
-      "servicioGratuito": false
-    }
-  ]
+  "horarios": []
 }
