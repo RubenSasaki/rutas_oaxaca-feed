@@ -7,14 +7,14 @@
   "destino": "BASE CRIT",
   "destinoEN": "BASE CRIT",
   "color": "#682B69",
-  "tipo": "citibus",
+  "tipo": "binnibus",
   "esGratuita": false,
   "notaEspecial": "Ruta capturada desde GeoJSON el 2026-06-29. Horario general referencial de lunes a domingo de 06:00 a 22:00, pendiente de validación en campo. Entrada al CRIT/CRTI con horario especial de lunes a viernes de 07:00 a 15:00.",
   "paradas": [
     {
       "id": "RC13_IDA_01",
-      "nombre": "GERARDO VALERA",
-      "nombreEN": "GERARDO VALERA",
+      "nombre": "Gerardo Valera",
+      "nombreEN": "Gerardo Valera",
       "lat": 17.082764,
       "lng": -96.719531,
       "rutasQueParanAqui": [
@@ -25,8 +25,8 @@
     },
     {
       "id": "RC13_IDA_02",
-      "nombre": "BASE ISSSTE",
-      "nombreEN": "BASE ISSSTE",
+      "nombre": "Base ISSSTE",
+      "nombreEN": "Base ISSSTE",
       "lat": 17.083051,
       "lng": -96.721518,
       "rutasQueParanAqui": [
@@ -37,8 +37,8 @@
     },
     {
       "id": "RC13_IDA_03",
-      "nombre": "FÉLIX ROMERO",
-      "nombreEN": "FÉLIX ROMERO",
+      "nombre": "Félix Romero",
+      "nombreEN": "Félix Romero",
       "lat": 17.083736,
       "lng": -96.720432,
       "rutasQueParanAqui": [
@@ -49,8 +49,8 @@
     },
     {
       "id": "RC13_IDA_04",
-      "nombre": "FUENTE DE LAS 8 REGIONES",
-      "nombreEN": "FUENTE DE LAS 8 REGIONES",
+      "nombre": "Fuente de las 8 Regiones",
+      "nombreEN": "Fuente de las 8 Regiones",
       "lat": 17.082204,
       "lng": -96.719164,
       "rutasQueParanAqui": [
@@ -61,8 +61,8 @@
     },
     {
       "id": "RC13_IDA_05",
-      "nombre": "HEROICA ESCUELA NAVAL MILITAR",
-      "nombreEN": "HEROICA ESCUELA NAVAL MILITAR",
+      "nombre": "Heroica Escuela Naval Militar",
+      "nombreEN": "Heroica Escuela Naval Militar",
       "lat": 17.079414,
       "lng": -96.719329,
       "rutasQueParanAqui": [
@@ -73,8 +73,8 @@
     },
     {
       "id": "RC13_IDA_06",
-      "nombre": "AV. BELISARIO DOMINGUEZ",
-      "nombreEN": "AV. BELISARIO DOMINGUEZ",
+      "nombre": "Av. Belisario Domínguez",
+      "nombreEN": "Av. Belisario Domínguez",
       "lat": 17.076161,
       "lng": -96.719707,
       "rutasQueParanAqui": [
@@ -85,8 +85,8 @@
     },
     {
       "id": "RC13_IDA_07",
-      "nombre": "CRUCERO DE FONAPAZ",
-      "nombreEN": "CRUCERO DE FONAPAZ",
+      "nombre": "Crucero de Fonapaz",
+      "nombreEN": "Crucero de Fonapaz",
       "lat": 17.070934,
       "lng": -96.719811,
       "rutasQueParanAqui": [
@@ -97,8 +97,8 @@
     },
     {
       "id": "RC13_IDA_08",
-      "nombre": "EL LLANO",
-      "nombreEN": "EL LLANO",
+      "nombre": "El Llano",
+      "nombreEN": "El Llano",
       "lat": 17.069362,
       "lng": -96.720015,
       "rutasQueParanAqui": [
@@ -109,8 +109,8 @@
     },
     {
       "id": "RC13_IDA_09",
-      "nombre": "HUMBOLDT",
-      "nombreEN": "HUMBOLDT",
+      "nombre": "Humboldt",
+      "nombreEN": "Humboldt",
       "lat": 17.067598,
       "lng": -96.720372,
       "rutasQueParanAqui": [
@@ -121,8 +121,8 @@
     },
     {
       "id": "RC13_IDA_10",
-      "nombre": "CONSTITUCIÓN",
-      "nombreEN": "CONSTITUCIÓN",
+      "nombre": "Constitución",
+      "nombreEN": "Constitución",
       "lat": 17.065309,
       "lng": -96.720834,
       "rutasQueParanAqui": [
@@ -133,8 +133,8 @@
     },
     {
       "id": "RC13_IDA_11",
-      "nombre": "MURGUIA",
-      "nombreEN": "MURGUIA",
+      "nombre": "Murguía",
+      "nombreEN": "Murguía",
       "lat": 17.063316,
       "lng": -96.721276,
       "rutasQueParanAqui": [
@@ -145,8 +145,8 @@
     },
     {
       "id": "RC13_IDA_12",
-      "nombre": "AV. DE LA INDEPENDENCIA",
-      "nombreEN": "AV. DE LA INDEPENDENCIA",
+      "nombre": "Av. de la Independencia",
+      "nombreEN": "Av. de la Independencia",
       "lat": 17.061435,
       "lng": -96.721699,
       "rutasQueParanAqui": [
@@ -157,8 +157,8 @@
     },
     {
       "id": "RC13_IDA_13",
-      "nombre": "VICENTE GUERRERO",
-      "nombreEN": "VICENTE GUERRERO",
+      "nombre": "Vicente Guerrero",
+      "nombreEN": "Vicente Guerrero",
       "lat": 17.059558,
       "lng": -96.722143,
       "rutasQueParanAqui": [
@@ -169,8 +169,8 @@
     },
     {
       "id": "RC13_IDA_14",
-      "nombre": "RAYÓN",
-      "nombreEN": "RAYÓN",
+      "nombre": "Rayón",
+      "nombreEN": "Rayón",
       "lat": 17.057696,
       "lng": -96.722534,
       "rutasQueParanAqui": [
@@ -181,8 +181,8 @@
     },
     {
       "id": "RC13_IDA_15",
-      "nombre": "BUSTAMANTE",
-      "nombreEN": "BUSTAMANTE",
+      "nombre": "Bustamante",
+      "nombreEN": "Bustamante",
       "lat": 17.057295,
       "lng": -96.72542,
       "rutasQueParanAqui": [
@@ -193,8 +193,8 @@
     },
     {
       "id": "RC13_IDA_16",
-      "nombre": "ZARAGOZA",
-      "nombreEN": "ZARAGOZA",
+      "nombre": "Zaragoza",
+      "nombreEN": "Zaragoza",
       "lat": 17.056638,
       "lng": -96.72672,
       "rutasQueParanAqui": [
@@ -205,10 +205,10 @@
     },
     {
       "id": "RC13_IDA_17",
-      "nombre": "MIGUEL CABRERA",
-      "nombreEN": "MIGUEL CABRERA",
-      "lat": 17.054647,
-      "lng": -96.727117,
+      "nombre": "Miguel Cabrera",
+      "nombreEN": "Miguel Cabrera",
+      "lat": 17.0545378,
+      "lng": -96.7271682,
       "rutasQueParanAqui": [
         "RC13"
       ],
@@ -217,8 +217,8 @@
     },
     {
       "id": "RC13_IDA_18",
-      "nombre": "PREPA 1",
-      "nombreEN": "PREPA 1",
+      "nombre": "Preparatoria 1",
+      "nombreEN": "Preparatoria 1",
       "lat": 17.051048,
       "lng": -96.727912,
       "rutasQueParanAqui": [
@@ -229,10 +229,10 @@
     },
     {
       "id": "RC13_IDA_19",
-      "nombre": "AV FERROCARRIL GUILLERMO PRIETO",
-      "nombreEN": "AV FERROCARRIL GUILLERMO PRIETO",
-      "lat": 17.048655,
-      "lng": -96.731496,
+      "nombre": "Parque Primavera Cho Ndobá",
+      "nombreEN": "Parque Primavera Cho Ndobá",
+      "lat": 17.0485939,
+      "lng": -96.731494,
       "rutasQueParanAqui": [
         "RC13"
       ],
@@ -241,8 +241,8 @@
     },
     {
       "id": "RC13_IDA_20",
-      "nombre": "SANTA ANITA",
-      "nombreEN": "SANTA ANITA",
+      "nombre": "Santa Anita",
+      "nombreEN": "Santa Anita",
       "lat": 17.044715,
       "lng": -96.730659,
       "rutasQueParanAqui": [
@@ -253,8 +253,8 @@
     },
     {
       "id": "RC13_IDA_21",
-      "nombre": "SANTA ELENA",
-      "nombreEN": "SANTA ELENA",
+      "nombre": "Santa Elena",
+      "nombreEN": "Santa Elena",
       "lat": 17.040294,
       "lng": -96.729212,
       "rutasQueParanAqui": [
@@ -265,8 +265,8 @@
     },
     {
       "id": "RC13_IDA_22",
-      "nombre": "EX GARITA",
-      "nombreEN": "EX GARITA",
+      "nombre": "Ex Garita",
+      "nombreEN": "Ex Garita",
       "lat": 17.036369,
       "lng": -96.728573,
       "rutasQueParanAqui": [
@@ -277,8 +277,8 @@
     },
     {
       "id": "RC13_IDA_23",
-      "nombre": "RANCHO ESCONDIDO",
-      "nombreEN": "RANCHO ESCONDIDO",
+      "nombre": "Rancho Escondido",
+      "nombreEN": "Rancho Escondido",
       "lat": 17.034647,
       "lng": -96.728771,
       "rutasQueParanAqui": [
@@ -289,8 +289,8 @@
     },
     {
       "id": "RC13_IDA_24",
-      "nombre": "SAMARIA",
-      "nombreEN": "SAMARIA",
+      "nombre": "Samaria",
+      "nombreEN": "Samaria",
       "lat": 17.03176,
       "lng": -96.729099,
       "rutasQueParanAqui": [
@@ -301,8 +301,8 @@
     },
     {
       "id": "RC13_IDA_25",
-      "nombre": "HORNOS",
-      "nombreEN": "HORNOS",
+      "nombre": "Hornos",
+      "nombreEN": "Hornos",
       "lat": 17.029678,
       "lng": -96.729357,
       "rutasQueParanAqui": [
@@ -313,8 +313,8 @@
     },
     {
       "id": "RC13_IDA_26",
-      "nombre": "MOCTEZUMA",
-      "nombreEN": "MOCTEZUMA",
+      "nombre": "Moctezuma",
+      "nombreEN": "Moctezuma",
       "lat": 17.026816,
       "lng": -96.729768,
       "rutasQueParanAqui": [
@@ -325,8 +325,8 @@
     },
     {
       "id": "RC13_IDA_27",
-      "nombre": "MERCADO DE XOXOCOTLÁN",
-      "nombreEN": "MERCADO DE XOXOCOTLÁN",
+      "nombre": "Mercado de Xoxocotlán",
+      "nombreEN": "Mercado de Xoxocotlán",
       "lat": 17.025621,
       "lng": -96.729865,
       "rutasQueParanAqui": [
@@ -337,8 +337,8 @@
     },
     {
       "id": "RC13_IDA_28",
-      "nombre": "ROTONDA XOXOCOTLÁN",
-      "nombreEN": "ROTONDA XOXOCOTLÁN",
+      "nombre": "Rotonda Xoxocotlán",
+      "nombreEN": "Rotonda Xoxocotlán",
       "lat": 17.023574,
       "lng": -96.730157,
       "rutasQueParanAqui": [
@@ -349,8 +349,8 @@
     },
     {
       "id": "RC13_IDA_29",
-      "nombre": "PROGRESO",
-      "nombreEN": "PROGRESO",
+      "nombre": "Progreso",
+      "nombreEN": "Progreso",
       "lat": 17.023978,
       "lng": -96.733131,
       "rutasQueParanAqui": [
@@ -361,8 +361,8 @@
     },
     {
       "id": "RC13_IDA_30",
-      "nombre": "INSURGENTES",
-      "nombreEN": "INSURGENTES",
+      "nombre": "Insurgentes",
+      "nombreEN": "Insurgentes",
       "lat": 17.024721,
       "lng": -96.735609,
       "rutasQueParanAqui": [
@@ -373,8 +373,8 @@
     },
     {
       "id": "RC13_IDA_31",
-      "nombre": "MI RANCHITO",
-      "nombreEN": "MI RANCHITO",
+      "nombre": "Mi Ranchito",
+      "nombreEN": "Mi Ranchito",
       "lat": 17.023005,
       "lng": -96.739943,
       "rutasQueParanAqui": [
@@ -385,8 +385,8 @@
     },
     {
       "id": "RC13_IDA_32",
-      "nombre": "DONAJÍ",
-      "nombreEN": "DONAJÍ",
+      "nombre": "Donají",
+      "nombreEN": "Donají",
       "lat": 17.021582,
       "lng": -96.743583,
       "rutasQueParanAqui": [
@@ -397,8 +397,8 @@
     },
     {
       "id": "RC13_IDA_33",
-      "nombre": "ESQUIPULAS",
-      "nombreEN": "ESQUIPULAS",
+      "nombre": "Esquipulas",
+      "nombreEN": "Esquipulas",
       "lat": 17.020226,
       "lng": -96.747063,
       "rutasQueParanAqui": [
@@ -409,8 +409,8 @@
     },
     {
       "id": "RC13_IDA_34",
-      "nombre": "3 DE OCTUBRE",
-      "nombreEN": "3 DE OCTUBRE",
+      "nombre": "3 de Octubre",
+      "nombreEN": "3 de Octubre",
       "lat": 17.018874,
       "lng": -96.750126,
       "rutasQueParanAqui": [
@@ -421,8 +421,8 @@
     },
     {
       "id": "RC13_IDA_35",
-      "nombre": "ÁLAMOS",
-      "nombreEN": "ÁLAMOS",
+      "nombre": "Álamos",
+      "nombreEN": "Álamos",
       "lat": 17.016769,
       "lng": -96.753712,
       "rutasQueParanAqui": [
@@ -433,8 +433,8 @@
     },
     {
       "id": "RC13_IDA_36",
-      "nombre": "PUENTE DE NAZARENO XOXO",
-      "nombreEN": "PUENTE DE NAZARENO XOXO",
+      "nombre": "Puente de Nazareno Xoxo",
+      "nombreEN": "Puente de Nazareno Xoxo",
       "lat": 17.015145,
       "lng": -96.756428,
       "rutasQueParanAqui": [
@@ -445,8 +445,8 @@
     },
     {
       "id": "RC13_IDA_37",
-      "nombre": "MORELOS",
-      "nombreEN": "MORELOS",
+      "nombre": "Morelos",
+      "nombreEN": "Morelos",
       "lat": 17.013631,
       "lng": -96.758974,
       "rutasQueParanAqui": [
@@ -457,8 +457,8 @@
     },
     {
       "id": "RC13_IDA_38",
-      "nombre": "CRUZ BLANCA",
-      "nombreEN": "CRUZ BLANCA",
+      "nombre": "Cruz Blanca",
+      "nombreEN": "Cruz Blanca",
       "lat": 17.011506,
       "lng": -96.762504,
       "rutasQueParanAqui": [
@@ -469,8 +469,8 @@
     },
     {
       "id": "RC13_IDA_39",
-      "nombre": "EL BAJÍO",
-      "nombreEN": "EL BAJÍO",
+      "nombre": "El Bajío",
+      "nombreEN": "El Bajío",
       "lat": 17.009529,
       "lng": -96.765755,
       "rutasQueParanAqui": [
@@ -481,8 +481,8 @@
     },
     {
       "id": "RC13_IDA_40",
-      "nombre": "EL TEPEYAC",
-      "nombreEN": "EL TEPEYAC",
+      "nombre": "El Tepeyac",
+      "nombreEN": "El Tepeyac",
       "lat": 17.007439,
       "lng": -96.768113,
       "rutasQueParanAqui": [
@@ -493,8 +493,8 @@
     },
     {
       "id": "RC13_IDA_41",
-      "nombre": "MOCTEZUMA",
-      "nombreEN": "MOCTEZUMA",
+      "nombre": "Moctezuma",
+      "nombreEN": "Moctezuma",
       "lat": 17.006809,
       "lng": -96.765659,
       "rutasQueParanAqui": [
@@ -505,8 +505,8 @@
     },
     {
       "id": "RC13_IDA_42",
-      "nombre": "ENRIQUE RÉBSAMEN",
-      "nombreEN": "ENRIQUE RÉBSAMEN",
+      "nombre": "Enrique Rébsamen",
+      "nombreEN": "Enrique Rébsamen",
       "lat": 17.005759,
       "lng": -96.762064,
       "rutasQueParanAqui": [
@@ -517,8 +517,8 @@
     },
     {
       "id": "RC13_IDA_43",
-      "nombre": "LA SOLEDAD",
-      "nombreEN": "LA SOLEDAD",
+      "nombre": "La Soledad",
+      "nombreEN": "La Soledad",
       "lat": 17.00276,
       "lng": -96.760031,
       "rutasQueParanAqui": [
@@ -529,8 +529,8 @@
     },
     {
       "id": "RC13_IDA_44",
-      "nombre": "SABINO CRESPO",
-      "nombreEN": "SABINO CRESPO",
+      "nombre": "Sabino Crespo",
+      "nombreEN": "Sabino Crespo",
       "lat": 16.999615,
       "lng": -96.758603,
       "rutasQueParanAqui": [
@@ -541,8 +541,8 @@
     },
     {
       "id": "RC13_IDA_45",
-      "nombre": "BASE CRIT",
-      "nombreEN": "BASE CRIT",
+      "nombre": "Base CRIT",
+      "nombreEN": "Base CRIT",
       "lat": 16.997031,
       "lng": -96.75662,
       "rutasQueParanAqui": [
@@ -553,8 +553,8 @@
     },
     {
       "id": "RC13_REG_01",
-      "nombre": "ANAHUAC",
-      "nombreEN": "ANAHUAC",
+      "nombre": "Anáhuac",
+      "nombreEN": "Anáhuac",
       "lat": 16.996926,
       "lng": -96.753007,
       "rutasQueParanAqui": [
@@ -565,8 +565,8 @@
     },
     {
       "id": "RC13_REG_02",
-      "nombre": "BASE CRIT",
-      "nombreEN": "BASE CRIT",
+      "nombre": "Base CRIT",
+      "nombreEN": "Base CRIT",
       "lat": 16.997035,
       "lng": -96.756616,
       "rutasQueParanAqui": [
@@ -577,8 +577,8 @@
     },
     {
       "id": "RC13_REG_03",
-      "nombre": "CRIT",
-      "nombreEN": "CRIT",
+      "nombre": "Base CRIT",
+      "nombreEN": "Base CRIT",
       "lat": 16.997191,
       "lng": -96.755673,
       "rutasQueParanAqui": [
@@ -589,8 +589,8 @@
     },
     {
       "id": "RC13_REG_04",
-      "nombre": "TANQUE ELEVADO",
-      "nombreEN": "TANQUE ELEVADO",
+      "nombre": "Tanque Elevado",
+      "nombreEN": "Tanque Elevado",
       "lat": 16.999438,
       "lng": -96.758473,
       "rutasQueParanAqui": [
@@ -601,8 +601,8 @@
     },
     {
       "id": "RC13_REG_05",
-      "nombre": "LA SOLEDAD",
-      "nombreEN": "LA SOLEDAD",
+      "nombre": "La Soledad",
+      "nombreEN": "La Soledad",
       "lat": 17.002694,
       "lng": -96.75975,
       "rutasQueParanAqui": [
@@ -613,8 +613,8 @@
     },
     {
       "id": "RC13_REG_06",
-      "nombre": "EMRIQUE RÉBSAMEN",
-      "nombreEN": "EMRIQUE RÉBSAMEN",
+      "nombre": "Enrique Rébsamen",
+      "nombreEN": "Enrique Rébsamen",
       "lat": 17.005747,
       "lng": -96.761756,
       "rutasQueParanAqui": [
@@ -625,8 +625,8 @@
     },
     {
       "id": "RC13_REG_07",
-      "nombre": "23 DE ABRIL",
-      "nombreEN": "23 DE ABRIL",
+      "nombre": "23 de Abril",
+      "nombreEN": "23 de Abril",
       "lat": 17.006955,
       "lng": -96.766387,
       "rutasQueParanAqui": [
@@ -637,8 +637,8 @@
     },
     {
       "id": "RC13_REG_08",
-      "nombre": "CARRETERA A CUILAPAM",
-      "nombreEN": "CARRETERA A CUILAPAM",
+      "nombre": "Carretera a Cuilápam",
+      "nombreEN": "Carretera a Cuilápam",
       "lat": 17.007913,
       "lng": -96.768052,
       "rutasQueParanAqui": [
@@ -649,8 +649,8 @@
     },
     {
       "id": "RC13_REG_09",
-      "nombre": "EL BAJÍO",
-      "nombreEN": "EL BAJÍO",
+      "nombre": "El Bajío",
+      "nombreEN": "El Bajío",
       "lat": 17.009599,
       "lng": -96.765231,
       "rutasQueParanAqui": [
@@ -661,8 +661,8 @@
     },
     {
       "id": "RC13_REG_10",
-      "nombre": "CRUZ BLANCA",
-      "nombreEN": "CRUZ BLANCA",
+      "nombre": "Cruz Blanca",
+      "nombreEN": "Cruz Blanca",
       "lat": 17.011309,
       "lng": -96.762413,
       "rutasQueParanAqui": [
@@ -673,8 +673,8 @@
     },
     {
       "id": "RC13_REG_11",
-      "nombre": "RÍO GRIJALVA",
-      "nombreEN": "RÍO GRIJALVA",
+      "nombre": "Río Grijalva",
+      "nombreEN": "Río Grijalva",
       "lat": 17.012564,
       "lng": -96.760316,
       "rutasQueParanAqui": [
@@ -685,8 +685,8 @@
     },
     {
       "id": "RC13_REG_12",
-      "nombre": "EMILIANO ZAPATA",
-      "nombreEN": "EMILIANO ZAPATA",
+      "nombre": "Emiliano Zapata",
+      "nombreEN": "Emiliano Zapata",
       "lat": 17.014953,
       "lng": -96.756354,
       "rutasQueParanAqui": [
@@ -697,8 +697,8 @@
     },
     {
       "id": "RC13_REG_13",
-      "nombre": "ÁLAMOS",
-      "nombreEN": "ÁLAMOS",
+      "nombre": "Álamos",
+      "nombreEN": "Álamos",
       "lat": 17.016464,
       "lng": -96.753781,
       "rutasQueParanAqui": [
@@ -709,8 +709,8 @@
     },
     {
       "id": "RC13_REG_14",
-      "nombre": "CRUCERO DE ARRAZOLA",
-      "nombreEN": "CRUCERO DE ARRAZOLA",
+      "nombre": "Crucero de Arrazola",
+      "nombreEN": "Crucero de Arrazola",
       "lat": 17.018852,
       "lng": -96.749795,
       "rutasQueParanAqui": [
@@ -721,10 +721,10 @@
     },
     {
       "id": "RC13_REG_15",
-      "nombre": "ESQUIPULAS",
-      "nombreEN": "ESQUIPULAS",
-      "lat": 17.020075,
-      "lng": -96.747007,
+      "nombre": "Esquipulas",
+      "nombreEN": "Esquipulas",
+      "lat": 17.0200558,
+      "lng": -96.7469989,
       "rutasQueParanAqui": [
         "RC13"
       ],
@@ -733,8 +733,8 @@
     },
     {
       "id": "RC13_REG_16",
-      "nombre": "DONAJÍ",
-      "nombreEN": "DONAJÍ",
+      "nombre": "Donají",
+      "nombreEN": "Donají",
       "lat": 17.021295,
       "lng": -96.743917,
       "rutasQueParanAqui": [
@@ -745,10 +745,10 @@
     },
     {
       "id": "RC13_REG_17",
-      "nombre": "MI RANCHITO",
-      "nombreEN": "MI RANCHITO",
-      "lat": 17.022913,
-      "lng": -96.739757,
+      "nombre": "Mi Ranchito",
+      "nombreEN": "Mi Ranchito",
+      "lat": 17.0229032,
+      "lng": -96.7397483,
       "rutasQueParanAqui": [
         "RC13"
       ],
@@ -757,8 +757,8 @@
     },
     {
       "id": "RC13_REG_18",
-      "nombre": "INSURGENTES",
-      "nombreEN": "INSURGENTES",
+      "nombre": "Insurgentes",
+      "nombreEN": "Insurgentes",
       "lat": 17.024475,
       "lng": -96.735801,
       "rutasQueParanAqui": [
@@ -769,8 +769,8 @@
     },
     {
       "id": "RC13_REG_19",
-      "nombre": "PROGRESO",
-      "nombreEN": "PROGRESO",
+      "nombre": "Progreso",
+      "nombreEN": "Progreso",
       "lat": 17.023887,
       "lng": -96.733163,
       "rutasQueParanAqui": [
@@ -781,8 +781,8 @@
     },
     {
       "id": "RC13_REG_20",
-      "nombre": "PORFIRIO DIAZ",
-      "nombreEN": "PORFIRIO DIAZ",
+      "nombre": "Porfirio Díaz",
+      "nombreEN": "Porfirio Díaz",
       "lat": 17.023054,
       "lng": -96.730255,
       "rutasQueParanAqui": [
@@ -793,8 +793,8 @@
     },
     {
       "id": "RC13_REG_21",
-      "nombre": "ROTONDA XOXOCOTLÁN",
-      "nombreEN": "ROTONDA XOXOCOTLÁN",
+      "nombre": "Rotonda Xoxocotlán",
+      "nombreEN": "Rotonda Xoxocotlán",
       "lat": 17.023412,
       "lng": -96.729875,
       "rutasQueParanAqui": [
@@ -805,8 +805,8 @@
     },
     {
       "id": "RC13_REG_22",
-      "nombre": "MOCTEZUMA",
-      "nombreEN": "MOCTEZUMA",
+      "nombre": "Moctezuma",
+      "nombreEN": "Moctezuma",
       "lat": 17.026557,
       "lng": -96.729475,
       "rutasQueParanAqui": [
@@ -817,8 +817,8 @@
     },
     {
       "id": "RC13_REG_23",
-      "nombre": "HORNOS",
-      "nombreEN": "HORNOS",
+      "nombre": "Hornos",
+      "nombreEN": "Hornos",
       "lat": 17.029446,
       "lng": -96.729132,
       "rutasQueParanAqui": [
@@ -829,10 +829,10 @@
     },
     {
       "id": "RC13_REG_24",
-      "nombre": "SAMARIA",
-      "nombreEN": "SAMARIA",
-      "lat": 17.031574,
-      "lng": -96.728877,
+      "nombre": "Samaria",
+      "nombreEN": "Samaria",
+      "lat": 17.031593,
+      "lng": -96.7288685,
       "rutasQueParanAqui": [
         "RC13"
       ],
@@ -841,8 +841,8 @@
     },
     {
       "id": "RC13_REG_25",
-      "nombre": "RANCHO ESCONDIDO",
-      "nombreEN": "RANCHO ESCONDIDO",
+      "nombre": "Rancho Escondido",
+      "nombreEN": "Rancho Escondido",
       "lat": 17.034301,
       "lng": -96.728489,
       "rutasQueParanAqui": [
@@ -853,8 +853,8 @@
     },
     {
       "id": "RC13_REG_26",
-      "nombre": "EX GARITA",
-      "nombreEN": "EX GARITA",
+      "nombre": "Ex Garita",
+      "nombreEN": "Ex Garita",
       "lat": 17.036253,
       "lng": -96.728296,
       "rutasQueParanAqui": [
@@ -865,8 +865,8 @@
     },
     {
       "id": "RC13_REG_27",
-      "nombre": "SANTA ELENA",
-      "nombreEN": "SANTA ELENA",
+      "nombre": "Santa Elena",
+      "nombreEN": "Santa Elena",
       "lat": 17.041477,
       "lng": -96.729077,
       "rutasQueParanAqui": [
@@ -877,8 +877,8 @@
     },
     {
       "id": "RC13_REG_28",
-      "nombre": "SANTA ANITA",
-      "nombreEN": "SANTA ANITA",
+      "nombre": "Santa Anita",
+      "nombreEN": "Santa Anita",
       "lat": 17.045357,
       "lng": -96.730571,
       "rutasQueParanAqui": [
@@ -889,8 +889,8 @@
     },
     {
       "id": "RC13_REG_29",
-      "nombre": "AV. FERROCARRIL GUILLERMO PRIETO",
-      "nombreEN": "AV. FERROCARRIL GUILLERMO PRIETO",
+      "nombre": "Parque Primavera Cho Ndobá",
+      "nombreEN": "Parque Primavera Cho Ndobá",
       "lat": 17.048394,
       "lng": -96.731208,
       "rutasQueParanAqui": [
@@ -901,8 +901,8 @@
     },
     {
       "id": "RC13_REG_30",
-      "nombre": "YUROO PARQUYE DEL AMOR \"LADXIDÓ\"",
-      "nombreEN": "YUROO PARQUYE DEL AMOR \"LADXIDÓ\"",
+      "nombre": "Yuroo Parque del Amor Ladxidó",
+      "nombreEN": "Yuroo Parque del Amor Ladxidó",
       "lat": 17.050568,
       "lng": -96.728857,
       "rutasQueParanAqui": [
@@ -913,8 +913,8 @@
     },
     {
       "id": "RC13_REG_31",
-      "nombre": "PREPARATORIA 7",
-      "nombreEN": "PREPARATORIA 7",
+      "nombre": "Preparatoria 7",
+      "nombreEN": "Preparatoria 7",
       "lat": 17.053346,
       "lng": -96.728411,
       "rutasQueParanAqui": [
@@ -925,8 +925,8 @@
     },
     {
       "id": "RC13_REG_32",
-      "nombre": "NUÑO DEL MERCADO",
-      "nombreEN": "NUÑO DEL MERCADO",
+      "nombre": "Nuño del Mercado",
+      "nombreEN": "Nuño del Mercado",
       "lat": 17.054676,
       "lng": -96.728068,
       "rutasQueParanAqui": [
@@ -937,8 +937,8 @@
     },
     {
       "id": "RC13_REG_33",
-      "nombre": "IGNACIO ZARAGOZA",
-      "nombreEN": "IGNACIO ZARAGOZA",
+      "nombre": "Ignacio Zaragoza",
+      "nombreEN": "Ignacio Zaragoza",
       "lat": 17.056655,
       "lng": -96.727645,
       "rutasQueParanAqui": [
@@ -949,8 +949,8 @@
     },
     {
       "id": "RC13_REG_34",
-      "nombre": "MERCADO 20 DE NOVIEMBRE",
-      "nombreEN": "MERCADO 20 DE NOVIEMBRE",
+      "nombre": "Mercado 20 de Noviembre",
+      "nombreEN": "Mercado 20 de Noviembre",
       "lat": 17.058405,
       "lng": -96.727284,
       "rutasQueParanAqui": [
@@ -961,8 +961,8 @@
     },
     {
       "id": "RC13_REG_35",
-      "nombre": "MIGUEL HIDALGO",
-      "nombreEN": "MIGUEL HIDALGO",
+      "nombre": "Miguel Hidalgo",
+      "nombreEN": "Miguel Hidalgo",
       "lat": 17.061292,
       "lng": -96.726681,
       "rutasQueParanAqui": [
@@ -973,8 +973,8 @@
     },
     {
       "id": "RC13_REG_36",
-      "nombre": "MORELOS",
-      "nombreEN": "MORELOS",
+      "nombre": "Morelos",
+      "nombreEN": "Morelos",
       "lat": 17.063047,
       "lng": -96.726315,
       "rutasQueParanAqui": [
@@ -985,8 +985,8 @@
     },
     {
       "id": "RC13_REG_37",
-      "nombre": "ALLENDE",
-      "nombreEN": "ALLENDE",
+      "nombre": "Allende",
+      "nombreEN": "Allende",
       "lat": 17.065915,
       "lng": -96.725759,
       "rutasQueParanAqui": [
@@ -997,8 +997,8 @@
     },
     {
       "id": "RC13_REG_38",
-      "nombre": "QUETZALCÓATL",
-      "nombreEN": "QUETZALCÓATL",
+      "nombre": "Quetzalcóatl",
+      "nombreEN": "Quetzalcóatl",
       "lat": 17.067839,
       "lng": -96.725359,
       "rutasQueParanAqui": [
@@ -1009,8 +1009,8 @@
     },
     {
       "id": "RC13_REG_39",
-      "nombre": "MARCOS PÉREZ",
-      "nombreEN": "MARCOS PÉREZ",
+      "nombre": "Marcos Pérez",
+      "nombreEN": "Marcos Pérez",
       "lat": 17.069709,
       "lng": -96.724981,
       "rutasQueParanAqui": [
@@ -1021,8 +1021,8 @@
     },
     {
       "id": "RC13_REG_40",
-      "nombre": "PORFIRIO DÍAZ",
-      "nombreEN": "PORFIRIO DÍAZ",
+      "nombre": "Porfirio Díaz",
+      "nombreEN": "Porfirio Díaz",
       "lat": 17.072312,
       "lng": -96.724395,
       "rutasQueParanAqui": [
@@ -1045,8 +1045,8 @@
     },
     {
       "id": "RC13_REG_42",
-      "nombre": "PRIV. DE LOS ALMENDROS",
-      "nombreEN": "PRIV. DE LOS ALMENDROS",
+      "nombre": "Priv. de los Almendros",
+      "nombreEN": "Priv. de los Almendros",
       "lat": 17.072685,
       "lng": -96.717711,
       "rutasQueParanAqui": [
@@ -1057,8 +1057,8 @@
     },
     {
       "id": "RC13_REG_43",
-      "nombre": "AV. BELISARIO DOMINGUEZ",
-      "nombreEN": "AV. BELISARIO DOMINGUEZ",
+      "nombre": "Av. Belisario Domínguez",
+      "nombreEN": "Av. Belisario Domínguez",
       "lat": 17.075359,
       "lng": -96.717185,
       "rutasQueParanAqui": [
@@ -1069,8 +1069,8 @@
     },
     {
       "id": "RC13_REG_44",
-      "nombre": "HEROICA ESCUELA NAVAL MILITAR",
-      "nombreEN": "HEROICA ESCUELA NAVAL MILITAR",
+      "nombre": "Heroica Escuela Naval Militar",
+      "nombreEN": "Heroica Escuela Naval Militar",
       "lat": 17.078613,
       "lng": -96.716787,
       "rutasQueParanAqui": [
@@ -1081,8 +1081,8 @@
     },
     {
       "id": "RC13_REG_45",
-      "nombre": "AV. FUERZA AEREA MEXICANA",
-      "nombreEN": "AV. FUERZA AEREA MEXICANA",
+      "nombre": "Av. Fuerza Aérea Mexicana",
+      "nombreEN": "Av. Fuerza Aérea Mexicana",
       "lat": 17.080913,
       "lng": -96.716446,
       "rutasQueParanAqui": [
@@ -1093,8 +1093,8 @@
     },
     {
       "id": "RC13_REG_46",
-      "nombre": "HOSPITAL CIVIL",
-      "nombreEN": "HOSPITAL CIVIL",
+      "nombre": "Hospital Civil",
+      "nombreEN": "Hospital Civil",
       "lat": 17.082713,
       "lng": -96.718279,
       "rutasQueParanAqui": [
@@ -1105,8 +1105,8 @@
     },
     {
       "id": "RC13_REG_47",
-      "nombre": "ROCIO",
-      "nombreEN": "ROCIO",
+      "nombre": "Rocío",
+      "nombreEN": "Rocío",
       "lat": 17.084092,
       "lng": -96.720776,
       "rutasQueParanAqui": [
@@ -1117,8 +1117,8 @@
     },
     {
       "id": "RC13_REG_48",
-      "nombre": "HOSPITAL ISSSTE",
-      "nombreEN": "HOSPITAL ISSSTE",
+      "nombre": "Hospital ISSSTE",
+      "nombreEN": "Hospital ISSSTE",
       "lat": 17.084419,
       "lng": -96.722074,
       "rutasQueParanAqui": [
@@ -1129,8 +1129,8 @@
     },
     {
       "id": "RC13_REG_49",
-      "nombre": "MARCOS PEREZ",
-      "nombreEN": "MARCOS PEREZ",
+      "nombre": "Marcos Pérez",
+      "nombreEN": "Marcos Pérez",
       "lat": 17.083451,
       "lng": -96.723498,
       "rutasQueParanAqui": [
@@ -1141,8 +1141,8 @@
     },
     {
       "id": "RC13_REG_50",
-      "nombre": "IGNACIO MARISCAL",
-      "nombreEN": "IGNACIO MARISCAL",
+      "nombre": "Ignacio Mariscal",
+      "nombreEN": "Ignacio Mariscal",
       "lat": 17.082849,
       "lng": -96.723763,
       "rutasQueParanAqui": [
@@ -1153,8 +1153,8 @@
     },
     {
       "id": "RC13_REG_51",
-      "nombre": "BASE ISSSTE",
-      "nombreEN": "BASE ISSSTE",
+      "nombre": "Base ISSSTE",
+      "nombreEN": "Base ISSSTE",
       "lat": 17.083048,
       "lng": -96.721519,
       "rutasQueParanAqui": [
@@ -6972,339 +6972,5 @@
       ]
     ]
   },
-  "horarios": [
-    {
-      "paradaId": "RC13_IDA_01",
-      "horariosLV": [
-        "06:00",
-        "06:30",
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00",
-        "15:30",
-        "16:00",
-        "16:30",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00",
-        "20:30",
-        "21:00",
-        "21:30",
-        "22:00"
-      ],
-      "horariosSab": [
-        "06:00",
-        "07:00",
-        "08:00",
-        "09:00",
-        "10:00",
-        "11:00",
-        "12:00",
-        "13:00",
-        "14:00",
-        "15:00",
-        "16:00",
-        "17:00",
-        "18:00",
-        "19:00",
-        "20:00",
-        "21:00",
-        "22:00"
-      ],
-      "horariosDom": [
-        "06:00",
-        "07:00",
-        "08:00",
-        "09:00",
-        "10:00",
-        "11:00",
-        "12:00",
-        "13:00",
-        "14:00",
-        "15:00",
-        "16:00",
-        "17:00",
-        "18:00",
-        "19:00",
-        "20:00",
-        "21:00",
-        "22:00"
-      ],
-      "servicioGratuito": false
-    },
-    {
-      "paradaId": "RC13_IDA_45",
-      "horariosLV": [
-        "06:00",
-        "06:30",
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00",
-        "15:30",
-        "16:00",
-        "16:30",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00",
-        "20:30",
-        "21:00",
-        "21:30",
-        "22:00"
-      ],
-      "horariosSab": [
-        "06:00",
-        "07:00",
-        "08:00",
-        "09:00",
-        "10:00",
-        "11:00",
-        "12:00",
-        "13:00",
-        "14:00",
-        "15:00",
-        "16:00",
-        "17:00",
-        "18:00",
-        "19:00",
-        "20:00",
-        "21:00",
-        "22:00"
-      ],
-      "horariosDom": [
-        "06:00",
-        "07:00",
-        "08:00",
-        "09:00",
-        "10:00",
-        "11:00",
-        "12:00",
-        "13:00",
-        "14:00",
-        "15:00",
-        "16:00",
-        "17:00",
-        "18:00",
-        "19:00",
-        "20:00",
-        "21:00",
-        "22:00"
-      ],
-      "servicioGratuito": false
-    },
-    {
-      "paradaId": "RC13_REG_01",
-      "horariosLV": [
-        "06:00",
-        "06:30",
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00",
-        "15:30",
-        "16:00",
-        "16:30",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00",
-        "20:30",
-        "21:00",
-        "21:30",
-        "22:00"
-      ],
-      "horariosSab": [
-        "06:00",
-        "07:00",
-        "08:00",
-        "09:00",
-        "10:00",
-        "11:00",
-        "12:00",
-        "13:00",
-        "14:00",
-        "15:00",
-        "16:00",
-        "17:00",
-        "18:00",
-        "19:00",
-        "20:00",
-        "21:00",
-        "22:00"
-      ],
-      "horariosDom": [
-        "06:00",
-        "07:00",
-        "08:00",
-        "09:00",
-        "10:00",
-        "11:00",
-        "12:00",
-        "13:00",
-        "14:00",
-        "15:00",
-        "16:00",
-        "17:00",
-        "18:00",
-        "19:00",
-        "20:00",
-        "21:00",
-        "22:00"
-      ],
-      "servicioGratuito": false
-    },
-    {
-      "paradaId": "RC13_REG_51",
-      "horariosLV": [
-        "06:00",
-        "06:30",
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00",
-        "15:30",
-        "16:00",
-        "16:30",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00",
-        "20:30",
-        "21:00",
-        "21:30",
-        "22:00"
-      ],
-      "horariosSab": [
-        "06:00",
-        "07:00",
-        "08:00",
-        "09:00",
-        "10:00",
-        "11:00",
-        "12:00",
-        "13:00",
-        "14:00",
-        "15:00",
-        "16:00",
-        "17:00",
-        "18:00",
-        "19:00",
-        "20:00",
-        "21:00",
-        "22:00"
-      ],
-      "horariosDom": [
-        "06:00",
-        "07:00",
-        "08:00",
-        "09:00",
-        "10:00",
-        "11:00",
-        "12:00",
-        "13:00",
-        "14:00",
-        "15:00",
-        "16:00",
-        "17:00",
-        "18:00",
-        "19:00",
-        "20:00",
-        "21:00",
-        "22:00"
-      ],
-      "servicioGratuito": false
-    },
-    {
-      "paradaId": "RC13_REG_03",
-      "horariosLV": [
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00"
-      ],
-      "horariosSab": [],
-      "horariosDom": [],
-      "servicioGratuito": false
-    }
-  ]
+  "horarios": []
 }

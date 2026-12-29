@@ -13,8 +13,8 @@
   "paradas": [
     {
       "id": "RC14_IDA_01",
-      "nombre": "ROTONDA BENITO JUÁREZ",
-      "nombreEN": "ROTONDA BENITO JUÁREZ",
+      "nombre": "Rotonda Benito Juárez",
+      "nombreEN": "Rotonda Benito Juárez",
       "lat": 17.121817,
       "lng": -96.764042,
       "rutasQueParanAqui": [
@@ -37,8 +37,8 @@
     },
     {
       "id": "RC14_IDA_03",
-      "nombre": "PLUTARCO ELÍAS CALLES",
-      "nombreEN": "PLUTARCO ELÍAS CALLES",
+      "nombre": "Plutarco Elías Calles",
+      "nombreEN": "Plutarco Elías Calles",
       "lat": 17.115361,
       "lng": -96.758766,
       "rutasQueParanAqui": [
@@ -49,8 +49,8 @@
     },
     {
       "id": "RC14_IDA_04",
-      "nombre": "VICENTE GUERRERO",
-      "nombreEN": "VICENTE GUERRERO",
+      "nombre": "Vicente Guerrero",
+      "nombreEN": "Vicente Guerrero",
       "lat": 17.112252,
       "lng": -96.756537,
       "rutasQueParanAqui": [
@@ -61,8 +61,8 @@
     },
     {
       "id": "RC14_IDA_05",
-      "nombre": "EMILIANO ZAPATA",
-      "nombreEN": "EMILIANO ZAPATA",
+      "nombre": "Emiliano Zapata",
+      "nombreEN": "Emiliano Zapata",
       "lat": 17.108315,
       "lng": -96.754822,
       "rutasQueParanAqui": [
@@ -73,8 +73,8 @@
     },
     {
       "id": "RC14_IDA_06",
-      "nombre": "BRENAMIEL",
-      "nombreEN": "BRENAMIEL",
+      "nombre": "Brenamiel",
+      "nombreEN": "Brenamiel",
       "lat": 17.103555,
       "lng": -96.752821,
       "rutasQueParanAqui": [
@@ -85,8 +85,8 @@
     },
     {
       "id": "RC14_IDA_07",
-      "nombre": "COL. DEL MAESTRO",
-      "nombreEN": "COL. DEL MAESTRO",
+      "nombre": "Col. del Maestro",
+      "nombreEN": "Col. del Maestro",
       "lat": 17.101437,
       "lng": -96.751902,
       "rutasQueParanAqui": [
@@ -97,8 +97,8 @@
     },
     {
       "id": "RC14_IDA_08",
-      "nombre": "BUGAMBILIAS",
-      "nombreEN": "BUGAMBILIAS",
+      "nombre": "Bugambilias",
+      "nombreEN": "Bugambilias",
       "lat": 17.097699,
       "lng": -96.750287,
       "rutasQueParanAqui": [
@@ -109,8 +109,8 @@
     },
     {
       "id": "RC14_IDA_09",
-      "nombre": "MERCADO ZONAL",
-      "nombreEN": "MERCADO ZONAL",
+      "nombre": "Mercado Zonal",
+      "nombreEN": "Mercado Zonal",
       "lat": 17.093766,
       "lng": -96.748577,
       "rutasQueParanAqui": [
@@ -121,8 +121,8 @@
     },
     {
       "id": "RC14_IDA_10",
-      "nombre": "EX HACIENDA SANTA ROSA",
-      "nombreEN": "EX HACIENDA SANTA ROSA",
+      "nombre": "Ex Hacienda Santa Rosa",
+      "nombreEN": "Ex Hacienda Santa Rosa",
       "lat": 17.090939,
       "lng": -96.747384,
       "rutasQueParanAqui": [
@@ -133,8 +133,8 @@
     },
     {
       "id": "RC14_IDA_11",
-      "nombre": "8 NORTE",
-      "nombreEN": "8 NORTE",
+      "nombre": "8 Norte",
+      "nombreEN": "8 Norte",
       "lat": 17.087419,
       "lng": -96.745848,
       "rutasQueParanAqui": [
@@ -145,8 +145,8 @@
     },
     {
       "id": "RC14_IDA_12",
-      "nombre": "LA PEPSI",
-      "nombreEN": "LA PEPSI",
+      "nombre": "Naga'nda (La Pepsi)",
+      "nombreEN": "Naga'nda (La Pepsi)",
       "lat": 17.086054,
       "lng": -96.745275,
       "rutasQueParanAqui": [
@@ -157,8 +157,8 @@
     },
     {
       "id": "RC14_IDA_13",
-      "nombre": "CUAUHTÉMOC",
-      "nombreEN": "CUAUHTÉMOC",
+      "nombre": "Cuauhtémoc",
+      "nombreEN": "Cuauhtémoc",
       "lat": 17.082975,
       "lng": -96.743945,
       "rutasQueParanAqui": [
@@ -169,8 +169,8 @@
     },
     {
       "id": "RC14_IDA_14",
-      "nombre": "TECNOLÓGICO",
-      "nombreEN": "TECNOLÓGICO",
+      "nombre": "Tecnológico",
+      "nombreEN": "Tecnológico",
       "lat": 17.079287,
       "lng": -96.743101,
       "rutasQueParanAqui": [
@@ -181,8 +181,8 @@
     },
     {
       "id": "RC14_IDA_15",
-      "nombre": "GLORIETA DE LOS NIÑOS HÉROES",
-      "nombreEN": "GLORIETA DE LOS NIÑOS HÉROES",
+      "nombre": "Glorieta de los Niños Héroes",
+      "nombreEN": "Glorieta de los Niños Héroes",
       "lat": 17.075611,
       "lng": -96.741052,
       "rutasQueParanAqui": [
@@ -193,8 +193,8 @@
     },
     {
       "id": "RC14_IDA_16",
-      "nombre": "VICENTE SUÁREZ",
-      "nombreEN": "VICENTE SUÁREZ",
+      "nombre": "Vicente Suárez",
+      "nombreEN": "Vicente Suárez",
       "lat": 17.072201,
       "lng": -96.738566,
       "rutasQueParanAqui": [
@@ -205,8 +205,8 @@
     },
     {
       "id": "RC14_IDA_17",
-      "nombre": "MUSEO DEL FERROCARRIL",
-      "nombreEN": "MUSEO DEL FERROCARRIL",
+      "nombre": "Museo del Ferrocarril",
+      "nombreEN": "Museo del Ferrocarril",
       "lat": 17.068474,
       "lng": -96.736741,
       "rutasQueParanAqui": [
@@ -217,8 +217,8 @@
     },
     {
       "id": "RC14_IDA_18",
-      "nombre": "GUADALUPE VICTORIA",
-      "nombreEN": "GUADALUPE VICTORIA",
+      "nombre": "Guadalupe Victoria",
+      "nombreEN": "Guadalupe Victoria",
       "lat": 17.064591,
       "lng": -96.734138,
       "rutasQueParanAqui": [
@@ -229,10 +229,10 @@
     },
     {
       "id": "RC14_IDA_19",
-      "nombre": "JARDÍN MORELOS",
-      "nombreEN": "JARDÍN MORELOS",
-      "lat": 17.063307,
-      "lng": -96.731788,
+      "nombre": "Jardín Morelos",
+      "nombreEN": "Jardín Morelos",
+      "lat": 17.0633099,
+      "lng": -96.7318291,
       "rutasQueParanAqui": [
         "RC14"
       ],
@@ -241,10 +241,10 @@
     },
     {
       "id": "RC14_IDA_20",
-      "nombre": "YUROO VIGUERA",
-      "nombreEN": "YUROO VIGUERA",
-      "lat": 17.126335,
-      "lng": -96.76819,
+      "nombre": "Yuroo Viguera",
+      "nombreEN": "Yuroo Viguera",
+      "lat": 17.1263038,
+      "lng": -96.768185,
       "rutasQueParanAqui": [
         "RC14"
       ],
@@ -253,8 +253,8 @@
     },
     {
       "id": "RC14_IDA_21",
-      "nombre": "DIAZ ORDÁZ",
-      "nombreEN": "DIAZ ORDÁZ",
+      "nombre": "Díaz Ordaz",
+      "nombreEN": "Díaz Ordaz",
       "lat": 17.062666,
       "lng": -96.728562,
       "rutasQueParanAqui": [
@@ -265,8 +265,8 @@
     },
     {
       "id": "RC14_IDA_22",
-      "nombre": "ALAMEDA DE LEÓN",
-      "nombreEN": "ALAMEDA DE LEÓN",
+      "nombre": "Alameda de León",
+      "nombreEN": "Alameda de León",
       "lat": 17.062167,
       "lng": -96.726059,
       "rutasQueParanAqui": [
@@ -277,8 +277,8 @@
     },
     {
       "id": "RC14_IDA_23",
-      "nombre": "MANUEL FERNÁNDEZ FIALLO",
-      "nombreEN": "MANUEL FERNÁNDEZ FIALLO",
+      "nombre": "Manuel Fernández Fiallo",
+      "nombreEN": "Manuel Fernández Fiallo",
       "lat": 17.061486,
       "lng": -96.722735,
       "rutasQueParanAqui": [
@@ -289,8 +289,8 @@
     },
     {
       "id": "RC14_IDA_24",
-      "nombre": "IGLESIA DE LA MERCED",
-      "nombreEN": "IGLESIA DE LA MERCED",
+      "nombre": "Iglesia de la Merced",
+      "nombreEN": "Iglesia de la Merced",
       "lat": 17.060782,
       "lng": -96.719358,
       "rutasQueParanAqui": [
@@ -301,8 +301,8 @@
     },
     {
       "id": "RC14_IDA_25",
-      "nombre": "PROLONGACIÓN DE LA AV. INDEPENDENCIA",
-      "nombreEN": "PROLONGACIÓN DE LA AV. INDEPENDENCIA",
+      "nombre": "Prol. Av. Independencia",
+      "nombreEN": "Prol. Av. Independencia",
       "lat": 17.060143,
       "lng": -96.715711,
       "rutasQueParanAqui": [
@@ -313,8 +313,8 @@
     },
     {
       "id": "RC14_IDA_26",
-      "nombre": "PAYNANI",
-      "nombreEN": "PAYNANI",
+      "nombre": "Paynani",
+      "nombreEN": "Paynani",
       "lat": 17.060019,
       "lng": -96.713548,
       "rutasQueParanAqui": [
@@ -325,8 +325,8 @@
     },
     {
       "id": "RC14_IDA_27",
-      "nombre": "VICENTE GUERRERO",
-      "nombreEN": "VICENTE GUERRERO",
+      "nombre": "Vicente Guerrero",
+      "nombreEN": "Vicente Guerrero",
       "lat": 17.057701,
       "lng": -96.713008,
       "rutasQueParanAqui": [
@@ -337,8 +337,8 @@
     },
     {
       "id": "RC14_IDA_28",
-      "nombre": "RAYÓN",
-      "nombreEN": "RAYÓN",
+      "nombre": "Rayón",
+      "nombreEN": "Rayón",
       "lat": 17.0559,
       "lng": -96.713206,
       "rutasQueParanAqui": [
@@ -349,8 +349,8 @@
     },
     {
       "id": "RC14_IDA_29",
-      "nombre": "CRUCERO DE 5 SEÑORES",
-      "nombreEN": "CRUCERO DE 5 SEÑORES",
+      "nombre": "Crucero de 5 Señores",
+      "nombreEN": "Crucero de 5 Señores",
       "lat": 17.054431,
       "lng": -96.712421,
       "rutasQueParanAqui": [
@@ -361,8 +361,8 @@
     },
     {
       "id": "RC14_IDA_30",
-      "nombre": "PLAN DE AYALA",
-      "nombreEN": "PLAN DE AYALA",
+      "nombre": "Plan de Ayala",
+      "nombreEN": "Plan de Ayala",
       "lat": 17.055814,
       "lng": -96.710906,
       "rutasQueParanAqui": [
@@ -373,8 +373,8 @@
     },
     {
       "id": "RC14_IDA_31",
-      "nombre": "16 DE SEPTIEMBRE",
-      "nombreEN": "16 DE SEPTIEMBRE",
+      "nombre": "16 de Septiembre",
+      "nombreEN": "16 de Septiembre",
       "lat": 17.057421,
       "lng": -96.709522,
       "rutasQueParanAqui": [
@@ -385,8 +385,8 @@
     },
     {
       "id": "RC14_IDA_32",
-      "nombre": "PROL. CALZ. DE LA REPUBLICA",
-      "nombreEN": "PROL. CALZ. DE LA REPUBLICA",
+      "nombre": "Prol. Calzada de la República",
+      "nombreEN": "Prol. Calzada de la República",
       "lat": 17.058817,
       "lng": -96.708367,
       "rutasQueParanAqui": [
@@ -397,8 +397,8 @@
     },
     {
       "id": "RC14_IDA_33",
-      "nombre": "OAXACA",
-      "nombreEN": "OAXACA",
+      "nombre": "Oaxaca",
+      "nombreEN": "Oaxaca",
       "lat": 17.059745,
       "lng": -96.706781,
       "rutasQueParanAqui": [
@@ -409,8 +409,8 @@
     },
     {
       "id": "RC14_IDA_34",
-      "nombre": "12 DE OCTUBRE",
-      "nombreEN": "12 DE OCTUBRE",
+      "nombre": "12 de Octubre",
+      "nombreEN": "12 de Octubre",
       "lat": 17.060554,
       "lng": -96.703833,
       "rutasQueParanAqui": [
@@ -421,8 +421,8 @@
     },
     {
       "id": "RC14_IDA_35",
-      "nombre": "SAN LUCAS",
-      "nombreEN": "SAN LUCAS",
+      "nombre": "San Lucas",
+      "nombreEN": "San Lucas",
       "lat": 17.061362,
       "lng": -96.700776,
       "rutasQueParanAqui": [
@@ -433,8 +433,8 @@
     },
     {
       "id": "RC14_IDA_36",
-      "nombre": "PROL. DE CALICANTO",
-      "nombreEN": "PROL. DE CALICANTO",
+      "nombre": "Prol. de Calicanto",
+      "nombreEN": "Prol. de Calicanto",
       "lat": 17.061792,
       "lng": -96.697411,
       "rutasQueParanAqui": [
@@ -445,8 +445,8 @@
     },
     {
       "id": "RC14_IDA_37",
-      "nombre": "JUÁREZ",
-      "nombreEN": "JUÁREZ",
+      "nombre": "Juárez",
+      "nombreEN": "Juárez",
       "lat": 17.060785,
       "lng": -96.694805,
       "rutasQueParanAqui": [
@@ -457,8 +457,8 @@
     },
     {
       "id": "RC14_IDA_38",
-      "nombre": "LOS ÁRBOLES",
-      "nombreEN": "LOS ÁRBOLES",
+      "nombre": "Los Árboles",
+      "nombreEN": "Los Árboles",
       "lat": 17.060385,
       "lng": -96.691981,
       "rutasQueParanAqui": [
@@ -469,8 +469,8 @@
     },
     {
       "id": "RC14_IDA_39",
-      "nombre": "EMILIANO CARRANZA",
-      "nombreEN": "EMILIANO CARRANZA",
+      "nombre": "Emiliano Carranza",
+      "nombreEN": "Emiliano Carranza",
       "lat": 17.061713,
       "lng": -96.691373,
       "rutasQueParanAqui": [
@@ -481,8 +481,8 @@
     },
     {
       "id": "RC14_IDA_40",
-      "nombre": "DEL TRABAJO",
-      "nombreEN": "DEL TRABAJO",
+      "nombre": "Del Trabajo",
+      "nombreEN": "Del Trabajo",
       "lat": 17.062512,
       "lng": -96.691086,
       "rutasQueParanAqui": [
@@ -493,8 +493,8 @@
     },
     {
       "id": "RC14_IDA_41",
-      "nombre": "SAN DIEGO DE LOS HORNOS",
-      "nombreEN": "SAN DIEGO DE LOS HORNOS",
+      "nombre": "San Diego de los Hornos",
+      "nombreEN": "San Diego de los Hornos",
       "lat": 17.064431,
       "lng": -96.690344,
       "rutasQueParanAqui": [
@@ -505,8 +505,8 @@
     },
     {
       "id": "RC14_IDA_42",
-      "nombre": "LA RAYA",
-      "nombreEN": "LA RAYA",
+      "nombre": "La Raya",
+      "nombreEN": "La Raya",
       "lat": 17.064039,
       "lng": -96.686674,
       "rutasQueParanAqui": [
@@ -517,8 +517,8 @@
     },
     {
       "id": "RC14_IDA_43",
-      "nombre": "LÁZARO CÁRDENAS",
-      "nombreEN": "LÁZARO CÁRDENAS",
+      "nombre": "Lázaro Cárdenas",
+      "nombreEN": "Lázaro Cárdenas",
       "lat": 17.064212,
       "lng": -96.682696,
       "rutasQueParanAqui": [
@@ -529,8 +529,8 @@
     },
     {
       "id": "RC14_IDA_44",
-      "nombre": "INDEPENDENCIA",
-      "nombreEN": "INDEPENDENCIA",
+      "nombre": "Independencia",
+      "nombreEN": "Independencia",
       "lat": 17.063973,
       "lng": -96.681372,
       "rutasQueParanAqui": [
@@ -541,8 +541,8 @@
     },
     {
       "id": "RC14_IDA_45",
-      "nombre": "CAMINO NACIONAL",
-      "nombreEN": "CAMINO NACIONAL",
+      "nombre": "Camino Nacional",
+      "nombreEN": "Camino Nacional",
       "lat": 17.063734,
       "lng": -96.680205,
       "rutasQueParanAqui": [
@@ -553,8 +553,8 @@
     },
     {
       "id": "RC14_IDA_46",
-      "nombre": "TERCERA PRIVADA DE GUERRERO",
-      "nombreEN": "TERCERA PRIVADA DE GUERRERO",
+      "nombre": "Tercera Priv. de Guerrero",
+      "nombreEN": "Tercera Priv. de Guerrero",
       "lat": 17.063012,
       "lng": -96.676871,
       "rutasQueParanAqui": [
@@ -565,8 +565,8 @@
     },
     {
       "id": "RC14_IDA_47",
-      "nombre": "UNIÓN",
-      "nombreEN": "UNIÓN",
+      "nombre": "Unión",
+      "nombreEN": "Unión",
       "lat": 17.062067,
       "lng": -96.672585,
       "rutasQueParanAqui": [
@@ -577,8 +577,8 @@
     },
     {
       "id": "RC14_IDA_48",
-      "nombre": "INDEPENDENCIA",
-      "nombreEN": "INDEPENDENCIA",
+      "nombre": "Independencia",
+      "nombreEN": "Independencia",
       "lat": 17.061614,
       "lng": -96.670393,
       "rutasQueParanAqui": [
@@ -589,8 +589,8 @@
     },
     {
       "id": "RC14_IDA_49",
-      "nombre": "EL ARENAL",
-      "nombreEN": "EL ARENAL",
+      "nombre": "El Arenal",
+      "nombreEN": "El Arenal",
       "lat": 17.061173,
       "lng": -96.667216,
       "rutasQueParanAqui": [
@@ -601,8 +601,8 @@
     },
     {
       "id": "RC14_IDA_50",
-      "nombre": "EL ARENAL",
-      "nombreEN": "EL ARENAL",
+      "nombre": "El Arenal",
+      "nombreEN": "El Arenal",
       "lat": 17.058499,
       "lng": -96.667696,
       "rutasQueParanAqui": [
@@ -613,8 +613,8 @@
     },
     {
       "id": "RC14_IDA_51",
-      "nombre": "1A PRIV. AV. FERROCARRIL",
-      "nombreEN": "1A PRIV. AV. FERROCARRIL",
+      "nombre": "1° Priv. Av. Ferrocarril",
+      "nombreEN": "1° Priv. Av. Ferrocarril",
       "lat": 17.05807,
       "lng": -96.670182,
       "rutasQueParanAqui": [
@@ -625,8 +625,8 @@
     },
     {
       "id": "RC14_IDA_52",
-      "nombre": "CALZ. DEL PANTEÓN",
-      "nombreEN": "CALZ. DEL PANTEÓN",
+      "nombre": "Calz. del Panteón",
+      "nombreEN": "Calz. del Panteón",
       "lat": 17.057672,
       "lng": -96.67051,
       "rutasQueParanAqui": [
@@ -637,8 +637,8 @@
     },
     {
       "id": "RC14_IDA_53",
-      "nombre": "BASE PANTEÓN MUNICIPAL DE SAN SEBASTIAN TUTLA",
-      "nombreEN": "BASE PANTEÓN MUNICIPAL DE SAN SEBASTIAN TUTLA",
+      "nombre": "Base Panteón Municipal de San Sebastián Tutla",
+      "nombreEN": "Base Panteón Municipal de San Sebastián Tutla",
       "lat": 17.056155,
       "lng": -96.670913,
       "rutasQueParanAqui": [
@@ -649,8 +649,8 @@
     },
     {
       "id": "RC14_REG_01",
-      "nombre": "CALZ. DEL PANTEÓN",
-      "nombreEN": "CALZ. DEL PANTEÓN",
+      "nombre": "Calz. del Panteón",
+      "nombreEN": "Calz. del Panteón",
       "lat": 17.057737,
       "lng": -96.670296,
       "rutasQueParanAqui": [
@@ -661,8 +661,8 @@
     },
     {
       "id": "RC14_REG_02",
-      "nombre": "EL ARENAL",
-      "nombreEN": "EL ARENAL",
+      "nombre": "El Arenal",
+      "nombreEN": "El Arenal",
       "lat": 17.058161,
       "lng": -96.667384,
       "rutasQueParanAqui": [
@@ -673,8 +673,8 @@
     },
     {
       "id": "RC14_REG_03",
-      "nombre": "ANALCO",
-      "nombreEN": "ANALCO",
+      "nombre": "Analco",
+      "nombreEN": "Analco",
       "lat": 17.056527,
       "lng": -96.662436,
       "rutasQueParanAqui": [
@@ -685,10 +685,10 @@
     },
     {
       "id": "RC14_REG_04",
-      "nombre": "EL ARENAL",
-      "nombreEN": "EL ARENAL",
-      "lat": 17.058522,
-      "lng": -96.667532,
+      "nombre": "El Arenal",
+      "nombreEN": "El Arenal",
+      "lat": 17.058499,
+      "lng": -96.667696,
       "rutasQueParanAqui": [
         "RC14"
       ],
@@ -697,8 +697,8 @@
     },
     {
       "id": "RC14_REG_05",
-      "nombre": "CAMINO NACIONAL",
-      "nombreEN": "CAMINO NACIONAL",
+      "nombre": "Camino Nacional",
+      "nombreEN": "Camino Nacional",
       "lat": 17.061275,
       "lng": -96.667107,
       "rutasQueParanAqui": [
@@ -709,8 +709,8 @@
     },
     {
       "id": "RC14_REG_06",
-      "nombre": "INDEPENDENCIA",
-      "nombreEN": "INDEPENDENCIA",
+      "nombre": "Independencia",
+      "nombreEN": "Independencia",
       "lat": 17.061744,
       "lng": -96.670381,
       "rutasQueParanAqui": [
@@ -721,8 +721,8 @@
     },
     {
       "id": "RC14_REG_07",
-      "nombre": "ANTONIO DE LEÓN",
-      "nombreEN": "ANTONIO DE LEÓN",
+      "nombre": "Antonio de León",
+      "nombreEN": "Antonio de León",
       "lat": 17.061957,
       "lng": -96.671418,
       "rutasQueParanAqui": [
@@ -733,8 +733,8 @@
     },
     {
       "id": "RC14_REG_08",
-      "nombre": "TERCARA PRIVADA DE GUERRERO",
-      "nombreEN": "TERCARA PRIVADA DE GUERRERO",
+      "nombre": "Tercera Priv. de Guerrero",
+      "nombreEN": "Tercera Priv. de Guerrero",
       "lat": 17.063106,
       "lng": -96.676751,
       "rutasQueParanAqui": [
@@ -745,8 +745,8 @@
     },
     {
       "id": "RC14_REG_09",
-      "nombre": "CAMINO NACIONAL",
-      "nombreEN": "CAMINO NACIONAL",
+      "nombre": "Camino Nacional",
+      "nombreEN": "Camino Nacional",
       "lat": 17.0639,
       "lng": -96.680434,
       "rutasQueParanAqui": [
@@ -757,8 +757,8 @@
     },
     {
       "id": "RC14_REG_10",
-      "nombre": "AV. LAZARO CÁRDENAS",
-      "nombreEN": "AV. LAZARO CÁRDENAS",
+      "nombre": "Lázaro Cárdenas",
+      "nombreEN": "Lázaro Cárdenas",
       "lat": 17.064324,
       "lng": -96.682688,
       "rutasQueParanAqui": [
@@ -769,8 +769,8 @@
     },
     {
       "id": "RC14_REG_11",
-      "nombre": "LA RAYA",
-      "nombreEN": "LA RAYA",
+      "nombre": "La Raya",
+      "nombreEN": "La Raya",
       "lat": 17.064145,
       "lng": -96.68649,
       "rutasQueParanAqui": [
@@ -781,8 +781,8 @@
     },
     {
       "id": "RC14_REG_12",
-      "nombre": "SAN DIEGO DE LOS HORNOS",
-      "nombreEN": "SAN DIEGO DE LOS HORNOS",
+      "nombre": "San Diego de los Hornos",
+      "nombreEN": "San Diego de los Hornos",
       "lat": 17.064461,
       "lng": -96.689037,
       "rutasQueParanAqui": [
@@ -793,8 +793,8 @@
     },
     {
       "id": "RC14_REG_13",
-      "nombre": "CBTIS 123",
-      "nombreEN": "CBTIS 123",
+      "nombre": "CBTis 123",
+      "nombreEN": "CBTis 123",
       "lat": 17.064154,
       "lng": -96.690563,
       "rutasQueParanAqui": [
@@ -805,8 +805,8 @@
     },
     {
       "id": "RC14_REG_14",
-      "nombre": "PRIV. DE HORNOS",
-      "nombreEN": "PRIV. DE HORNOS",
+      "nombre": "Priv. de Hornos",
+      "nombreEN": "Priv. de Hornos",
       "lat": 17.063002,
       "lng": -96.691059,
       "rutasQueParanAqui": [
@@ -817,8 +817,8 @@
     },
     {
       "id": "RC14_REG_15",
-      "nombre": "EMILIO CARRANZA",
-      "nombreEN": "EMILIO CARRANZA",
+      "nombre": "Emilio Carranza",
+      "nombreEN": "Emilio Carranza",
       "lat": 17.062069,
       "lng": -96.691387,
       "rutasQueParanAqui": [
@@ -829,8 +829,8 @@
     },
     {
       "id": "RC14_REG_16",
-      "nombre": "CRUCERO DE HORNOS",
-      "nombreEN": "CRUCERO DE HORNOS",
+      "nombre": "Crucero de Hornos",
+      "nombreEN": "Crucero de Hornos",
       "lat": 17.060391,
       "lng": -96.692118,
       "rutasQueParanAqui": [
@@ -841,8 +841,8 @@
     },
     {
       "id": "RC14_REG_17",
-      "nombre": "JUÁREZ",
-      "nombreEN": "JUÁREZ",
+      "nombre": "Juárez",
+      "nombreEN": "Juárez",
       "lat": 17.061012,
       "lng": -96.694495,
       "rutasQueParanAqui": [
@@ -853,8 +853,8 @@
     },
     {
       "id": "RC14_REG_18",
-      "nombre": "CALICANTO",
-      "nombreEN": "CALICANTO",
+      "nombre": "Calicanto",
+      "nombreEN": "Calicanto",
       "lat": 17.061913,
       "lng": -96.696842,
       "rutasQueParanAqui": [
@@ -865,8 +865,8 @@
     },
     {
       "id": "RC14_REG_19",
-      "nombre": "RIVERAS DEL RIO CHIQUITO",
-      "nombreEN": "RIVERAS DEL RIO CHIQUITO",
+      "nombre": "Riveras del Río Chiquito",
+      "nombreEN": "Riveras del Río Chiquito",
       "lat": 17.06189,
       "lng": -96.699917,
       "rutasQueParanAqui": [
@@ -877,8 +877,8 @@
     },
     {
       "id": "RC14_REG_20",
-      "nombre": "ALDAMA",
-      "nombreEN": "ALDAMA",
+      "nombre": "Aldama",
+      "nombreEN": "Aldama",
       "lat": 17.061395,
       "lng": -96.701678,
       "rutasQueParanAqui": [
@@ -889,8 +889,8 @@
     },
     {
       "id": "RC14_REG_21",
-      "nombre": "12 DE OCTUBRE",
-      "nombreEN": "12 DE OCTUBRE",
+      "nombre": "12 de Octubre",
+      "nombreEN": "12 de Octubre",
       "lat": 17.060871,
       "lng": -96.70365,
       "rutasQueParanAqui": [
@@ -901,8 +901,8 @@
     },
     {
       "id": "RC14_REG_22",
-      "nombre": "PROL. CALZ DE LA REPÚBLICA",
-      "nombreEN": "PROL. CALZ DE LA REPÚBLICA",
+      "nombre": "Prol. Calzada de la República",
+      "nombreEN": "Prol. Calzada de la República",
       "lat": 17.059416,
       "lng": -96.707986,
       "rutasQueParanAqui": [
@@ -913,8 +913,8 @@
     },
     {
       "id": "RC14_REG_23",
-      "nombre": "CARLOS PELLICER",
-      "nombreEN": "CARLOS PELLICER",
+      "nombre": "Carlos Pellicer",
+      "nombreEN": "Carlos Pellicer",
       "lat": 17.057724,
       "lng": -96.709748,
       "rutasQueParanAqui": [
@@ -925,8 +925,8 @@
     },
     {
       "id": "RC14_REG_24",
-      "nombre": "MARIANO AZUELA",
-      "nombreEN": "MARIANO AZUELA",
+      "nombre": "Mariano Azuela",
+      "nombreEN": "Mariano Azuela",
       "lat": 17.056237,
       "lng": -96.710956,
       "rutasQueParanAqui": [
@@ -937,8 +937,8 @@
     },
     {
       "id": "RC14_REG_25",
-      "nombre": "CRUCERO DE 5 SEÑORES",
-      "nombreEN": "CRUCERO DE 5 SEÑORES",
+      "nombre": "Crucero de 5 Señores",
+      "nombreEN": "Crucero de 5 Señores",
       "lat": 17.054631,
       "lng": -96.71272,
       "rutasQueParanAqui": [
@@ -949,8 +949,8 @@
     },
     {
       "id": "RC14_REG_26",
-      "nombre": "LUIS G. URBINA",
-      "nombreEN": "LUIS G. URBINA",
+      "nombre": "Luis G. Urbina",
+      "nombreEN": "Luis G. Urbina",
       "lat": 17.055591,
       "lng": -96.712857,
       "rutasQueParanAqui": [
@@ -961,8 +961,8 @@
     },
     {
       "id": "RC14_REG_27",
-      "nombre": "MIGUEL HIDALGO",
-      "nombreEN": "MIGUEL HIDALGO",
+      "nombre": "Miguel Hidalgo",
+      "nombreEN": "Miguel Hidalgo",
       "lat": 17.058274,
       "lng": -96.71266,
       "rutasQueParanAqui": [
@@ -973,8 +973,8 @@
     },
     {
       "id": "RC14_REG_28",
-      "nombre": "PROL. CALZADA DE LA REPÚBLICA",
-      "nombreEN": "PROL. CALZADA DE LA REPÚBLICA",
+      "nombre": "Prol. Calzada de la República",
+      "nombreEN": "Prol. Calzada de la República",
       "lat": 17.059735,
       "lng": -96.713088,
       "rutasQueParanAqui": [
@@ -985,8 +985,8 @@
     },
     {
       "id": "RC14_REG_29",
-      "nombre": "PARQUE GALEANA",
-      "nombreEN": "PARQUE GALEANA",
+      "nombre": "Parque Galeana",
+      "nombreEN": "Parque Galeana",
       "lat": 17.061025,
       "lng": -96.714885,
       "rutasQueParanAqui": [
@@ -997,8 +997,8 @@
     },
     {
       "id": "RC14_REG_30",
-      "nombre": "INSURGENTES",
-      "nombreEN": "INSURGENTES",
+      "nombre": "Insurgentes",
+      "nombreEN": "Insurgentes",
       "lat": 17.061392,
       "lng": -96.716842,
       "rutasQueParanAqui": [
@@ -1009,8 +1009,8 @@
     },
     {
       "id": "RC14_REG_31",
-      "nombre": "JOSÉ MARIA PINO SUAREZ",
-      "nombreEN": "JOSÉ MARIA PINO SUAREZ",
+      "nombre": "José María Pino Suárez",
+      "nombreEN": "José María Pino Suárez",
       "lat": 17.062067,
       "lng": -96.720321,
       "rutasQueParanAqui": [
@@ -1021,8 +1021,8 @@
     },
     {
       "id": "RC14_REG_32",
-      "nombre": "REFORMA",
-      "nombreEN": "REFORMA",
+      "nombre": "Reforma",
+      "nombreEN": "Reforma",
       "lat": 17.06245,
       "lng": -96.722283,
       "rutasQueParanAqui": [
@@ -1033,8 +1033,8 @@
     },
     {
       "id": "RC14_REG_33",
-      "nombre": "ANDADOR TURISTICO",
-      "nombreEN": "ANDADOR TURISTICO",
+      "nombre": "Andador Turístico",
+      "nombreEN": "Andador Turístico",
       "lat": 17.062842,
       "lng": -96.724227,
       "rutasQueParanAqui": [
@@ -1045,8 +1045,8 @@
     },
     {
       "id": "RC14_REG_34",
-      "nombre": "PORFIRIO DÍAZ",
-      "nombreEN": "PORFIRIO DÍAZ",
+      "nombre": "Porfirio Díaz",
+      "nombreEN": "Porfirio Díaz",
       "lat": 17.063257,
       "lng": -96.726244,
       "rutasQueParanAqui": [
@@ -1057,8 +1057,8 @@
     },
     {
       "id": "RC14_REG_35",
-      "nombre": "MARTIRIANO ARANDA",
-      "nombreEN": "MARTIRIANO ARANDA",
+      "nombre": "Martiniano Aranda",
+      "nombreEN": "Martiniano Aranda",
       "lat": 17.064074,
       "lng": -96.729916,
       "rutasQueParanAqui": [
@@ -1069,8 +1069,8 @@
     },
     {
       "id": "RC14_REG_36",
-      "nombre": "PLAZUELA VICENTE GUERRERO",
-      "nombreEN": "PLAZUELA VICENTE GUERRERO",
+      "nombre": "Plazuela Vicente Guerrero",
+      "nombreEN": "Plazuela Vicente Guerrero",
       "lat": 17.066646,
       "lng": -96.734104,
       "rutasQueParanAqui": [
@@ -1081,8 +1081,8 @@
     },
     {
       "id": "RC14_REG_37",
-      "nombre": "IGNACIO RAYÓN",
-      "nombreEN": "IGNACIO RAYÓN",
+      "nombre": "Ignacio Rayón",
+      "nombreEN": "Ignacio Rayón",
       "lat": 17.06815,
       "lng": -96.735457,
       "rutasQueParanAqui": [
@@ -1093,8 +1093,8 @@
     },
     {
       "id": "RC14_REG_38",
-      "nombre": "ALFONSO PÉREZ GASGA",
-      "nombreEN": "ALFONSO PÉREZ GASGA",
+      "nombre": "Alfonso Pérez Gasga",
+      "nombreEN": "Alfonso Pérez Gasga",
       "lat": 17.07091,
       "lng": -96.736608,
       "rutasQueParanAqui": [
@@ -1105,8 +1105,8 @@
     },
     {
       "id": "RC14_REG_39",
-      "nombre": "MONTES DE OCA",
-      "nombreEN": "MONTES DE OCA",
+      "nombre": "Montes de Oca",
+      "nombreEN": "Montes de Oca",
       "lat": 17.073695,
       "lng": -96.7381,
       "rutasQueParanAqui": [
@@ -1117,8 +1117,8 @@
     },
     {
       "id": "RC14_REG_40",
-      "nombre": "PANTEÓN DEL EX MARQUESADO",
-      "nombreEN": "PANTEÓN DEL EX MARQUESADO",
+      "nombre": "Panteón del Ex Marquesado",
+      "nombreEN": "Panteón del Ex Marquesado",
       "lat": 17.075167,
       "lng": -96.739058,
       "rutasQueParanAqui": [
@@ -1129,8 +1129,8 @@
     },
     {
       "id": "RC14_REG_41",
-      "nombre": "PRIV. DE MARGARITAS",
-      "nombreEN": "PRIV. DE MARGARITAS",
+      "nombre": "Priv. de Margaritas",
+      "nombreEN": "Priv. de Margaritas",
       "lat": 17.078074,
       "lng": -96.740563,
       "rutasQueParanAqui": [
@@ -1141,10 +1141,10 @@
     },
     {
       "id": "RC14_REG_42",
-      "nombre": "MONUMENTO ALA MADRE",
-      "nombreEN": "MONUMENTO ALA MADRE",
-      "lat": 17.07953,
-      "lng": -96.741328,
+      "nombre": "Monumento a la Madre",
+      "nombreEN": "Monumento a la Madre",
+      "lat": 17.0793985,
+      "lng": -96.7412397,
       "rutasQueParanAqui": [
         "RC14"
       ],
@@ -1153,10 +1153,10 @@
     },
     {
       "id": "RC14_REG_43",
-      "nombre": "CUAUHTÉMOC",
-      "nombreEN": "CUAUHTÉMOC",
-      "lat": 17.083119,
-      "lng": -96.743678,
+      "nombre": "Cuauhtémoc",
+      "nombreEN": "Cuauhtémoc",
+      "lat": 17.083023,
+      "lng": -96.7436341,
       "rutasQueParanAqui": [
         "RC14"
       ],
@@ -1165,8 +1165,8 @@
     },
     {
       "id": "RC14_REG_44",
-      "nombre": "LA PEPSI",
-      "nombreEN": "LA PEPSI",
+      "nombre": "Naga'nda (La Pepsi)",
+      "nombreEN": "Naga'nda (La Pepsi)",
       "lat": 17.086299,
       "lng": -96.745043,
       "rutasQueParanAqui": [
@@ -1177,10 +1177,10 @@
     },
     {
       "id": "RC14_REG_45",
-      "nombre": "8 NORTE",
-      "nombreEN": "8 NORTE",
-      "lat": 17.087597,
-      "lng": -96.74562,
+      "nombre": "8 Norte",
+      "nombreEN": "8 Norte",
+      "lat": 17.0873904,
+      "lng": -96.7455193,
       "rutasQueParanAqui": [
         "RC14"
       ],
@@ -1189,10 +1189,10 @@
     },
     {
       "id": "RC14_REG_46",
-      "nombre": "EX HACIENDA SANTA ROSA",
-      "nombreEN": "EX HACIENDA SANTA ROSA",
-      "lat": 17.09056,
-      "lng": -96.746838,
+      "nombre": "Niidxi",
+      "nombreEN": "Niidxi",
+      "lat": 17.0904838,
+      "lng": -96.7467746,
       "rutasQueParanAqui": [
         "RC14"
       ],
@@ -1201,8 +1201,8 @@
     },
     {
       "id": "RC14_REG_47",
-      "nombre": "MERCADO ZONAL",
-      "nombreEN": "MERCADO ZONAL",
+      "nombre": "Mercado Zonal",
+      "nombreEN": "Mercado Zonal",
       "lat": 17.093295,
       "lng": -96.748057,
       "rutasQueParanAqui": [
@@ -1213,8 +1213,8 @@
     },
     {
       "id": "RC14_REG_48",
-      "nombre": "BUGAMBILIAS",
-      "nombreEN": "BUGAMBILIAS",
+      "nombre": "Bugambilias",
+      "nombreEN": "Bugambilias",
       "lat": 17.097781,
       "lng": -96.750013,
       "rutasQueParanAqui": [
@@ -1225,8 +1225,8 @@
     },
     {
       "id": "RC14_REG_49",
-      "nombre": "ABRAHAM CASTELLANOS",
-      "nombreEN": "ABRAHAM CASTELLANOS",
+      "nombre": "Abraham Castellanos",
+      "nombreEN": "Abraham Castellanos",
       "lat": 17.099216,
       "lng": -96.75065,
       "rutasQueParanAqui": [
@@ -1237,10 +1237,10 @@
     },
     {
       "id": "RC14_REG_50",
-      "nombre": "COL DEL MAESTRO",
-      "nombreEN": "COL DEL MAESTRO",
-      "lat": 17.100904,
-      "lng": -96.751403,
+      "nombre": "Col. del Maestro",
+      "nombreEN": "Col. del Maestro",
+      "lat": 17.1008966,
+      "lng": -96.7513933,
       "rutasQueParanAqui": [
         "RC14"
       ],
@@ -1249,8 +1249,8 @@
     },
     {
       "id": "RC14_REG_51",
-      "nombre": "JAIME TORRES BODET",
-      "nombreEN": "JAIME TORRES BODET",
+      "nombre": "Jaime Torres Bodet",
+      "nombreEN": "Jaime Torres Bodet",
       "lat": 17.104861,
       "lng": -96.75305,
       "rutasQueParanAqui": [
@@ -1261,8 +1261,8 @@
     },
     {
       "id": "RC14_REG_52",
-      "nombre": "QUERÉTARO",
-      "nombreEN": "QUERÉTARO",
+      "nombre": "Querétaro",
+      "nombreEN": "Querétaro",
       "lat": 17.108456,
       "lng": -96.754648,
       "rutasQueParanAqui": [
@@ -1273,8 +1273,8 @@
     },
     {
       "id": "RC14_REG_53",
-      "nombre": "VICENTE GUERRERO",
-      "nombreEN": "VICENTE GUERRERO",
+      "nombre": "Vicente Guerrero",
+      "nombreEN": "Vicente Guerrero",
       "lat": 17.11241,
       "lng": -96.756364,
       "rutasQueParanAqui": [
@@ -1285,8 +1285,8 @@
     },
     {
       "id": "RC14_REG_54",
-      "nombre": "PLUTARCO ELÍAS CALLES",
-      "nombreEN": "PLUTARCO ELÍAS CALLES",
+      "nombre": "Plutarco Elías Calles",
+      "nombreEN": "Plutarco Elías Calles",
       "lat": 17.115508,
       "lng": -96.758454,
       "rutasQueParanAqui": [
@@ -1309,8 +1309,8 @@
     },
     {
       "id": "RC14_REG_56",
-      "nombre": "ROTONDA BENITO JUÁREZ",
-      "nombreEN": "ROTONDA BENITO JUÁREZ",
+      "nombre": "Rotonda Benito Juárez",
+      "nombreEN": "Rotonda Benito Juárez",
       "lat": 17.122217,
       "lng": -96.763841,
       "rutasQueParanAqui": [
@@ -1321,8 +1321,8 @@
     },
     {
       "id": "RC14_REG_57",
-      "nombre": "BASE PANTEÓN MUNICIPAL DE SAN SEBASTIAN TUTLA",
-      "nombreEN": "BASE PANTEÓN MUNICIPAL DE SAN SEBASTIAN TUTLA",
+      "nombre": "Base Panteón Municipal de San Sebastián Tutla",
+      "nombreEN": "Base Panteón Municipal de San Sebastián Tutla",
       "lat": 17.056155,
       "lng": -96.670911,
       "rutasQueParanAqui": [
@@ -1333,10 +1333,10 @@
     },
     {
       "id": "RC14_REG_58",
-      "nombre": "YUROO BIGUERA",
-      "nombreEN": "YUROO BIGUERA",
-      "lat": 17.126338,
-      "lng": -96.768188,
+      "nombre": "Yuroo Viguera",
+      "nombreEN": "Yuroo Viguera",
+      "lat": 17.1263038,
+      "lng": -96.768185,
       "rutasQueParanAqui": [
         "RC14"
       ],

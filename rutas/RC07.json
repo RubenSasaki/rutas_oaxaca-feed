@@ -7,14 +7,14 @@
   "destino": "MONUMENTO A JUÁREZ SANTA CRUZ XOXOCOTLÁN",
   "destinoEN": "MONUMENTO A JUÁREZ SANTA CRUZ XOXOCOTLÁN",
   "color": "#1873A5",
-  "tipo": "citibus",
+  "tipo": "binnibus",
   "esGratuita": false,
   "notaEspecial": "Ruta actualizada desde GeoJSON el 2026-06-19. Verificar horarios y nombres en campo. Horario de servicio de lunes a domingo de 06:00 a 22:00. Horarios referenciales sujetos a validación en campo.",
   "paradas": [
     {
       "id": "RC07_IDA_01",
-      "nombre": "BASE MONTE ALBAN",
-      "nombreEN": "BASE MONTE ALBAN",
+      "nombre": "Base Monte Albán",
+      "nombreEN": "Base Monte Albán",
       "lat": 17.028898,
       "lng": -96.753982,
       "rutasQueParanAqui": [
@@ -25,8 +25,8 @@
     },
     {
       "id": "RC07_IDA_02",
-      "nombre": "MEZQUITE",
-      "nombreEN": "MEZQUITE",
+      "nombre": "Mezquite",
+      "nombreEN": "Mezquite",
       "lat": 17.027004,
       "lng": -96.753951,
       "rutasQueParanAqui": [
@@ -37,8 +37,8 @@
     },
     {
       "id": "RC07_IDA_03",
-      "nombre": "DEL BOSQUE",
-      "nombreEN": "DEL BOSQUE",
+      "nombre": "Del Bosque",
+      "nombreEN": "Del Bosque",
       "lat": 17.024516,
       "lng": -96.754847,
       "rutasQueParanAqui": [
@@ -49,8 +49,8 @@
     },
     {
       "id": "RC07_IDA_04",
-      "nombre": "MAZATECA",
-      "nombreEN": "MAZATECA",
+      "nombre": "Mazateca",
+      "nombreEN": "Mazateca",
       "lat": 17.024424,
       "lng": -96.756815,
       "rutasQueParanAqui": [
@@ -61,8 +61,8 @@
     },
     {
       "id": "RC07_IDA_05",
-      "nombre": "ZAPOTECA",
-      "nombreEN": "ZAPOTECA",
+      "nombre": "Zapoteca",
+      "nombreEN": "Zapoteca",
       "lat": 17.02472,
       "lng": -96.758142,
       "rutasQueParanAqui": [
@@ -73,8 +73,8 @@
     },
     {
       "id": "RC07_IDA_06",
-      "nombre": "MONTE ALBAN",
-      "nombreEN": "MONTE ALBAN",
+      "nombre": "Monte Albán",
+      "nombreEN": "Monte Albán",
       "lat": 17.022198,
       "lng": -96.758774,
       "rutasQueParanAqui": [
@@ -85,8 +85,8 @@
     },
     {
       "id": "RC07_IDA_07",
-      "nombre": "JUÁREZ",
-      "nombreEN": "JUÁREZ",
+      "nombre": "Juárez",
+      "nombreEN": "Juárez",
       "lat": 17.021771,
       "lng": -96.757,
       "rutasQueParanAqui": [
@@ -97,8 +97,8 @@
     },
     {
       "id": "RC07_IDA_08",
-      "nombre": "16 DE SEPTIEMBRE",
-      "nombreEN": "16 DE SEPTIEMBRE",
+      "nombre": "16 de Septiembre",
+      "nombreEN": "16 de Septiembre",
       "lat": 17.020612,
       "lng": -96.754921,
       "rutasQueParanAqui": [
@@ -109,8 +109,8 @@
     },
     {
       "id": "RC07_IDA_09",
-      "nombre": "REVOLUCIÓN",
-      "nombreEN": "REVOLUCIÓN",
+      "nombre": "Revolución",
+      "nombreEN": "Revolución",
       "lat": 17.01955,
       "lng": -96.749813,
       "rutasQueParanAqui": [
@@ -121,10 +121,10 @@
     },
     {
       "id": "RC07_IDA_10",
-      "nombre": "ESQUIPULAS",
-      "nombreEN": "ESQUIPULAS",
-      "lat": 17.020045,
-      "lng": -96.746998,
+      "nombre": "Esquipulas",
+      "nombreEN": "Esquipulas",
+      "lat": 17.0200558,
+      "lng": -96.7469989,
       "rutasQueParanAqui": [
         "RC07"
       ],
@@ -133,8 +133,8 @@
     },
     {
       "id": "RC07_IDA_11",
-      "nombre": "DONAJÍ",
-      "nombreEN": "DONAJÍ",
+      "nombre": "Donají",
+      "nombreEN": "Donají",
       "lat": 17.021292,
       "lng": -96.743915,
       "rutasQueParanAqui": [
@@ -145,10 +145,10 @@
     },
     {
       "id": "RC07_IDA_12",
-      "nombre": "MI RANCHITO",
-      "nombreEN": "MI RANCHITO",
-      "lat": 17.022914,
-      "lng": -96.739752,
+      "nombre": "Mi Ranchito",
+      "nombreEN": "Mi Ranchito",
+      "lat": 17.0229032,
+      "lng": -96.7397483,
       "rutasQueParanAqui": [
         "RC07"
       ],
@@ -157,8 +157,8 @@
     },
     {
       "id": "RC07_IDA_13",
-      "nombre": "INSURGENTES",
-      "nombreEN": "INSURGENTES",
+      "nombre": "Insurgentes",
+      "nombreEN": "Insurgentes",
       "lat": 17.024469,
       "lng": -96.7358,
       "rutasQueParanAqui": [
@@ -169,8 +169,8 @@
     },
     {
       "id": "RC07_IDA_14",
-      "nombre": "PROGRESO",
-      "nombreEN": "PROGRESO",
+      "nombre": "Progreso",
+      "nombreEN": "Progreso",
       "lat": 17.023892,
       "lng": -96.733163,
       "rutasQueParanAqui": [
@@ -181,8 +181,8 @@
     },
     {
       "id": "RC07_IDA_15",
-      "nombre": "PORFIRIO DÍAZ",
-      "nombreEN": "PORFIRIO DÍAZ",
+      "nombre": "Porfirio Díaz",
+      "nombreEN": "Porfirio Díaz",
       "lat": 17.023055,
       "lng": -96.730256,
       "rutasQueParanAqui": [
@@ -193,8 +193,8 @@
     },
     {
       "id": "RC07_REG_01",
-      "nombre": "PORFIRIO DIAZ",
-      "nombreEN": "PORFIRIO DIAZ",
+      "nombre": "Porfirio Díaz",
+      "nombreEN": "Porfirio Díaz",
       "lat": 17.023056,
       "lng": -96.730259,
       "rutasQueParanAqui": [
@@ -205,8 +205,8 @@
     },
     {
       "id": "RC07_REG_02",
-      "nombre": "FRANCISCO JAVIER MINA",
-      "nombreEN": "FRANCISCO JAVIER MINA",
+      "nombre": "Francisco Javier Mina",
+      "nombreEN": "Francisco Javier Mina",
       "lat": 17.023278,
       "lng": -96.73053,
       "rutasQueParanAqui": [
@@ -217,8 +217,8 @@
     },
     {
       "id": "RC07_REG_03",
-      "nombre": "PROGRESO",
-      "nombreEN": "PROGRESO",
+      "nombre": "Progreso",
+      "nombreEN": "Progreso",
       "lat": 17.023979,
       "lng": -96.733128,
       "rutasQueParanAqui": [
@@ -229,8 +229,8 @@
     },
     {
       "id": "RC07_REG_04",
-      "nombre": "INSURGENTES",
-      "nombreEN": "INSURGENTES",
+      "nombre": "Insurgentes",
+      "nombreEN": "Insurgentes",
       "lat": 17.024718,
       "lng": -96.735606,
       "rutasQueParanAqui": [
@@ -241,8 +241,8 @@
     },
     {
       "id": "RC07_REG_05",
-      "nombre": "MI RANCHITO",
-      "nombreEN": "MI RANCHITO",
+      "nombre": "Mi Ranchito",
+      "nombreEN": "Mi Ranchito",
       "lat": 17.023005,
       "lng": -96.739945,
       "rutasQueParanAqui": [
@@ -253,8 +253,8 @@
     },
     {
       "id": "RC07_REG_06",
-      "nombre": "DONAJÍ",
-      "nombreEN": "DONAJÍ",
+      "nombre": "Donají",
+      "nombreEN": "Donají",
       "lat": 17.021583,
       "lng": -96.743583,
       "rutasQueParanAqui": [
@@ -265,8 +265,8 @@
     },
     {
       "id": "RC07_REG_07",
-      "nombre": "ESQUIPULAS",
-      "nombreEN": "ESQUIPULAS",
+      "nombre": "Esquipulas",
+      "nombreEN": "Esquipulas",
       "lat": 17.020225,
       "lng": -96.747062,
       "rutasQueParanAqui": [
@@ -277,8 +277,8 @@
     },
     {
       "id": "RC07_REG_08",
-      "nombre": "REVOLUCIÓN",
-      "nombreEN": "REVOLUCIÓN",
+      "nombre": "Revolución",
+      "nombreEN": "Revolución",
       "lat": 17.019813,
       "lng": -96.750006,
       "rutasQueParanAqui": [
@@ -289,8 +289,8 @@
     },
     {
       "id": "RC07_REG_09",
-      "nombre": "PRIMAVERA",
-      "nombreEN": "PRIMAVERA",
+      "nombre": "Primavera",
+      "nombreEN": "Primavera",
       "lat": 17.020763,
       "lng": -96.755118,
       "rutasQueParanAqui": [
@@ -301,8 +301,8 @@
     },
     {
       "id": "RC07_REG_10",
-      "nombre": "JUÁREZ",
-      "nombreEN": "JUÁREZ",
+      "nombre": "Juárez",
+      "nombreEN": "Juárez",
       "lat": 17.02186,
       "lng": -96.756792,
       "rutasQueParanAqui": [
@@ -313,8 +313,8 @@
     },
     {
       "id": "RC07_REG_11",
-      "nombre": "MONTE ALBAN",
-      "nombreEN": "MONTE ALBAN",
+      "nombre": "Monte Albán",
+      "nombreEN": "Monte Albán",
       "lat": 17.022099,
       "lng": -96.758628,
       "rutasQueParanAqui": [
@@ -325,8 +325,8 @@
     },
     {
       "id": "RC07_REG_12",
-      "nombre": "ZAPOTECA",
-      "nombreEN": "ZAPOTECA",
+      "nombre": "Zapoteca",
+      "nombreEN": "Zapoteca",
       "lat": 17.0246,
       "lng": -96.758162,
       "rutasQueParanAqui": [
@@ -337,8 +337,8 @@
     },
     {
       "id": "RC07_REG_13",
-      "nombre": "MAYA",
-      "nombreEN": "MAYA",
+      "nombre": "Maya",
+      "nombreEN": "Maya",
       "lat": 17.024253,
       "lng": -96.756622,
       "rutasQueParanAqui": [
@@ -349,8 +349,8 @@
     },
     {
       "id": "RC07_REG_14",
-      "nombre": "MAZATECA",
-      "nombreEN": "MAZATECA",
+      "nombre": "Mazateca",
+      "nombreEN": "Mazateca",
       "lat": 17.024452,
       "lng": -96.754731,
       "rutasQueParanAqui": [
@@ -361,8 +361,8 @@
     },
     {
       "id": "RC07_REG_15",
-      "nombre": "LOS LAURELES",
-      "nombreEN": "LOS LAURELES",
+      "nombre": "Los Laureles",
+      "nombreEN": "Los Laureles",
       "lat": 17.026802,
       "lng": -96.753892,
       "rutasQueParanAqui": [
@@ -373,8 +373,8 @@
     },
     {
       "id": "RC07_REG_16",
-      "nombre": "BASE MONTE BELLO",
-      "nombreEN": "BASE MONTE BELLO",
+      "nombre": "Base Monte Bello",
+      "nombreEN": "Base Monte Bello",
       "lat": 17.028829,
       "lng": -96.753895,
       "rutasQueParanAqui": [
@@ -3136,314 +3136,5 @@
       ]
     ]
   },
-  "horarios": [
-    {
-      "paradaId": "RC07_IDA_01",
-      "horariosLV": [
-        "06:00",
-        "06:30",
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00",
-        "15:30",
-        "16:00",
-        "16:30",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00",
-        "20:30",
-        "21:00",
-        "21:30",
-        "22:00"
-      ],
-      "horariosSab": [
-        "06:00",
-        "07:00",
-        "08:00",
-        "09:00",
-        "10:00",
-        "11:00",
-        "12:00",
-        "13:00",
-        "14:00",
-        "15:00",
-        "16:00",
-        "17:00",
-        "18:00",
-        "19:00",
-        "20:00",
-        "21:00",
-        "22:00"
-      ],
-      "horariosDom": [
-        "06:00",
-        "07:00",
-        "08:00",
-        "09:00",
-        "10:00",
-        "11:00",
-        "12:00",
-        "13:00",
-        "14:00",
-        "15:00",
-        "16:00",
-        "17:00",
-        "18:00",
-        "19:00",
-        "20:00",
-        "21:00",
-        "22:00"
-      ],
-      "servicioGratuito": false
-    },
-    {
-      "paradaId": "RC07_IDA_15",
-      "horariosLV": [
-        "06:00",
-        "06:30",
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00",
-        "15:30",
-        "16:00",
-        "16:30",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00",
-        "20:30",
-        "21:00",
-        "21:30",
-        "22:00"
-      ],
-      "horariosSab": [
-        "06:00",
-        "07:00",
-        "08:00",
-        "09:00",
-        "10:00",
-        "11:00",
-        "12:00",
-        "13:00",
-        "14:00",
-        "15:00",
-        "16:00",
-        "17:00",
-        "18:00",
-        "19:00",
-        "20:00",
-        "21:00",
-        "22:00"
-      ],
-      "horariosDom": [
-        "06:00",
-        "07:00",
-        "08:00",
-        "09:00",
-        "10:00",
-        "11:00",
-        "12:00",
-        "13:00",
-        "14:00",
-        "15:00",
-        "16:00",
-        "17:00",
-        "18:00",
-        "19:00",
-        "20:00",
-        "21:00",
-        "22:00"
-      ],
-      "servicioGratuito": false
-    },
-    {
-      "paradaId": "RC07_REG_01",
-      "horariosLV": [
-        "06:00",
-        "06:30",
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00",
-        "15:30",
-        "16:00",
-        "16:30",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00",
-        "20:30",
-        "21:00",
-        "21:30",
-        "22:00"
-      ],
-      "horariosSab": [
-        "06:00",
-        "07:00",
-        "08:00",
-        "09:00",
-        "10:00",
-        "11:00",
-        "12:00",
-        "13:00",
-        "14:00",
-        "15:00",
-        "16:00",
-        "17:00",
-        "18:00",
-        "19:00",
-        "20:00",
-        "21:00",
-        "22:00"
-      ],
-      "horariosDom": [
-        "06:00",
-        "07:00",
-        "08:00",
-        "09:00",
-        "10:00",
-        "11:00",
-        "12:00",
-        "13:00",
-        "14:00",
-        "15:00",
-        "16:00",
-        "17:00",
-        "18:00",
-        "19:00",
-        "20:00",
-        "21:00",
-        "22:00"
-      ],
-      "servicioGratuito": false
-    },
-    {
-      "paradaId": "RC07_REG_16",
-      "horariosLV": [
-        "06:00",
-        "06:30",
-        "07:00",
-        "07:30",
-        "08:00",
-        "08:30",
-        "09:00",
-        "09:30",
-        "10:00",
-        "10:30",
-        "11:00",
-        "11:30",
-        "12:00",
-        "12:30",
-        "13:00",
-        "13:30",
-        "14:00",
-        "14:30",
-        "15:00",
-        "15:30",
-        "16:00",
-        "16:30",
-        "17:00",
-        "17:30",
-        "18:00",
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00",
-        "20:30",
-        "21:00",
-        "21:30",
-        "22:00"
-      ],
-      "horariosSab": [
-        "06:00",
-        "07:00",
-        "08:00",
-        "09:00",
-        "10:00",
-        "11:00",
-        "12:00",
-        "13:00",
-        "14:00",
-        "15:00",
-        "16:00",
-        "17:00",
-        "18:00",
-        "19:00",
-        "20:00",
-        "21:00",
-        "22:00"
-      ],
-      "horariosDom": [
-        "06:00",
-        "07:00",
-        "08:00",
-        "09:00",
-        "10:00",
-        "11:00",
-        "12:00",
-        "13:00",
-        "14:00",
-        "15:00",
-        "16:00",
-        "17:00",
-        "18:00",
-        "19:00",
-        "20:00",
-        "21:00",
-        "22:00"
-      ],
-      "servicioGratuito": false
-    }
-  ]
+  "horarios": []
 }

@@ -61,8 +61,8 @@
       "id": "RA18_IDA_05",
       "nombre": "Vicente Guerrero",
       "nombreEN": "Vicente Guerrero",
-      "lat": 17.112435809479,
-      "lng": -96.75663128145118,
+      "lat": 17.1122484,
+      "lng": -96.7565377,
       "rutasQueParanAqui": [
         "RA18"
       ],
@@ -95,8 +95,8 @@
     },
     {
       "id": "RA18_IDA_08",
-      "nombre": "Árticulo 123",
-      "nombreEN": "Árticulo 123",
+      "nombre": "Artículo 123",
+      "nombreEN": "Artículo 123",
       "lat": 17.102337214146942,
       "lng": -96.75632069548105,
       "rutasQueParanAqui": [
@@ -107,8 +107,8 @@
     },
     {
       "id": "RA18_IDA_09",
-      "nombre": "Carlos Maria Bustamante",
-      "nombreEN": "Carlos Maria Bustamante",
+      "nombre": "Carlos María Bustamante",
+      "nombreEN": "Carlos María Bustamante",
       "lat": 17.099372735296967,
       "lng": -96.7600327497901,
       "rutasQueParanAqui": [
@@ -167,8 +167,8 @@
     },
     {
       "id": "RA18_IDA_14",
-      "nombre": "Segunda Privada de San Luis",
-      "nombreEN": "Segunda Privada de San Luis",
+      "nombre": "Segunda Priv. de San Luis",
+      "nombreEN": "Segunda Priv. de San Luis",
       "lat": 17.08329870089145,
       "lng": -96.75073402146705,
       "rutasQueParanAqui": [
@@ -215,8 +215,8 @@
     },
     {
       "id": "RA18_IDA_18",
-      "nombre": "Centro de desarrollo DIF Pilares",
-      "nombreEN": "Centro de desarrollo DIF Pilares",
+      "nombre": "Centro de Desarrollo DIF Pilares",
+      "nombreEN": "Centro de Desarrollo DIF Pilares",
       "lat": 17.06928250028005,
       "lng": -96.74291507938533,
       "rutasQueParanAqui": [
@@ -239,8 +239,8 @@
     },
     {
       "id": "RA18_IDA_20",
-      "nombre": "Manuel Gómez Morin",
-      "nombreEN": "Manuel Gómez Morin",
+      "nombre": "Manuel Gómez Morín",
+      "nombreEN": "Manuel Gómez Morín",
       "lat": 17.062052838750166,
       "lng": -96.73899256773619,
       "rutasQueParanAqui": [
@@ -311,8 +311,8 @@
     },
     {
       "id": "RA18_IDA_26",
-      "nombre": "PARQUE PRIMAVERA CHO NDOBÁ ACCESO SUR",
-      "nombreEN": "PARQUE PRIMAVERA CHO NDOBÁ ACCESO SUR",
+      "nombre": "Parque Primavera Cho Ndobá Acceso Sur",
+      "nombreEN": "Parque Primavera Cho Ndobá Acceso Sur",
       "lat": 17.049496024220623,
       "lng": -96.73141638324667,
       "rutasQueParanAqui": [
@@ -323,8 +323,8 @@
     },
     {
       "id": "RA18_IDA_27",
-      "nombre": "Parque del Amor",
-      "nombreEN": "Parque del Amor",
+      "nombre": "Yuroo Parque del Amor Ladxidó",
+      "nombreEN": "Yuroo Parque del Amor Ladxidó",
       "lat": 17.049901961568196,
       "lng": -96.72908232957477,
       "rutasQueParanAqui": [
@@ -335,8 +335,8 @@
     },
     {
       "id": "RA18_IDA_28",
-      "nombre": "SISTEMA DIF OAXACA",
-      "nombreEN": "SISTEMA DIF OAXACA",
+      "nombre": "Sistema DIF Oaxaca",
+      "nombreEN": "Sistema DIF Oaxaca",
       "lat": 17.049148274669275,
       "lng": -96.72741003296993,
       "rutasQueParanAqui": [
@@ -371,8 +371,8 @@
     },
     {
       "id": "RA18_IDA_31",
-      "nombre": "Presidente General Eulalio Gutierrez",
-      "nombreEN": "Presidente General Eulalio Gutierrez",
+      "nombre": "Presidente General Eulalio Gutiérrez",
+      "nombreEN": "Presidente General Eulalio Gutiérrez",
       "lat": 17.046391412632016,
       "lng": -96.72353761791639,
       "rutasQueParanAqui": [
@@ -383,8 +383,8 @@
     },
     {
       "id": "RA18_IDA_32",
-      "nombre": "OBREROS Y CAMPESINOS",
-      "nombreEN": "OBREROS Y CAMPESINOS",
+      "nombre": "Obreros y Campesinos",
+      "nombreEN": "Obreros y Campesinos",
       "lat": 17.04521896296891,
       "lng": -96.7225025465414,
       "rutasQueParanAqui": [
@@ -395,8 +395,8 @@
     },
     {
       "id": "RA18_IDA_33",
-      "nombre": "Ignacio de la LLave",
-      "nombreEN": "Ignacio de la LLave",
+      "nombre": "Ignacio de la Llave",
+      "nombreEN": "Ignacio de la Llave",
       "lat": 17.043315981018107,
       "lng": -96.72119142744086,
       "rutasQueParanAqui": [
@@ -443,8 +443,8 @@
     },
     {
       "id": "RA18_IDA_37",
-      "nombre": "Av. Simbolos Patrios",
-      "nombreEN": "Av. Simbolos Patrios",
+      "nombre": "Símbolos Patrios",
+      "nombreEN": "Símbolos Patrios",
       "lat": 17.030547030660202,
       "lng": -96.71284784835383,
       "rutasQueParanAqui": [
@@ -467,8 +467,8 @@
     },
     {
       "id": "RA18_IDA_39",
-      "nombre": "benito Juárez",
-      "nombreEN": "benito Juárez",
+      "nombre": "Benito Juárez",
+      "nombreEN": "Benito Juárez",
       "lat": 17.027197961466108,
       "lng": -96.71418169168251,
       "rutasQueParanAqui": [
@@ -491,8 +491,8 @@
     },
     {
       "id": "RA18_REG_01",
-      "nombre": "CENTRO DE REHABILITACIÓN DIF",
-      "nombreEN": "CENTRO DE REHABILITACIÓN DIF",
+      "nombre": "Centro de Rehabilitación DIF",
+      "nombreEN": "Centro de Rehabilitación DIF",
       "lat": 17.0236670984468,
       "lng": -96.71620793535553,
       "rutasQueParanAqui": [
@@ -527,8 +527,8 @@
     },
     {
       "id": "RA18_REG_04",
-      "nombre": "Av. Simbolos Patrios",
-      "nombreEN": "Av. Simbolos Patrios",
+      "nombre": "Símbolos Patrios",
+      "nombreEN": "Símbolos Patrios",
       "lat": 17.030963641508453,
       "lng": -96.71236495850664,
       "rutasQueParanAqui": [
@@ -599,8 +599,8 @@
     },
     {
       "id": "RA18_REG_10",
-      "nombre": "MANUEL FERNÁNDEZ FIALLO",
-      "nombreEN": "MANUEL FERNÁNDEZ FIALLO",
+      "nombre": "Manuel Fernández Fiallo",
+      "nombreEN": "Manuel Fernández Fiallo",
       "lat": 17.04835834951237,
       "lng": -96.7243110163619,
       "rutasQueParanAqui": [
@@ -611,8 +611,8 @@
     },
     {
       "id": "RA18_REG_11",
-      "nombre": "PERIFÉRICO",
-      "nombreEN": "PERIFÉRICO",
+      "nombre": "Periférico",
+      "nombreEN": "Periférico",
       "lat": 17.05067019541584,
       "lng": -96.72611879756919,
       "rutasQueParanAqui": [
@@ -623,8 +623,8 @@
     },
     {
       "id": "RA18_REG_12",
-      "nombre": "MIGUEL CABRERA",
-      "nombreEN": "MIGUEL CABRERA",
+      "nombre": "Miguel Cabrera",
+      "nombreEN": "Miguel Cabrera",
       "lat": 17.0504395100699,
       "lng": -96.72800697434108,
       "rutasQueParanAqui": [
@@ -635,8 +635,8 @@
     },
     {
       "id": "RA18_REG_13",
-      "nombre": "PARQUE PRIMAVERA CHO NDOBÁ ACCESO SUR",
-      "nombreEN": "PARQUE PRIMAVERA CHO NDOBÁ ACCESO SUR",
+      "nombre": "Parque Primavera Cho Ndobá Acceso Sur",
+      "nombreEN": "Parque Primavera Cho Ndobá Acceso Sur",
       "lat": 17.0496062883726,
       "lng": -96.73130250387652,
       "rutasQueParanAqui": [
@@ -731,8 +731,8 @@
     },
     {
       "id": "RA18_REG_21",
-      "nombre": "Eligió Ancona",
-      "nombreEN": "Eligió Ancona",
+      "nombre": "Eligio Ancona",
+      "nombreEN": "Eligio Ancona",
       "lat": 17.064280716903305,
       "lng": -96.74373007435304,
       "rutasQueParanAqui": [
@@ -745,8 +745,8 @@
       "id": "RA18_REG_22",
       "nombre": "Insurgentes",
       "nombreEN": "Insurgentes",
-      "lat": 17.06815072181144,
-      "lng": -96.74217759640548,
+      "lat": 17.068128,
+      "lng": -96.742197,
       "rutasQueParanAqui": [
         "RA18"
       ],
@@ -767,8 +767,8 @@
     },
     {
       "id": "RA18_REG_24",
-      "nombre": "Manuel Gómez Morin",
-      "nombreEN": "Manuel Gómez Morin",
+      "nombre": "Manuel Gómez Morín",
+      "nombreEN": "Manuel Gómez Morín",
       "lat": 17.076064262096725,
       "lng": -96.74648969084225,
       "rutasQueParanAqui": [
@@ -815,8 +815,8 @@
     },
     {
       "id": "RA18_REG_28",
-      "nombre": "Rio Santiago",
-      "nombreEN": "Rio Santiago",
+      "nombre": "Río Santiago",
+      "nombreEN": "Río Santiago",
       "lat": 17.093157357618566,
       "lng": -96.75492416684175,
       "rutasQueParanAqui": [
@@ -863,8 +863,8 @@
     },
     {
       "id": "RA18_REG_32",
-      "nombre": "Lázaro Cardenas",
-      "nombreEN": "Lázaro Cardenas",
+      "nombre": "Lázaro Cárdenas",
+      "nombreEN": "Lázaro Cárdenas",
       "lat": 17.111593248437703,
       "lng": -96.76442220557804,
       "rutasQueParanAqui": [
@@ -875,8 +875,8 @@
     },
     {
       "id": "RA18_REG_33",
-      "nombre": "Privada Juquila",
-      "nombreEN": "Privada Juquila",
+      "nombre": "Priv. Juquila",
+      "nombreEN": "Priv. Juquila",
       "lat": 17.115867124854528,
       "lng": -96.7687911105851,
       "rutasQueParanAqui": [
@@ -923,8 +923,8 @@
     },
     {
       "id": "RA18_REG_37",
-      "nombre": "BLVD. HACIENDA BUENA VISTA",
-      "nombreEN": "BLVD. HACIENDA BUENA VISTA",
+      "nombre": "Blvd. Hacienda Buena Vista",
+      "nombreEN": "Blvd. Hacienda Buena Vista",
       "lat": 17.126568859067586,
       "lng": -96.77307600480944,
       "rutasQueParanAqui": [
