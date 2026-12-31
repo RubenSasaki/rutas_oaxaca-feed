@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-29-ra13-baja",
-  "generatedAt": "2026-12-29T17:35:37.745739Z",
+  "version": "2026-12-30-c01",
+  "generatedAt": "2026-12-31T00:30:12.007509Z",
   "rutas": [
     {
       "id": "RC01",
@@ -344,6 +344,15 @@
       "activa": true,
       "temporal": false,
       "sha256": "176c27431a19938c9c658f63424f2c2fa645f1eff2268cec17daf1ce8da16aeb"
+    },
+    {
+      "id": "C01",
+      "version": "2026-12-30-c01-41",
+      "nombre": "C-01",
+      "color": "#0f9f6e",
+      "activa": true,
+      "temporal": false,
+      "sha256": "aec918e6d661192f21d6fab9a12b19d40236d156c0aa582f9e554ecae993f1a6"
     }
   ]
 }
