@@ -1,0 +1,1348 @@
+{
+  "id": "C01",
+  "nombre": "C-01",
+  "nombreEN": null,
+  "origen": "Central de Abasto",
+  "origenEN": null,
+  "destino": "Circuito Centro",
+  "destinoEN": null,
+  "color": "#0f9f6e",
+  "tipo": "binnibus",
+  "esGratuita": false,
+  "notaEspecial": null,
+  "paradas": [
+    {
+      "id": "C01_IDA_01",
+      "nombre": "Central de Abasto",
+      "nombreEN": "Central de Abasto",
+      "lat": 17.058981,
+      "lng": -96.736439,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_IDA_02",
+      "nombre": "Central de Abasto, lado norte",
+      "nombreEN": "Central de Abasto, lado norte",
+      "lat": 17.060432,
+      "lng": -96.736897,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_IDA_03",
+      "nombre": "Trujano y Las Flores",
+      "nombreEN": "Trujano y Las Flores",
+      "lat": 17.061403,
+      "lng": -96.736249,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_IDA_04",
+      "nombre": "Trujano y Periférico",
+      "nombreEN": "Trujano y Periférico",
+      "lat": 17.061147,
+      "lng": -96.734328,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_IDA_05",
+      "nombre": "Guadalupe Victoria",
+      "nombreEN": "Guadalupe Victoria",
+      "lat": 17.061214,
+      "lng": -96.7322,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_IDA_06",
+      "nombre": "Mier y Terán",
+      "nombreEN": "Mier y Terán",
+      "lat": 17.061042,
+      "lng": -96.72987,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_IDA_07",
+      "nombre": "Trujano",
+      "nombreEN": "Trujano",
+      "lat": 17.060692,
+      "lng": -96.728025,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_IDA_08",
+      "nombre": "Mina",
+      "nombreEN": "Mina",
+      "lat": 17.057966,
+      "lng": -96.728391,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_IDA_09",
+      "nombre": "J.P. García",
+      "nombreEN": "J.P. García",
+      "lat": 17.055183,
+      "lng": -96.729015,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_IDA_10",
+      "nombre": "Riveras",
+      "nombreEN": "Riveras",
+      "lat": 17.053301,
+      "lng": -96.729591,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_IDA_11",
+      "nombre": "Yuroo Parque del Amor",
+      "nombreEN": "Yuroo Parque del Amor",
+      "lat": 17.050748,
+      "lng": -96.728915,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_IDA_12",
+      "nombre": "CFE Periférico",
+      "nombreEN": "CFE Periférico",
+      "lat": 17.051046,
+      "lng": -96.725163,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_IDA_13",
+      "nombre": "Xóchitl",
+      "nombreEN": "Xóchitl",
+      "lat": 17.054017,
+      "lng": -96.724328,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_IDA_14",
+      "nombre": "La Noria",
+      "nombreEN": "La Noria",
+      "lat": 17.055936,
+      "lng": -96.72387,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_IDA_15",
+      "nombre": "Fiallo y Rayón",
+      "nombreEN": "Fiallo y Rayón",
+      "lat": 17.057712,
+      "lng": -96.723476,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_IDA_16",
+      "nombre": "Fiallo y Guerrero",
+      "nombreEN": "Fiallo y Guerrero",
+      "lat": 17.059595,
+      "lng": -96.723064,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_IDA_17",
+      "nombre": "Guerrero y Xicoténcatl",
+      "nombreEN": "Guerrero y Xicoténcatl",
+      "lat": 17.059309,
+      "lng": -96.721279,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_IDA_18",
+      "nombre": "Guerrero y González Ortega",
+      "nombreEN": "Guerrero y González Ortega",
+      "lat": 17.058715,
+      "lng": -96.718678,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_IDA_19",
+      "nombre": "Guerrero y Leandro Valle",
+      "nombreEN": "Guerrero y Leandro Valle",
+      "lat": 17.058308,
+      "lng": -96.716665,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_IDA_20",
+      "nombre": "Guerrero y Emiliano Zapata",
+      "nombreEN": "Guerrero y Emiliano Zapata",
+      "lat": 17.057932,
+      "lng": -96.71495,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_IDA_21",
+      "nombre": "Miguel Hidalgo",
+      "nombreEN": "Miguel Hidalgo",
+      "lat": 17.058366,
+      "lng": -96.71276,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_IDA_22",
+      "nombre": "Prol. Calzada de la República",
+      "nombreEN": "Prol. Calzada de la República",
+      "lat": 17.059725,
+      "lng": -96.713154,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_IDA_23",
+      "nombre": "Mercado de La Merced",
+      "nombreEN": "Mercado de La Merced",
+      "lat": 17.062018,
+      "lng": -96.715249,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_IDA_24",
+      "nombre": "Calzada de la República",
+      "nombreEN": "Calzada de la República",
+      "lat": 17.064424,
+      "lng": -96.717388,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_IDA_25",
+      "nombre": "El Llano, lado sur",
+      "nombreEN": "El Llano, lado sur",
+      "lat": 17.067279,
+      "lng": -96.717722,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_IDA_26",
+      "nombre": "El Llano, lado norte",
+      "nombreEN": "El Llano, lado norte",
+      "lat": 17.06919,
+      "lng": -96.717798,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_IDA_27",
+      "nombre": "Crucero de Fonapaz",
+      "nombreEN": "Crucero de Fonapaz",
+      "lat": 17.071035,
+      "lng": -96.71975,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_REG_01",
+      "nombre": "El Llano",
+      "nombreEN": "El Llano",
+      "lat": 17.069431,
+      "lng": -96.719989,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_REG_02",
+      "nombre": "Humboldt",
+      "nombreEN": "Humboldt",
+      "lat": 17.067844,
+      "lng": -96.720298,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_REG_03",
+      "nombre": "Constitución",
+      "nombreEN": "Constitución",
+      "lat": 17.06534,
+      "lng": -96.720757,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_REG_04",
+      "nombre": "Murguía",
+      "nombreEN": "Murguía",
+      "lat": 17.063298,
+      "lng": -96.721213,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_REG_05",
+      "nombre": "Reforma",
+      "nombreEN": "Reforma",
+      "lat": 17.062431,
+      "lng": -96.72236,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_REG_06",
+      "nombre": "Andador Turístico",
+      "nombreEN": "Andador Turístico",
+      "lat": 17.062822,
+      "lng": -96.724262,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_REG_07",
+      "nombre": "Porfirio Díaz",
+      "nombreEN": "Porfirio Díaz",
+      "lat": 17.063192,
+      "lng": -96.72601,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_REG_08",
+      "nombre": "Independencia",
+      "nombreEN": "Independencia",
+      "lat": 17.062681,
+      "lng": -96.727462,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_REG_09",
+      "nombre": "Trujano",
+      "nombreEN": "Trujano",
+      "lat": 17.060671,
+      "lng": -96.727917,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_REG_10",
+      "nombre": "Díaz Ordaz",
+      "nombreEN": "Díaz Ordaz",
+      "lat": 17.059911,
+      "lng": -96.728923,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_REG_11",
+      "nombre": "Las Casas",
+      "nombreEN": "Las Casas",
+      "lat": 17.060271,
+      "lng": -96.73066,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_REG_12",
+      "nombre": "Guadalupe Victoria",
+      "nombreEN": "Guadalupe Victoria",
+      "lat": 17.060528,
+      "lng": -96.732029,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_REG_13",
+      "nombre": "Las Casas y Periférico",
+      "nombreEN": "Las Casas y Periférico",
+      "lat": 17.060685,
+      "lng": -96.732824,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    },
+    {
+      "id": "C01_REG_14",
+      "nombre": "Central de Abasto",
+      "nombreEN": "Central de Abasto",
+      "lat": 17.058949,
+      "lng": -96.736425,
+      "esTianguis": false,
+      "esEventoCultural": false,
+      "rutasQueParanAqui": [
+        "C01"
+      ]
+    }
+  ],
+  "trayecto": [
+    [
+      17.058949,
+      -96.736425
+    ],
+    [
+      17.059536,
+      -96.736669
+    ],
+    [
+      17.060042,
+      -96.736828
+    ],
+    [
+      17.061257,
+      -96.737061
+    ],
+    [
+      17.061379,
+      -96.737135
+    ],
+    [
+      17.06148,
+      -96.737061
+    ],
+    [
+      17.06148,
+      -96.736902
+    ],
+    [
+      17.061399,
+      -96.736213
+    ],
+    [
+      17.061257,
+      -96.735736
+    ],
+    [
+      17.061156,
+      -96.734889
+    ],
+    [
+      17.061146,
+      -96.734253
+    ],
+    [
+      17.061217,
+      -96.732558
+    ],
+    [
+      17.061208,
+      -96.731189
+    ],
+    [
+      17.061186,
+      -96.730725
+    ],
+    [
+      17.061031,
+      -96.729799
+    ],
+    [
+      17.060671,
+      -96.727917
+    ],
+    [
+      17.059752,
+      -96.728091
+    ],
+    [
+      17.058808,
+      -96.728191
+    ],
+    [
+      17.056843,
+      -96.728659
+    ],
+    [
+      17.055006,
+      -96.729053
+    ],
+    [
+      17.055065,
+      -96.729644
+    ],
+    [
+      17.055147,
+      -96.730099
+    ],
+    [
+      17.054253,
+      -96.729829
+    ],
+    [
+      17.053429,
+      -96.729644
+    ],
+    [
+      17.053051,
+      -96.729491
+    ],
+    [
+      17.052631,
+      -96.729405
+    ],
+    [
+      17.052003,
+      -96.729335
+    ],
+    [
+      17.051808,
+      -96.729259
+    ],
+    [
+      17.051661,
+      -96.729322
+    ],
+    [
+      17.051419,
+      -96.729277
+    ],
+    [
+      17.051258,
+      -96.729189
+    ],
+    [
+      17.051039,
+      -96.729003
+    ],
+    [
+      17.050622,
+      -96.728872
+    ],
+    [
+      17.050962,
+      -96.7287
+    ],
+    [
+      17.050835,
+      -96.728564
+    ],
+    [
+      17.050543,
+      -96.728032
+    ],
+    [
+      17.050473,
+      -96.727771
+    ],
+    [
+      17.050483,
+      -96.727315
+    ],
+    [
+      17.050612,
+      -96.726875
+    ],
+    [
+      17.050828,
+      -96.725887
+    ],
+    [
+      17.050989,
+      -96.725256
+    ],
+    [
+      17.051404,
+      -96.724579
+    ],
+    [
+      17.052512,
+      -96.724649
+    ],
+    [
+      17.054157,
+      -96.724298
+    ],
+    [
+      17.054997,
+      -96.724073
+    ],
+    [
+      17.057012,
+      -96.723616
+    ],
+    [
+      17.058691,
+      -96.723279
+    ],
+    [
+      17.059665,
+      -96.723047
+    ],
+    [
+      17.058993,
+      -96.719801
+    ],
+    [
+      17.058679,
+      -96.718533
+    ],
+    [
+      17.058273,
+      -96.716487
+    ],
+    [
+      17.057876,
+      -96.714699
+    ],
+    [
+      17.05752,
+      -96.712912
+    ],
+    [
+      17.057629,
+      -96.712808
+    ],
+    [
+      17.058223,
+      -96.712746
+    ],
+    [
+      17.058867,
+      -96.712808
+    ],
+    [
+      17.060154,
+      -96.713327
+    ],
+    [
+      17.061111,
+      -96.713878
+    ],
+    [
+      17.061151,
+      -96.714269
+    ],
+    [
+      17.062042,
+      -96.715276
+    ],
+    [
+      17.0627,
+      -96.71607
+    ],
+    [
+      17.063136,
+      -96.716812
+    ],
+    [
+      17.063541,
+      -96.717161
+    ],
+    [
+      17.063966,
+      -96.71731
+    ],
+    [
+      17.064776,
+      -96.717447
+    ],
+    [
+      17.065485,
+      -96.717278
+    ],
+    [
+      17.065789,
+      -96.717267
+    ],
+    [
+      17.066245,
+      -96.717447
+    ],
+    [
+      17.06665,
+      -96.717733
+    ],
+    [
+      17.067105,
+      -96.717765
+    ],
+    [
+      17.067591,
+      -96.717643
+    ],
+    [
+      17.067978,
+      -96.717731
+    ],
+    [
+      17.068494,
+      -96.717926
+    ],
+    [
+      17.068817,
+      -96.71792
+    ],
+    [
+      17.069462,
+      -96.71771
+    ],
+    [
+      17.069914,
+      -96.717683
+    ],
+    [
+      17.070301,
+      -96.717798
+    ],
+    [
+      17.070494,
+      -96.717967
+    ],
+    [
+      17.070623,
+      -96.718237
+    ],
+    [
+      17.070784,
+      -96.718493
+    ],
+    [
+      17.071042,
+      -96.718372
+    ],
+    [
+      17.071152,
+      -96.71827
+    ],
+    [
+      17.071333,
+      -96.718439
+    ],
+    [
+      17.071462,
+      -96.718878
+    ],
+    [
+      17.071642,
+      -96.71962
+    ],
+    [
+      17.071494,
+      -96.719687
+    ],
+    [
+      17.071494,
+      -96.719687
+    ],
+    [
+      17.069785,
+      -96.719924
+    ],
+    [
+      17.067527,
+      -96.720362
+    ],
+    [
+      17.065789,
+      -96.720648
+    ],
+    [
+      17.06427,
+      -96.721019
+    ],
+    [
+      17.062265,
+      -96.721432
+    ],
+    [
+      17.062437,
+      -96.722396
+    ],
+    [
+      17.063085,
+      -96.725468
+    ],
+    [
+      17.06345,
+      -96.727311
+    ],
+    [
+      17.061566,
+      -96.727671
+    ],
+    [
+      17.060671,
+      -96.727917
+    ],
+    [
+      17.059752,
+      -96.728091
+    ],
+    [
+      17.059946,
+      -96.729104
+    ],
+    [
+      17.060139,
+      -96.729973
+    ],
+    [
+      17.060815,
+      -96.733476
+    ],
+    [
+      17.06065,
+      -96.733777
+    ],
+    [
+      17.060042,
+      -96.734677
+    ],
+    [
+      17.058949,
+      -96.736425
+    ]
+  ],
+  "trayectosPorSegmento": {
+    "ida": [
+      [
+        17.058949,
+        -96.736425
+      ],
+      [
+        17.059536,
+        -96.736669
+      ],
+      [
+        17.060042,
+        -96.736828
+      ],
+      [
+        17.061257,
+        -96.737061
+      ],
+      [
+        17.061379,
+        -96.737135
+      ],
+      [
+        17.06148,
+        -96.737061
+      ],
+      [
+        17.06148,
+        -96.736902
+      ],
+      [
+        17.061399,
+        -96.736213
+      ],
+      [
+        17.061257,
+        -96.735736
+      ],
+      [
+        17.061156,
+        -96.734889
+      ],
+      [
+        17.061146,
+        -96.734253
+      ],
+      [
+        17.061217,
+        -96.732558
+      ],
+      [
+        17.061208,
+        -96.731189
+      ],
+      [
+        17.061186,
+        -96.730725
+      ],
+      [
+        17.061031,
+        -96.729799
+      ],
+      [
+        17.060671,
+        -96.727917
+      ],
+      [
+        17.059752,
+        -96.728091
+      ],
+      [
+        17.058808,
+        -96.728191
+      ],
+      [
+        17.056843,
+        -96.728659
+      ],
+      [
+        17.055006,
+        -96.729053
+      ],
+      [
+        17.055065,
+        -96.729644
+      ],
+      [
+        17.055147,
+        -96.730099
+      ],
+      [
+        17.054253,
+        -96.729829
+      ],
+      [
+        17.053429,
+        -96.729644
+      ],
+      [
+        17.053051,
+        -96.729491
+      ],
+      [
+        17.052631,
+        -96.729405
+      ],
+      [
+        17.052003,
+        -96.729335
+      ],
+      [
+        17.051808,
+        -96.729259
+      ],
+      [
+        17.051661,
+        -96.729322
+      ],
+      [
+        17.051419,
+        -96.729277
+      ],
+      [
+        17.051258,
+        -96.729189
+      ],
+      [
+        17.051039,
+        -96.729003
+      ],
+      [
+        17.050622,
+        -96.728872
+      ],
+      [
+        17.050962,
+        -96.7287
+      ],
+      [
+        17.050835,
+        -96.728564
+      ],
+      [
+        17.050543,
+        -96.728032
+      ],
+      [
+        17.050473,
+        -96.727771
+      ],
+      [
+        17.050483,
+        -96.727315
+      ],
+      [
+        17.050612,
+        -96.726875
+      ],
+      [
+        17.050828,
+        -96.725887
+      ],
+      [
+        17.050989,
+        -96.725256
+      ],
+      [
+        17.051404,
+        -96.724579
+      ],
+      [
+        17.052512,
+        -96.724649
+      ],
+      [
+        17.054157,
+        -96.724298
+      ],
+      [
+        17.054997,
+        -96.724073
+      ],
+      [
+        17.057012,
+        -96.723616
+      ],
+      [
+        17.058691,
+        -96.723279
+      ],
+      [
+        17.059665,
+        -96.723047
+      ],
+      [
+        17.058993,
+        -96.719801
+      ],
+      [
+        17.058679,
+        -96.718533
+      ],
+      [
+        17.058273,
+        -96.716487
+      ],
+      [
+        17.057876,
+        -96.714699
+      ],
+      [
+        17.05752,
+        -96.712912
+      ],
+      [
+        17.057629,
+        -96.712808
+      ],
+      [
+        17.058223,
+        -96.712746
+      ],
+      [
+        17.058867,
+        -96.712808
+      ],
+      [
+        17.060154,
+        -96.713327
+      ],
+      [
+        17.061111,
+        -96.713878
+      ],
+      [
+        17.061151,
+        -96.714269
+      ],
+      [
+        17.062042,
+        -96.715276
+      ],
+      [
+        17.0627,
+        -96.71607
+      ],
+      [
+        17.063136,
+        -96.716812
+      ],
+      [
+        17.063541,
+        -96.717161
+      ],
+      [
+        17.063966,
+        -96.71731
+      ],
+      [
+        17.064776,
+        -96.717447
+      ],
+      [
+        17.065485,
+        -96.717278
+      ],
+      [
+        17.065789,
+        -96.717267
+      ],
+      [
+        17.066245,
+        -96.717447
+      ],
+      [
+        17.06665,
+        -96.717733
+      ],
+      [
+        17.067105,
+        -96.717765
+      ],
+      [
+        17.067591,
+        -96.717643
+      ],
+      [
+        17.067978,
+        -96.717731
+      ],
+      [
+        17.068494,
+        -96.717926
+      ],
+      [
+        17.068817,
+        -96.71792
+      ],
+      [
+        17.069462,
+        -96.71771
+      ],
+      [
+        17.069914,
+        -96.717683
+      ],
+      [
+        17.070301,
+        -96.717798
+      ],
+      [
+        17.070494,
+        -96.717967
+      ],
+      [
+        17.070623,
+        -96.718237
+      ],
+      [
+        17.070784,
+        -96.718493
+      ],
+      [
+        17.071042,
+        -96.718372
+      ],
+      [
+        17.071152,
+        -96.71827
+      ],
+      [
+        17.071333,
+        -96.718439
+      ],
+      [
+        17.071462,
+        -96.718878
+      ],
+      [
+        17.071642,
+        -96.71962
+      ],
+      [
+        17.071494,
+        -96.719687
+      ]
+    ],
+    "regreso": [
+      [
+        17.071494,
+        -96.719687
+      ],
+      [
+        17.069785,
+        -96.719924
+      ],
+      [
+        17.067527,
+        -96.720362
+      ],
+      [
+        17.065789,
+        -96.720648
+      ],
+      [
+        17.06427,
+        -96.721019
+      ],
+      [
+        17.062265,
+        -96.721432
+      ],
+      [
+        17.062437,
+        -96.722396
+      ],
+      [
+        17.063085,
+        -96.725468
+      ],
+      [
+        17.06345,
+        -96.727311
+      ],
+      [
+        17.061566,
+        -96.727671
+      ],
+      [
+        17.060671,
+        -96.727917
+      ],
+      [
+        17.059752,
+        -96.728091
+      ],
+      [
+        17.059946,
+        -96.729104
+      ],
+      [
+        17.060139,
+        -96.729973
+      ],
+      [
+        17.060815,
+        -96.733476
+      ],
+      [
+        17.06065,
+        -96.733777
+      ],
+      [
+        17.060042,
+        -96.734677
+      ],
+      [
+        17.058949,
+        -96.736425
+      ]
+    ]
+  },
+  "horarios": []
+}
