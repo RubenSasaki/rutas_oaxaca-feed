@@ -1,6 +1,6 @@
 {
   "version": "2026-12-30-c01",
-  "generatedAt": "2026-12-31T00:30:12.007509Z",
+  "generatedAt": "2026-12-31T00:33:29.558069Z",
   "rutas": [
     {
       "id": "RC01",
@@ -347,12 +347,12 @@
     },
     {
       "id": "C01",
-      "version": "2026-12-30-c01-41",
-      "nombre": "C-01",
+      "version": "2026-12-30-c01-ladeyoo-40",
+      "nombre": "LADEYOO",
       "color": "#0f9f6e",
       "activa": true,
       "temporal": false,
-      "sha256": "aec918e6d661192f21d6fab9a12b19d40236d156c0aa582f9e554ecae993f1a6"
+      "sha256": "99e34be59276c6838a6fad9dbcbac422e0e3fd02e7ea45e0fedfe8f7a9f12288"
     }
   ]
 }
